@@ -1,0 +1,47 @@
+case,provider_group,placement,header,value
+q01,Apple,inbox,X-Dmarc-Policy,v=DMARC1; p=none; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com
+q01,Apple,inbox,X-Dmarc-Info,pass=fail; dmarc-policy=none; s=r0; d=r0; pdomain=q01.mailpath.io
+q01,Apple,inbox,X-Apple-Action,MOVE_TO_FOLDER/INBOX
+q01,Apple,inbox,X-Icl-Score,2.422033224220
+q01,Apple,inbox,Authentication-Results,dmarc.icloud.com; dmarc=fail header.from=q01.mailpath.io
+q02,Apple,spam,X-Dmarc-Policy,v=DMARC1; p=quarantine; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com
+q02,Apple,spam,X-Dmarc-Info,pass=fail; dmarc-policy=quarantine; s=r0; d=r0; pdomain=q02.mailpath.io
+q02,Apple,spam,X-Apple-Action,DMARCINFO/Junk
+q02,Apple,spam,X-Icl-Score,4.424033224220
+q05,Apple,spam,X-Dmarc-Policy,v=DMARC1; p=quarantine; pct=0; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com
+q05,Apple,spam,X-Dmarc-Info,pass=fail; dmarc-policy=quarantine; s=r0; d=r0; pdomain=q05.mailpath.io
+q05,Apple,spam,X-Apple-Action,DMARCINFO/Junk
+q05,Apple,spam,X-Icl-Score,4.424033224220
+q06,Apple,spam,X-Dmarc-Policy,v=DMARC1; p=quarantine; t=y; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com
+q06,Apple,spam,X-Dmarc-Info,pass=fail; dmarc-policy=quarantine; s=r0; d=r0; pdomain=q06.mailpath.io
+q06,Apple,spam,X-Apple-Action,DMARCINFO/Junk
+q06,Apple,spam,X-Icl-Score,4.424033224220
+q02,Gmail,spam,Authentication-Results,dmarc=fail (p=QUARANTINE sp=QUARANTINE dis=QUARANTINE) header.from=q02.mailpath.io
+q05,gmx.com,inbox,Authentication-Results,dmarc=fail ... policy.dmarc=quarantine
+q05,Google Workspace (4 years+),inbox,Authentication-Results,dmarc=fail (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=q05.mailpath.io
+q05,Google Workspace (4 years+),inbox,X-Gm-Spam,0
+q05,Hotmail,spam,Authentication-Results,dmarc=fail action=none header.from=q05.mailpath.io;compauth=fail reason=001
+q05,Hotmail,spam,X-Ms-Exchange-Organization-Scl,5
+q05,Hotmail,spam,X-Microsoft-Antispam-Mailbox-Delivery,... RF:JunkEmail
+q05,Libero.it,inbox,X-Iol-Dmarc,fail_monitor ...
+q05,naver.com,inbox,Authentication-Results,dmarc=fail (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=q05.mailpath.io
+q05,naver.com,inbox,X-Suspicious-Sender,yes
+q05,Onet.pl,inbox,Authentication-Results,dmarc=fail policy.published-domain-policy=quarantine policy.applied-disposition=none policy.evaluated-disposition=none ... header.from=q05.mailpath.io
+q05,Onet.pl,inbox,Authentication-Results,dmarc=fail ... header.from=q05.mailpath.io (policy=none)
+q06,Onet.pl,inbox,Authentication-Results,dmarc=fail policy.published-domain-policy=quarantine policy.applied-disposition=quarantine policy.evaluated-disposition=quarantine ... header.from=q06.mailpath.io
+q06,Onet.pl,inbox,X-Disposition-Quarantine,Quarantined due to DMARC policy
+q06,Onet.pl,inbox,X-Rspamd-Pre-Result,... module=dmarc; Action set by DMARC
+q01,Protonmail,inbox,X-Pm-Spamscore,101
+q01,Protonmail,inbox,X-Pm-Spam-Action,inbox
+q01,Protonmail,inbox,X-Rspamd-Pre-Result,(absent)
+q02,Protonmail,spam,X-Rspamd-Pre-Result,... module=dmarc; Action set by DMARC
+q02,Protonmail,spam,X-Spam,Yes
+q05,Protonmail,spam,Authentication-Results,dmarc=fail (p=quarantine dis=none) header.from=q05.mailpath.io
+q05,Protonmail,spam,X-Pm-Spamscore,101
+q05,Protonmail,spam,X-Pm-Spam-Action,spam
+q05,Protonmail,spam,X-Rspamd-Pre-Result,(absent)
+q05,Protonmail,spam,X-Spam,(absent)
+q06,Protonmail,spam,Authentication-Results,dmarc=fail (p=quarantine dis=none) header.from=q06.mailpath.io
+q06,Protonmail,spam,X-Rspamd-Pre-Result,... module=dmarc; Action set by DMARC
+q06,Protonmail,spam,X-Spam,Yes
+q05,Virgilio.it,inbox,X-Iol-Dmarc,fail_monitor ...

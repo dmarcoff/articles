@@ -1,0 +1,170 @@
+=== Run q1: placement four hours after sending (GlockApps) ===
+
+Provider group (seeds)                 q00     q01     q02     q03     q04     q05     q06
+Amazon WorkMail (1)                      I       I       S       S       N       S       S
+AOL (2)                                  S       S       S       S       N       S       S
+Apple (1)                                I       I       S       S       N       -       S
+att.net (1)                              S       S       S       S       N       -       S
+Exchange (Office365) (4)                 I       S       N       N       N    3S1-       N
+Freenet.de (1)                           I       S       S       S       S       S       S
+Gmail (4 years+) (1)                     I       I       S       S       N       I       S
+Gmail (6 months+) (2)                    I       I       S       S       N       I       S
+gmx.com (1)                              I       I       S       S       N       -       S
+gmx.de (1)                               I       I       S       S       N       I       S
+Google Workspace (4 years+) (1)          I       I       S       S       N       -       S
+Hotmail (2)                              S       S       S       S       N    1S1-       S
+Interia.pl (1)                           T       N       N       N       N       N       N
+Laposte.net (FR) (1)                     I       S       S       N       N       S       S
+Libero.it (1)                            I       I       S       S       S       I       S
+Mail.com (1)                             I       I       S       S       N       I       S
+Mail.ru (1)                              I       N       S       N       N       -       S
+mailo.com (1)                            I       I       S       S       N       S       S
+naver.com (1)                            I       I       S       N       N       I       S
+Onet.pl (1)                              I       I       I       N       N       I       I
+Outlook (2)                              S       S       S       S       N       -       S
+Outlook.de (1)                           S       S       S       S       N       -       S
+Outlook.fr (1)                           S       S       S       S       N       S       S
+Protonmail (1)                           I       I       S       S       S       S       S
+rambler.ru (1)                           I       S       S       S       S       S       S
+Seznam.cz (1)                            I       I       S       S       N       S       S
+ukr.net (1)                              I       S       S       S       S       S       S
+Virgilio.it (1)                          I       I       S       S       S       -       S
+vodafonemail.de (1)                      I       I       I       I       I       -       I
+Web.de (1)                               I       I       S       S       N       I       S
+Yahoo (2)                                S       S       S       S       N    1S1-       S
+Yandex.ru (1)                            S       S       S       S       N       -       S
+Zoho (1)                                 I       I       N       N       N       -       N
+
+Totals over 41 grouped seeds           q00     q01     q02     q03     q04     q05     q06
+  inbox                                 28      19       2       1       1       9       2
+  tab                                    1       0       0       0       0       0       0
+  spam                                  12      20      33      30       6      16      33
+  not delivered                          0       2       6      10      34       1       6
+  not sent                               0       0       0       0       0      15       0
+
+=== Run q1: how Mailgun's delivery ended (events.csv) ===
+
+Recipient domain                         q00     q01     q02     q03     q04     q05     q06
+aol.com                                    A       A       A       A       R       A       A
+att.net                                    A       A       A       A       R               A
+barracuda-filter.seed.example              A       A       A       A       R       A       A
+freenet.de                                 A       A       A       A       A       A       A
+gmail.com                                  A       A       A       A       R       A       A
+gmx.com                                    A       A       A       A       R               A
+gmx.de                                     A       A       A       A       R       A       A
+hotmail.com                                A       A       A       A       R       A       A
+icloud.com                                 A       A       A       A       R               A
+interia.pl                                 A       X       X       R       X       X       X
+laposte.net                                A       A       A       R       R       A       A
+libero.it                                  A       A       A       A       A       A       A
+mail.com                                   A       A       A       A       R       A       A
+mail.ru                                    A       R       A       R       R               A
+mailo.com                                  A       A       A       A       R       A       A
+microsoft-eop-filter.seed.example          A       A       A       A       B       A       A
+microsoft365-a.seed.example                A       A       A       A       B       A       A
+microsoft365-c.seed.example                A       A       A       A       B       A       A
+microsoft365-d.seed.example                A       A       A       A       B       A       A
+naver.com                                  A       A       A       R       A       A       A
+onet.pl                                    A       A       A       R       R       A       A
+outlook.com                                A       A       A       A       R               A
+outlook.de                                 A       A       A       A       R               A
+outlook.fr                                 A       A       A       A       R       A       A
+proofpoint-filter.seed.example             A       A       A       A       A       A       A
+protonmail.com                             A       A       A       A       A       A       A
+rambler.ru                                 A       A       A       A       A       A       A
+seznam.cz                                  A       A       A       A       A       A       A
+spamassassin-filter.seed.example           A       A       A       A       A       A       A
+ukr.net                                    A       A       A       A       A       A       A
+virgilio.it                                A       A       A       A       A               A
+vodafonemail.de                            A       A       A       A       A               A
+web.de                                     A       A       A       A       R       A       A
+workmail-b.seed.example                    A       A       A       A       A       A       A
+workspace-4y-b.seed.example                A       A       A       A       R       A       A
+yahoo.com                                  A       A       A       A       R       A       A
+yandex.ru                                  A       A       A       A       R               A
+zoho.com                                   A       A       A       A       R               A
+
+=== Run q2: placement four hours after sending (GlockApps) ===
+
+Provider group (seeds)                 q01     q02     q05     q06
+Amazon WorkMail (1)                      I       S       S       S
+AOL (2)                                  S       S       S       S
+Apple (1)                                I       S       S       S
+att.net (1)                              S       S       S       S
+Exchange (Office365) (4)                 S       N       S       N
+Freenet.de (1)                           S       S       S       S
+Gmail (4 years+) (1)                     I       S       I       S
+Gmail (6 months+) (2)                    I       S       I       S
+gmx.com (1)                              I       S       I       S
+gmx.de (1)                               I       S       I       S
+Google Workspace (4 years+) (1)          I       S       I       S
+Hotmail (2)                              S       S       S       S
+Interia.pl (1)                           N       N       N       N
+Laposte.net (FR) (1)                     S       S       N       N
+Libero.it (1)                            I       S       I       S
+Mail.com (1)                             I       S       I       S
+Mail.ru (1)                              N       N       N       N
+mailo.com (1)                            I       S       S       S
+naver.com (1)                            I       S       I       S
+Onet.pl (1)                              I       I       I       I
+Outlook (2)                              S       S       S       S
+Outlook.de (1)                           S       S       S       S
+Outlook.fr (1)                           S       S       S       S
+Protonmail (1)                           I       S       S       S
+rambler.ru (1)                           S       S       S       S
+Seznam.cz (1)                            I       S       S       S
+ukr.net (1)                              S       S       S       S
+Virgilio.it (1)                          I       S       I       S
+vodafonemail.de (1)                      I       I       I       I
+Web.de (1)                               I       S       I       S
+Yahoo (2)                                S       S       S       S
+Yandex.ru (1)                            S       S       S       S
+Zoho (1)                                 I       N       N       N
+
+Totals over 41 grouped seeds           q01     q02     q05     q06
+  inbox                                 19       2      13       2
+  spam                                  20      32      24      31
+  not delivered                          2       7       4       8
+
+=== Run q2: how Mailgun's delivery ended (events.csv) ===
+
+Recipient domain                         q01     q02     q05     q06
+aol.com                                    A       A       A       A
+att.net                                    A       A       A       A
+barracuda-filter.seed.example              A       A       A       A
+freenet.de                                 A       A       A       A
+gmail.com                                  A       A       A       A
+gmx.com                                    A       A       A       A
+gmx.de                                     A       A       A       A
+hotmail.com                                A       A       A       A
+icloud.com                                 A       A       A       A
+interia.pl                                 X       X       X       X
+laposte.net                                A       A       R       R
+libero.it                                  A       A       A       A
+mail.com                                   A       A       A       A
+mail.ru                                    R       R       R       R
+mailo.com                                  A       A       A       A
+microsoft-eop-filter.seed.example          A       A       A       A
+microsoft365-a.seed.example                A       A       A       A
+microsoft365-c.seed.example                A       A       A       A
+microsoft365-d.seed.example                A       A       A       A
+naver.com                                  A       A       A       A
+onet.pl                                    A       A       A       A
+outlook.com                                A       A       A       A
+outlook.de                                 A       A       A       A
+outlook.fr                                 A       A       A       A
+proofpoint-filter.seed.example             A       A       A       A
+protonmail.com                             A       A       A       A
+rambler.ru                                 A       A       A       A
+seznam.cz                                  A       A       A       A
+spamassassin-filter.seed.example           A       A       A       A
+ukr.net                                    A       A       A       A
+virgilio.it                                A       A       A       A
+vodafonemail.de                            A       A       A       A
+web.de                                     A       A       A       A
+workmail-b.seed.example                    A       A       A       A
+workspace-4y-b.seed.example                A       A       A       A
+yahoo.com                                  A       A       A       A
+yandex.ru                                  A       A       A       A
+zoho.com                                   A       A       A       A
+
