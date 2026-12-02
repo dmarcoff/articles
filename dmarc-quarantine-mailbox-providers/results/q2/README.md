@@ -124,8 +124,46 @@ on 2026-11-30 at about 05:45Z (`headers.csv`). Empty cells: not read in q2.
   `events.csv`). `headers.csv`: the DMARC part of the receivers' headers, some values shortened, without
   seed addresses. Both written to CSV by a script in our private repository,
   which checks the grouped counts against GlockApps' totals for every test.
+- `dmarc.csv`: the receivers' aggregate reports as read in DMARKOFF, one row per case, reporter and
+  authentication result, columns as in q1; from the same script.
 
 ## DMARC aggregate reports
 
-Still due: the reports whose window covers 2026-11-29. The case domains are q1's, so a report's window
-tells the two runs apart; q1's reports all cover 2026-11-25 (Seznam and Zoho 2026-11-24).
+DMARKOFF project 1012, the reports whose window covers 2026-11-29, read 2026-12-01 up to 19:30Z
+(`dmarc.csv`). The case domains are q1's, so a report's window tells the two runs apart: q1's all cover
+2026-11-25 (Seznam and Zoho 2026-11-24). Seznam's window runs from 23:00Z the day before. Microsoft's
+reports came in on 2026-12-01 between 02:18Z (Outlook.com, q01) and 19:26Z (Microsoft 365, q05), 26 to 43.4
+hours after the window closed. Zoho's arrived at 08:11Z the same day; as in q1, they state a window that
+ends before the send (2026-11-28 08:00Z to 2026-11-29 08:00Z) and are filed under 2026-11-28.
+
+| Reporter (messages) | q01 none | q02 quarantine | q05 `pct=0` | q06 `t=y` | Against q1 |
+|---|---|---|---|---|---|
+| Google (5) | none | quarantine | none, `sampled_out` | quarantine | same |
+| Yahoo (5) | none | quarantine | none | quarantine | same |
+| Outlook.com (6) | none | quarantine | none | quarantine | same |
+| Microsoft 365 (5) | none | quarantine | none | quarantine | q01 now in |
+| GMX Mail (2), WEB.DE Mail (1), mail.com (1) | none | quarantine | **quarantine** | quarantine | same |
+| Seznam (1) | none | quarantine | **quarantine** | quarantine | same |
+| Mail.ru (1) | none | quarantine | none | quarantine | q05 new |
+| Amazon SES (WorkMail, 1) | | | **quarantine** | | q1: the control only |
+| Zoho (1) | none | quarantine | **quarantine** | quarantine | q05 new |
+
+Every row fails DMARC: SPF softfails and the only DKIM signature, Mailgun's `d=mailgun.org` (three of
+Google's five copies, all of Yahoo's), doesn't align. As in q1, Microsoft 365's five are the four tenants
+plus one ungrouped seed it also hosts, and Google's fifth is an ungrouped seed on Google Workspace.
+
+- **The reports repeat q1 wherever both runs have one.** `none` for q01 and `quarantine` for q02 at every
+  reporter, and q06 (`t=y`) reported exactly as q02 again. The only override in any report is still
+  Google's `sampled_out` for q05.
+- **`pct=0`, now sent to every address:** `none` from Google (`sampled_out`), Yahoo, Outlook.com, Microsoft
+  365 and Mail.ru; `quarantine` from GMX, WEB.DE, mail.com, Seznam, Zoho and Amazon SES. Against
+  placement: Microsoft 365 filed q05 in Junk as it did q01, United Internet delivered it to the inbox while
+  reporting `quarantine` (as in q1), Seznam and WorkMail put it in spam and Zoho held it, as they did q02.
+- **Mail.ru's report follows the record, not its refusal:** it refused all four cases as spam at SMTP and
+  reported `none` for q01 and q05, `quarantine` for q02 and q06.
+- **Amazon SES reported q05 alone** (2026-11-30 10:44Z, lag 10.7 hours). For q01, q02 and q06 there was none
+  by 2026-12-01 19:30Z, 43 hours past its longest wait (11.5 hours); in q1 it reported only the control.
+  WorkMail put q01 in the inbox and the other three in spam.
+- **No reports** from Interia, which deferred all four cases, from La Poste, nor from the twelve providers
+  that sent none in q1 (Apple, Proton, Libero, Virgilio, Naver, Onet, Yandex, Rambler, ukr.net, freenet,
+  mailo, Vodafone) or the Barracuda and Proofpoint filter seeds.

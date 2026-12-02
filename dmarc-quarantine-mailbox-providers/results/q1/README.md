@@ -137,8 +137,10 @@ DMARKOFF project 1012, the reports whose window covers 2026-11-25, read 2026-11-
 04:25Z and 19:27Z on 2026-11-27, 28 to 43.5 hours after the window closed; for q01 none had arrived by
 23:00Z, 47 hours after, and DMARKOFF dropped no report of the project on arrival. Zoho's reports arrived
 at 19:21Z the same day; they state a window of 2026-11-24 08:00Z to 2026-11-25 08:00Z, which ends before
-the send, as in g4 and g7, and are filed under 2026-11-24. La Poste's (about 2026-12-01) are still due. In parentheses: the messages a report counts,
-where it differs from the case's other reports.
+the send, as in g4 and g7, and are filed under 2026-11-24. La Poste sent none: by 2026-12-02 13:30Z,
+seven days after the send, nothing had arrived for this run (it reported for g1 after about 143 hours, and
+for none of g4, g5 and g7). In parentheses: the messages a report counts, where it differs from the case's
+other reports.
 
 | Reporter (messages) | q00 pass | q01 none | q02 quarantine | q03 `-all` | q04 reject | q05 `pct=0` | q06 `t=y` |
 |---|---|---|---|---|---|---|---|
@@ -176,5 +178,5 @@ Google Workspace. Outlook.com counted five of its six copies of the control.
   hours); for the other six there was none by 2026-11-27 23:00Z, 35 hours past its longest wait (11.5
   hours).
 - **No reports at all** from Apple, Proton, Libero, Virgilio, Naver, Onet, Yandex, Rambler, ukr.net,
-  freenet, mailo, Vodafone or the Barracuda and Proofpoint filter seeds. Onet's header (applied
+  freenet, mailo, Vodafone, La Poste or the Barracuda and Proofpoint filter seeds. Onet's header (applied
   quarantine, inbox) and Proton's (`dis=none`, spam) can't be checked against a report.

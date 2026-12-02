@@ -48,7 +48,7 @@ Each run folder has:
 - **`dns.json`**: the case records when the run was sent. q1: resolved through 1.1.1.1 at 14:00:50, after the second switch; q2: asked of each of the zone's four Route 53 name servers right before sending, with `servers` listing those that gave the answer.
 - **`glockapps.csv`**: GlockApps' placement four hours after sending, per case and provider group: `seeds`, `inbox`, `other` (a tab), `spam`, `not_delivered` (refused, deferred, or accepted and not seen; `events.csv` tells which) and, for q1, `not_sent` (q05's remainder).
 - **`headers.csv`**: the DMARC part of the headers GlockApps showed for one seed per provider, and the receivers' own verdict headers: `case`, `provider_group`, `placement`, `header`, `value`. Some values are shortened (`...`). Nothing that names a seed address is kept.
-- **`dmarc.csv`** (q1): the receivers' aggregate reports as read in DMARKOFF, one row per case, reporter and authentication result: `case`, `report_date` (the UTC day the report's window begins), `reporter`, `messages`, `disposition`, `dmarc`, `spf_result`, `spf_domain`, `dkim_result`, `dkim_domain_selector`, `policy_override`.
+- **`dmarc.csv`**: the receivers' aggregate reports as read in DMARKOFF, one row per case, reporter and authentication result: `case`, `report_date` (the UTC day the report's window begins), `reporter`, `messages`, `disposition`, `dmarc`, `spf_result`, `spf_domain`, `dkim_result`, `dkim_domain_selector`, `policy_override`.
 
 The four files besides `events.csv` were written by scripts in our private repository from GlockApps' results, the headers and the reports. GlockApps' provider groups cover 41 of the 46 seeds; the other five are filter seeds without a group, which appear in `events.csv` only.
 
