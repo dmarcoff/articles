@@ -12,6 +12,7 @@ The code is under the MIT License and the data and documentation under CC BY 4.0
 | [broken-spf-records-mailbox-providers](broken-spf-records-mailbox-providers/) | What Mailbox Providers Really Do With Broken SPF Records: We Tested 21 of Them (October 2026) |
 | [spf-dmarc-top-100k-domains-2026](spf-dmarc-top-100k-domains-2026/) | SPF and DMARC in the Tranco Top 100,000: Our October 2026 DNS Snapshot (October 2026) |
 | [who-clicks-email-links](who-clicks-email-links/) | Who Clicks Your Email Links? A Test Across 130 Seeds (GlockApps blog, November 2026) |
+| [dmarc-quarantine-mailbox-providers](dmarc-quarantine-mailbox-providers/) | What DMARC p=quarantine Actually Does: We Tested 21 Providers (not published yet) |
 
 ## How to cite
 

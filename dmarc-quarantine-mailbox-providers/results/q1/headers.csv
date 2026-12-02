@@ -1,0 +1,66 @@
+case,provider_group,placement,header,value
+q06,Amazon WorkMail,spam,Authentication-Results,dmarc=fail header.from=q06.mailpath.io
+q02,Apple,spam,Authentication-Results,dmarc.icloud.com; dmarc=fail header.from=q02.mailpath.io
+q02,Apple,spam,X-Dmarc-Info,pass=fail; dmarc-policy=quarantine; s=r0; d=r0; pdomain=q02.mailpath.io
+q02,Apple,spam,X-Spam-Flag,yes
+q06,Apple,spam,X-Dmarc-Info,pass=fail; dmarc-policy=quarantine; s=r0; d=r0; pdomain=q06.mailpath.io
+q06,Apple,spam,X-Spam-Flag,yes
+q01,Exchange (Office365),spam,Authentication-Results,dmarc=fail action=none header.from=q01.mailpath.io;compauth=fail reason=001
+q01,Exchange (Office365),spam,X-Ms-Exchange-Organization-Scl,5
+q01,Exchange (Office365),spam,X-Microsoft-Antispam-Mailbox-Delivery,dest:J ... RF:JunkEmail
+q05,Exchange (Office365),spam,Authentication-Results,dmarc=fail action=none header.from=q05.mailpath.io;compauth=fail reason=001
+q05,Exchange (Office365),spam,X-Ms-Exchange-Organization-Scl,5
+q05,Exchange (Office365),spam,X-Microsoft-Antispam-Mailbox-Delivery,dest:J ... RF:JunkEmail
+q02,Freenet.de,spam,Authentication-Results,"iprev=pass only, no dmarc result"
+q02,Freenet.de,spam,X-Spamaction,add header
+q01,Gmail (4 years+),inbox,Authentication-Results,dmarc=fail (p=NONE sp=NONE dis=NONE) header.from=q01.mailpath.io
+q02,Gmail (4 years+),spam,Authentication-Results,dmarc=fail (p=QUARANTINE sp=QUARANTINE dis=QUARANTINE) header.from=q02.mailpath.io
+q05,Gmail (4 years+),inbox,Authentication-Results,dmarc=fail (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=q05.mailpath.io
+q06,Gmail (4 years+),spam,Authentication-Results,dmarc=fail (p=QUARANTINE sp=QUARANTINE dis=QUARANTINE) header.from=q06.mailpath.io
+q02,gmx.de,spam,Authentication-Results,dmarc=fail header.from=q02.mailpath.io policy.dmarc=quarantine
+q02,gmx.de,spam,X-Spam-Flag,YES
+q05,gmx.de,inbox,Authentication-Results,dmarc=fail header.from=q05.mailpath.io policy.dmarc=quarantine
+q01,Hotmail,spam,Authentication-Results,dmarc=fail action=none header.from=q01.mailpath.io;compauth=fail reason=001
+q01,Hotmail,spam,X-Ms-Exchange-Organization-Scl,5
+q01,Hotmail,spam,X-Microsoft-Antispam-Mailbox-Delivery,dest:J ... RF:JunkEmail
+q02,Hotmail,spam,Authentication-Results,dmarc=fail action=quarantine header.from=q02.mailpath.io;compauth=fail reason=000
+q02,Hotmail,spam,X-Ms-Exchange-Organization-Scl,7
+q02,Hotmail,spam,X-Microsoft-Antispam-Mailbox-Delivery,dest:J ... RF:JunkEmail
+q05,Hotmail,spam,Authentication-Results,dmarc=fail action=none header.from=q05.mailpath.io;compauth=fail reason=001
+q05,Hotmail,spam,X-Ms-Exchange-Organization-Scl,5
+q05,Hotmail,spam,X-Microsoft-Antispam-Mailbox-Delivery,dest:J ... RF:JunkEmail
+q06,Hotmail,spam,Authentication-Results,dmarc=fail action=quarantine header.from=q06.mailpath.io;compauth=fail reason=000
+q06,Hotmail,spam,X-Ms-Exchange-Organization-Scl,7
+q06,Hotmail,spam,X-Microsoft-Antispam-Mailbox-Delivery,dest:J ... RF:JunkEmail
+q02,Laposte.net (FR),spam,Authentication-Results,"dmarc=fail reason=""SPF is not aligned, DKIM is not aligned"""
+q02,Libero.it,spam,X-Iol-Dmarc,fail_quarantine con il dominio q02.mailpath.io
+q05,Libero.it,inbox,X-Iol-Dmarc,fail_monitor con il dominio q05.mailpath.io
+q06,Libero.it,spam,X-Iol-Dmarc,fail_quarantine con il dominio q06.mailpath.io
+q02,Mail.ru,spam,Authentication-Results,dmarc=fail header.from=test@q02.mailpath.io
+q02,Mail.ru,spam,X-Mailru-Dmarc-Auth,dmarc=fail header.from=test@q02.mailpath.io
+q02,Mail.ru,spam,X-Mras,PROBABLE_SPAM
+q02,mailo.com,spam,(none),no authentication or spam header
+q02,naver.com,spam,Authentication-Results,dmarc=fail (p=QUARANTINE sp=QUARANTINE dis=QUARANTINE) header.from=q02.mailpath.io
+q05,naver.com,inbox,Authentication-Results,dmarc=fail (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=q05.mailpath.io
+q06,naver.com,spam,Authentication-Results,dmarc=fail (p=QUARANTINE sp=QUARANTINE dis=QUARANTINE) header.from=q06.mailpath.io
+q02,Onet.pl,inbox,Authentication-Results,"dmarc=fail policy.published-domain-policy=quarantine policy.applied-disposition=quarantine policy.evaluated-disposition=quarantine (p=quarantine,d=quarantine,d.eval=quarantine) policy.policy-from=p header.from=q02.mailpath.io"
+q02,Onet.pl,inbox,Authentication-Results,"dmarc=fail reason=""No valid SPF, No valid DKIM"" header.from=q02.mailpath.io (policy=quarantine)"
+q05,Onet.pl,inbox,Authentication-Results,"dmarc=fail policy.published-domain-policy=quarantine policy.applied-disposition=none policy.evaluated-disposition=none (p=quarantine,d=none,d.eval=none) policy.policy-from=p header.from=q05.mailpath.io"
+q05,Onet.pl,inbox,Authentication-Results,"dmarc=fail reason=""No valid SPF, No valid DKIM"" header.from=q05.mailpath.io (policy=none)"
+q06,Onet.pl,inbox,Authentication-Results,"dmarc=fail policy.published-domain-policy=quarantine policy.applied-disposition=quarantine policy.evaluated-disposition=quarantine (p=quarantine,d=quarantine,d.eval=quarantine) policy.policy-from=p header.from=q06.mailpath.io"
+q06,Onet.pl,inbox,Authentication-Results,"dmarc=fail reason=""No valid SPF, No valid DKIM"" header.from=q06.mailpath.io (policy=quarantine)"
+q01,Protonmail,inbox,Authentication-Results,dmarc=fail (p=none dis=none) header.from=q01.mailpath.io
+q02,Protonmail,spam,Authentication-Results,dmarc=fail (p=quarantine dis=none) header.from=q02.mailpath.io
+q02,Protonmail,spam,X-Spam,Yes
+q05,Protonmail,spam,Authentication-Results,dmarc=fail (p=quarantine dis=none) header.from=q05.mailpath.io
+q02,rambler.ru,spam,X-Spam,yes
+q02,Seznam.cz,spam,(none),no authentication or spam header
+q02,ukr.net,spam,Authentication-Results,dmarc=fail (p=quarantine sp=) header.from=test@q02.mailpath.io
+q02,ukr.net,spam,X-Ukrnet-Yellow,16
+q02,vodafonemail.de,inbox,Authentication-Results,dkim=none; dkim-atps=neutral
+q01,Yahoo,spam,Authentication-Results,dmarc=fail(p=NONE) header.from=q01.mailpath.io
+q02,Yahoo,spam,Authentication-Results,dmarc=fail(p=QUARANTINE) header.from=q02.mailpath.io
+q05,Yahoo,spam,Authentication-Results,dmarc=fail(p=QUARANTINE) header.from=q05.mailpath.io
+q06,Yahoo,spam,Authentication-Results,dmarc=fail(p=QUARANTINE) header.from=q06.mailpath.io
+q02,Yandex.ru,spam,Authentication-Results,"spf=softfail only, no dmarc result"
+q02,Yandex.ru,spam,X-Yandex-Spam,4

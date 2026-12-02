@@ -1,0 +1,93 @@
+# What do receivers do with a message that fails DMARC under p=quarantine? Runs q1 (and q2, decided
+# after q1).
+#
+# g5 answered this for p=reject: most receivers refused the message during or after the SMTP session.
+# RFC 9989 lets a receiver deliver a quarantined message to spam, hold it somewhere the recipient
+# doesn't look, or apply its own local policy, and says nothing about which. Microsoft Learn says
+# Microsoft 365 honors p=quarantine by default with DmarcQuarantineAction=Quarantine, the admin
+# quarantine, not the Junk folder (MoveToJmf); the GlockApps tenants' own settings are unknown.
+#
+# Three views of every message: what the receiver says it applied (Authentication-Results), what it
+# reports (aggregate report disposition and override), and where the message is (SMTP reply, GlockApps
+# placement). The comparison that isolates the policy is q02 against q01: a message that fails DMARC
+# can go to spam without any policy, so only the difference shows what quarantine itself does.
+#
+# All cases fail SPF on an address from the documentation range (RFC 5737) that matches no sender, as
+# in g5, and none signs DKIM for its own domain. Mailgun's own d=mailgun.org signature goes only to
+# Gmail, the Yahoo family and United Internet (g1), and isn't aligned. ~all is the main failure: in g5
+# Onet, Interia and Naver refused -all citing SPF whatever DMARC said, so q03 checks that under
+# quarantine and the other cases leave the decision to DMARC. q04 is the same day's p=reject reference.
+#
+# Phase 2 (in run q1, decided on 2026-11-25): q05 publishes the legacy pct=0, q06 RFC 9989's
+# t=y. By RFC 9989 section 4.7, t=y on p=quarantine asks the receiver to apply none instead, so a
+# receiver that reads t= treats q06 like q01. pct=50 isn't tested: one message per seed can't measure
+# a sampling rate.
+#
+# The subdomains are new, so their DMARC reports don't mix with earlier runs and none has a history.
+# Each publishes its own _dmarc record; mailpath.io keeps p=reject; sp=reject, which doesn't apply to
+# a subdomain with its own record. Add every qNN.mailpath.io to the DMARKOFF project before sending, or
+# its reports are dropped as unpaid (m15 and m17 in g2 and g3).
+#
+# The case records leave Mailgun out, so Mailgun's periodic re-check can mark the domains unverified
+# mid-run, as it did c05/c06 in g4: verify with Mailgun's own SPF first, switch right before sending.
+#
+# Expected, written before sending (g5's p=reject results in brackets):
+#   Outlook.com, Hotmail: q02/q03 Junk [550 5.7.509 at SMTP]; q01 Junk or inbox.
+#   Microsoft 365: q02/q03 250 and missing from the seed (admin quarantine), if the tenant keeps the
+#     defaults [250, then bounced 5.7.509].
+#   Gmail, Google Workspace: q02/q03 spam, Authentication-Results dis=QUARANTINE [550 5.7.26].
+#   Yahoo, AOL, AT&T: spam [554 5.7.9].
+#   Apple, GMX, WEB.DE, mail.com, La Poste, Mail.ru, Zoho, mailo, Barracuda: spam or refused, the main
+#     open question [all refused].
+#   Onet, Interia, Naver: q03 refused citing SPF as in g5, q02 per policy.
+#   T-Online, Vodafone: inbox for all, no DMARC result in the headers [inbox].
+#   Libero, Virgilio, ukr.net, freenet: spam for all failing cases [spam].
+#   q05, q06: like q02 where pct= and t= are ignored, like q01 where they are read.
+
+experiment: dmarc-quarantine
+domain: mailpath.io
+via: mailgun
+mx: ["10 mxa.mailgun.org.", "10 mxb.mailgun.org."]
+dmarc: "v=DMARC1; p=quarantine; rua=mailto:{{.RUA}}"
+from_local: test
+subject: "Mailpath delivery test"
+
+cases:
+  - id: q00
+    name: control, SPF pass, p=quarantine
+    spf: ["v=spf1 include:_spf.mailgun.org -all"]
+    expect: SPF pass, DMARC pass. The day's placement for a new domain that passes
+
+  - id: q01
+    name: SPF softfail (~all), no DKIM, p=none
+    spf: ["v=spf1 ip4:192.0.2.1 ~all"]
+    dmarc: "v=DMARC1; p=none; rua=mailto:{{.RUA}}"
+    expect: DMARC fail with no policy to apply. What the receiver does on its own
+
+  - id: q02
+    name: SPF softfail (~all), no DKIM, p=quarantine
+    spf: ["v=spf1 ip4:192.0.2.1 ~all"]
+    expect: DMARC fail under quarantine. The main case; compare with q01
+
+  - id: q03
+    name: SPF fail (-all), no DKIM, p=quarantine
+    spf: ["v=spf1 ip4:192.0.2.1 -all"]
+    expect: as q02, except receivers that refuse -all on SPF before DMARC (Onet, Interia, Naver in g5)
+
+  - id: q04
+    name: SPF softfail (~all), no DKIM, p=reject
+    spf: ["v=spf1 ip4:192.0.2.1 ~all"]
+    dmarc: "v=DMARC1; p=reject; rua=mailto:{{.RUA}}"
+    expect: refused as m22 in g5. The same day's reject reference
+
+  - id: q05
+    name: SPF softfail (~all), no DKIM, p=quarantine with pct=0
+    spf: ["v=spf1 ip4:192.0.2.1 ~all"]
+    dmarc: "v=DMARC1; p=quarantine; pct=0; rua=mailto:{{.RUA}}"
+    expect: like q01 where pct is read (RFC 7489 applies the next lower policy), like q02 where ignored
+
+  - id: q06
+    name: SPF softfail (~all), no DKIM, p=quarantine with t=y
+    spf: ["v=spf1 ip4:192.0.2.1 ~all"]
+    dmarc: "v=DMARC1; p=quarantine; t=y; rua=mailto:{{.RUA}}"
+    expect: like q01 where t= is read (RFC 9989 applies none), like q02 where ignored

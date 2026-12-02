@@ -1,0 +1,293 @@
+{
+  "records": [
+    {
+      "name": "q00.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=spf1 include:_spf.mailgun.org -all"
+      ],
+      "ok": true
+    },
+    {
+      "name": "q00.mailpath.io",
+      "type": "MX",
+      "answer": [
+        "10 mxb.mailgun.org.",
+        "10 mxa.mailgun.org."
+      ],
+      "ok": true
+    },
+    {
+      "name": "_dmarc.q00.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=DMARC1; p=quarantine; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com"
+      ],
+      "ok": true
+    },
+    {
+      "name": "q01.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=spf1 ip4:192.0.2.1 ~all"
+      ],
+      "ok": true
+    },
+    {
+      "name": "q01.mailpath.io",
+      "type": "MX",
+      "answer": [
+        "10 mxb.mailgun.org.",
+        "10 mxa.mailgun.org."
+      ],
+      "ok": true
+    },
+    {
+      "name": "_dmarc.q01.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=DMARC1; p=none; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com"
+      ],
+      "ok": true
+    },
+    {
+      "name": "q02.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=spf1 ip4:192.0.2.1 ~all"
+      ],
+      "ok": true
+    },
+    {
+      "name": "q02.mailpath.io",
+      "type": "MX",
+      "answer": [
+        "10 mxa.mailgun.org.",
+        "10 mxb.mailgun.org."
+      ],
+      "ok": true
+    },
+    {
+      "name": "_dmarc.q02.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=DMARC1; p=quarantine; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com"
+      ],
+      "ok": true
+    },
+    {
+      "name": "q03.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=spf1 ip4:192.0.2.1 -all"
+      ],
+      "ok": true
+    },
+    {
+      "name": "q03.mailpath.io",
+      "type": "MX",
+      "answer": [
+        "10 mxb.mailgun.org.",
+        "10 mxa.mailgun.org."
+      ],
+      "ok": true
+    },
+    {
+      "name": "_dmarc.q03.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=DMARC1; p=quarantine; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com"
+      ],
+      "ok": true
+    },
+    {
+      "name": "q04.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=spf1 ip4:192.0.2.1 ~all"
+      ],
+      "ok": true
+    },
+    {
+      "name": "q04.mailpath.io",
+      "type": "MX",
+      "answer": [
+        "10 mxb.mailgun.org.",
+        "10 mxa.mailgun.org."
+      ],
+      "ok": true
+    },
+    {
+      "name": "_dmarc.q04.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=DMARC1; p=reject; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com"
+      ],
+      "ok": true
+    },
+    {
+      "name": "q05.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=spf1 ip4:192.0.2.1 ~all"
+      ],
+      "ok": true
+    },
+    {
+      "name": "q05.mailpath.io",
+      "type": "MX",
+      "answer": [
+        "10 mxa.mailgun.org.",
+        "10 mxb.mailgun.org."
+      ],
+      "ok": true
+    },
+    {
+      "name": "_dmarc.q05.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=DMARC1; p=quarantine; pct=0; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com"
+      ],
+      "ok": true
+    },
+    {
+      "name": "q06.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=spf1 ip4:192.0.2.1 ~all"
+      ],
+      "ok": true
+    },
+    {
+      "name": "q06.mailpath.io",
+      "type": "MX",
+      "answer": [
+        "10 mxb.mailgun.org.",
+        "10 mxa.mailgun.org."
+      ],
+      "ok": true
+    },
+    {
+      "name": "_dmarc.q06.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=DMARC1; p=quarantine; t=y; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com"
+      ],
+      "ok": true
+    },
+    {
+      "name": "smtp._domainkey.q00.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArRIr8INLzp9jMFNn+SJJuX5owIv9IYtJ6PI2NsqbpXpptZ/90wd2g3ZCKfk2Dt4h9Ld/m3FOuDaJxGfGwxR9nWZwGjncC2rowFns4R/P4z2KIj9YSoV53gTrEEehJ16xy6mLc/O2H/BrZKnZrYnVbZtCNSIcW5b44gcMMr6mZr9h6P1bBIce3BhqATdU7I2O1IsgSek8ViH5xLQf3r4b73GiXGxxd7LpM3vgOYACseRged1LRwkukgB3/BEdx6weiADDN3M99zklE3nQ6T3bBuvhzgxoksogfL2/j99ALrvQpvrSe7V9eOFCQaSKhekNv5Qvm3syJBH2Tlk5S1xF5wIDAQAB"
+      ],
+      "ok": true
+    },
+    {
+      "name": "email.q00.mailpath.io",
+      "type": "CNAME",
+      "answer": [
+        "mailgun.org."
+      ],
+      "ok": true
+    },
+    {
+      "name": "pic._domainkey.q01.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvaqaHcUfxrC4eq15vUyTDZ7Kf6mwCjoqKewA8CEVnmdwNLasCQYN4o59OfyFFF9NXWnh1UiKGMFavVBnd0ZX84szV7899v2dRQqD+i0QWGm5ZWLMn8ZVUpFJum9dTi6nsOM/EzBhL8DLW+4pyVTEaQ2OKjk4pF3ItQidf334oaA2FOa38+f0vw0X5eY5uKlSaAcOCUrvgCGVHDwmlZqZeGDC9qdcStv7JWIPGBSPDnPy92KtRzQ+bA0Q/gWdywbs2l35I1NRkrChLQ4gwno1TK0AG4wey0anZE5s1cF5kvjVFSJx4mpmtUFi5wwKu5/vTulIAsEKI7H92qCJ3pkS+QIDAQAB"
+      ],
+      "ok": true
+    },
+    {
+      "name": "email.q01.mailpath.io",
+      "type": "CNAME",
+      "answer": [
+        "mailgun.org."
+      ],
+      "ok": true
+    },
+    {
+      "name": "pic._domainkey.q02.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnlf8P5bIsk9/rXeLIKJYejQjGlG+mwOA3n8z6ojLL409ttoaJojDhQnKvGxJrQ3Tq4UHtnNugHHw3qy2ULHk/Bb+go3Y28VU1ZcjZSjpV6khfPX/A0i6mucQLpahR37toUQ8ukybDwQK3r15QqzC78J+naZLDwkJKSi8AHbM7vPQeBNgydxlks5X+ZVAlEsmlvn+NiQsqt6ldqinpIskuILXoHnY0TaRZhs65A5mJvN4epyd1fwcuRLZW313zmiC2FmpNjS0O9cBTmteUrk4+79Qz7ZSCjKk+2uGfdLeuKOj+SN6a3aMmUrgkS6RHU5p6XPtOK0Kd/lcCahI0SqUeQIDAQAB"
+      ],
+      "ok": true
+    },
+    {
+      "name": "email.q02.mailpath.io",
+      "type": "CNAME",
+      "answer": [
+        "mailgun.org."
+      ],
+      "ok": true
+    },
+    {
+      "name": "k1._domainkey.q03.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArOlO0Avsh/xE9odC4+6Xc16OpZf57p35TOEWMJD9GLrkq4rEADG9WWhZ89V3+MjRMmWp0qyeoiHSbwsobPY7Y55Wk3x4OaoexJb8S1nLrdVu9TK6ViDVj//dIMJykRJ/Q1rr7C65valk1o37XB6VsPJMFRXjPRlfoTa5BFg7WCl2vBV5YlnUypVNGs4SwmQjHZbg5Zwok+ZnJ9SALo3aFJT9gbgzrAbGRFPWWQm1o7fYIv0YZTLzbRzv6vmk/+13pTfwDTOehDWgT4m+Lsrx/aD59VA6rHSLTnmBFB5NaUJagG9q1TyQTIAuUpvCnAytVewxHN/Di1WWHhv+KLxdrwIDAQAB"
+      ],
+      "ok": true
+    },
+    {
+      "name": "email.q03.mailpath.io",
+      "type": "CNAME",
+      "answer": [
+        "mailgun.org."
+      ],
+      "ok": true
+    },
+    {
+      "name": "mailo._domainkey.q04.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsyZvUyd6mW1bTdgv9oczZpMtd/ZWyITnWui0saOMHm5Op4CAGl+mmvnks0ebtG+94yA1G0aRF0W1whFUAC9rAUB8e2KC4Ml2SJKmi41OkuukHrTZyTqRqWJn4K2TS81fenTJzomp7Sds/FwHjWDURFqLpmSojBhvYiI2gIsjcjXAeXj5MYtxcdBMqyVVeXXBWa6Vp6hqTEpM/8tE04By5BGSXCSgEGVAxizYUX9W8rmfYTqkT1yfwkU9nF4hShQmP2A3+iXNzNsLPzeCLM6AWClIhweTMT8Wfp4JZ/W7Dpkw9XHFY68cqkj1QZbcpfYA17A60ISj2GEqF5F6Y/pSzQIDAQAB"
+      ],
+      "ok": true
+    },
+    {
+      "name": "email.q04.mailpath.io",
+      "type": "CNAME",
+      "answer": [
+        "mailgun.org."
+      ],
+      "ok": true
+    },
+    {
+      "name": "k1._domainkey.q05.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxZaN8HzMCx0psTH+rheBr3qfZQyJ5qG7REGJ6sZefDIkffzi1/G/62b7R02cEwcQWD92IV+EcDLdo8khunx9+rqKenEjhVIG2X5PMU7gUmjn2Pm2XBIz5eYZvRwwCk14c5+6+YEe+Uagr4sw1WFo+Q4Oj6Ypbo7eEzQJpz1qqSnmSsjxW06tOHzVkrDh14y5I07BKGcv0yQPuxX/v6VVsY31Y0qSYDTISoTZDlrc1wf/a6jjGnmMlr98lusDCY7n/linq9SOBKVw/6tABn+uRBOBY6QZhraEoAE+iyA1vIKD/R1+GPX8rK+1nAcMKk2A3QVbpnsRJDaO7BfE7JoIGwIDAQAB"
+      ],
+      "ok": true
+    },
+    {
+      "name": "email.q05.mailpath.io",
+      "type": "CNAME",
+      "answer": [
+        "mailgun.org."
+      ],
+      "ok": true
+    },
+    {
+      "name": "mx._domainkey.q06.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwt0js80D6UOQzgObyH2/OCsqAGHJesug6hthdOlgYqOC9NRliSOMRzB2IDpRQZCtFQz02TnxwuuTXGVR/yx+xKKvcwN3JFN7t2Hdh77vYBkmZ7GFYMLIGssihzjoyU7dFBYlJ1zTNd8vph0EhwEsA4xaprng43g+YHLQkAJcb5An4OzQ0CTXfAkADeQLJzqVPEUoFz3zfcKLbcbF+UmGnUbtzdEfsNlUgUvlRovtsSSMzdSVgL3CanUSmI0B26B5l7BgjL7gsDgQTSlOlQHWW5aVQ0R50Toj3XaUgPaXryKhLVZLKBdg1Dcu9Nuc9ZXa0AIxa1dzG1JOBJ++UXEOlwIDAQAB"
+      ],
+      "ok": true
+    },
+    {
+      "name": "email.q06.mailpath.io",
+      "type": "CNAME",
+      "answer": [
+        "mailgun.org."
+      ],
+      "ok": true
+    }
+  ],
+  "resolver": "1.1.1.1:53",
+  "time": "2026-11-25T14:00:50.488176Z"
+}
