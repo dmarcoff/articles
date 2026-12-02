@@ -26,8 +26,11 @@ q05,Hotmail,spam,X-Microsoft-Antispam-Mailbox-Delivery,... RF:JunkEmail
 q05,Libero.it,inbox,X-Iol-Dmarc,fail_monitor ...
 q05,naver.com,inbox,Authentication-Results,dmarc=fail (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=q05.mailpath.io
 q05,naver.com,inbox,X-Suspicious-Sender,yes
+q02,Onet.pl,inbox,X-Disposition-Quarantine,Quarantined due to DMARC policy
+q02,Onet.pl,inbox,X-Rspamd-Pre-Result,... module=dmarc; Action set by DMARC
 q05,Onet.pl,inbox,Authentication-Results,dmarc=fail policy.published-domain-policy=quarantine policy.applied-disposition=none policy.evaluated-disposition=none ... header.from=q05.mailpath.io
 q05,Onet.pl,inbox,Authentication-Results,dmarc=fail ... header.from=q05.mailpath.io (policy=none)
+q05,Onet.pl,inbox,X-Disposition-Quarantine,(absent)
 q06,Onet.pl,inbox,Authentication-Results,dmarc=fail policy.published-domain-policy=quarantine policy.applied-disposition=quarantine policy.evaluated-disposition=quarantine ... header.from=q06.mailpath.io
 q06,Onet.pl,inbox,X-Disposition-Quarantine,Quarantined due to DMARC policy
 q06,Onet.pl,inbox,X-Rspamd-Pre-Result,... module=dmarc; Action set by DMARC

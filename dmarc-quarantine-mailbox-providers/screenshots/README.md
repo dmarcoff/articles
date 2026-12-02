@@ -1,6 +1,6 @@
 # Screenshots
 
-Images used in the article. 01-04 were taken on 2026-11-28 from Mailgun's logs of run q1, 06 on 2026-11-29 from DMARKOFF. Seed addresses are hidden: the local part replaced with dots, and the domains of GlockApps' own seeds with labels. The images use shorter labels than the data (`m365-a.seed.example` and `m365-b.seed.example` for two Microsoft 365 tenants, `barracuda.seed.example` for `barracuda-filter.seed.example`). Mailgun shows times in UTC+3.
+Images used in the article. 01-04 were taken on 2026-11-28 from Mailgun's logs of run q1, 05 on 2026-12-02 from GlockApps' Header view, 06 on 2026-11-29 from DMARKOFF. Seed addresses are hidden: the local part replaced with dots, and the domains of GlockApps' own seeds with labels. The images use shorter labels than the data (`m365-a.seed.example` and `m365-b.seed.example` for two Microsoft 365 tenants, `barracuda.seed.example` for `barracuda-filter.seed.example`). Mailgun shows times in UTC+3, GlockApps in UTC+4.
 
 | File | Case | What it shows | How it was made |
 |---|---|---|---|
@@ -8,6 +8,5 @@ Images used in the article. 01-04 were taken on 2026-11-28 from Mailgun's logs o
 | `02-mailgun-q03-all-refusals.png` | q1 q03 | `-all` under `p=quarantine` refused by Interia (`5.7.1 … SPF`), La Poste (`5.7.20`, DKIM not configured), Naver (`5.7.1 … SPF check failed`), Onet (`5.7.23 … SPF fail`) and Mail.ru (spam) | Mailgun logs, failed events for q03 at those five domains (freenet's `457` greylisting left out); local parts replaced with dots, including the one in Onet's bounce address; Mail.ru's support token and error code shortened with an ellipsis, as in 03 |
 | `03-mailgun-q01-interia-mailru.png` | q1 q01 | `p=none`: Interia defers seven times with `451 4.4.0 … Deferred due to SPF unsafe` until Mailgun gives up (`Too old`), Mail.ru refuses it as spam | Mailgun logs, failed events for q01 at interia.pl and mail.ru; Mail.ru's support token, error code and ID shortened with an ellipsis |
 | `04-mailgun-barracuda-held-vs-passed.png` | q1, all cases | The Barracuda filter seed: q00, q05 and q01 accepted with the next server's `250 OK id=…`, q06, q02 and q03 with a bare `OK (…)`, q04 `blocked` | Mailgun logs, delivered and failed events at the Barracuda seed |
+| `05-glockapps-q02-onet-applied-quarantine.png` | q1 q02 | Onet's headers for the quarantined message, which it delivered to the inbox: `X-Disposition-Quarantine: Quarantined due to DMARC policy` and `policy.applied-disposition=quarantine` | GlockApps' Header view of the Onet seed, filtered by "disposition"; the local part replaced with dots in `To` and in Mailgun's return path, the search box hidden |
 | `06-dmarkoff-q05-pct0-by-reporter.png` | q1 q05 (`pct=0`) | The receivers' reports for `pct=0`: Google `none` with the override `sampled_out`, Outlook.com `none` without a reason, WEB.DE, mail.com, GMX and Seznam `quarantine` | DMARKOFF source details for q05.mailpath.io, Reporter tab; six of nine rows (Microsoft 365 and Yahoo hidden, Google's one-message row is on the next page) |
-
-The article's screenshot 05 (GlockApps' Header view) isn't taken yet.

@@ -106,13 +106,15 @@ GlockApps' Header view, one seed per provider, read 2026-11-25 18:00Z to 18:15Z 
 | Outlook.com | `action=none`, SCL 5 | `action=quarantine`, SCL 7 | `action=none`, SCL 5 | `action=quarantine`, SCL 7 |
 | Microsoft 365 | `action=none`, SCL 5 | held, no headers | `action=none`, SCL 5 | held, no headers |
 | Naver | | `dis=QUARANTINE` | `dis=NONE` | `dis=QUARANTINE` |
-| Onet | | `policy.applied-disposition=quarantine` | `applied-disposition=none` | `applied-disposition=quarantine` |
+| Onet | | `policy.applied-disposition=quarantine`, `X-Disposition-Quarantine` | `applied-disposition=none` | `applied-disposition=quarantine`, `X-Disposition-Quarantine` |
 | Libero | | `X-Iol-Dmarc: fail_quarantine` | `fail_monitor` | `fail_quarantine` |
 | Proton | `(p=none dis=none)` | `(p=quarantine dis=none)`, `X-Spam: Yes` | `(p=quarantine dis=none)` | |
 
 - **The receivers that write a disposition agree with the placement table:** none for `pct=0`,
   quarantine for `t=y`.
-- **Onet says it applied quarantine and still files the message in the inbox** (q02, q06).
+- **Onet says it applied quarantine and still files the message in the inbox** (q02, q06), and adds
+  `X-Disposition-Quarantine: Quarantined due to DMARC policy` to both (seen on 2026-12-02, when every Onet
+  message of both runs was checked for it; q01 and q05 have none).
 - **Proton writes `dis=none` under every policy** and still files q02 and q05 in spam.
 - **GMX, Yahoo, Apple and ukr.net write only the published policy:** GMX's `policy.dmarc=quarantine`
   is the same for q02 (spam) and q05 (inbox). La Poste, Mail.ru and WorkMail write `dmarc=fail` without a
