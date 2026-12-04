@@ -45,10 +45,13 @@ q05,naver.com,inbox,Authentication-Results,dmarc=fail (p=QUARANTINE sp=QUARANTIN
 q06,naver.com,spam,Authentication-Results,dmarc=fail (p=QUARANTINE sp=QUARANTINE dis=QUARANTINE) header.from=q06.mailpath.io
 q02,Onet.pl,inbox,Authentication-Results,"dmarc=fail policy.published-domain-policy=quarantine policy.applied-disposition=quarantine policy.evaluated-disposition=quarantine (p=quarantine,d=quarantine,d.eval=quarantine) policy.policy-from=p header.from=q02.mailpath.io"
 q02,Onet.pl,inbox,Authentication-Results,"dmarc=fail reason=""No valid SPF, No valid DKIM"" header.from=q02.mailpath.io (policy=quarantine)"
+q02,Onet.pl,inbox,X-Disposition-Quarantine,Quarantined due to DMARC policy
 q05,Onet.pl,inbox,Authentication-Results,"dmarc=fail policy.published-domain-policy=quarantine policy.applied-disposition=none policy.evaluated-disposition=none (p=quarantine,d=none,d.eval=none) policy.policy-from=p header.from=q05.mailpath.io"
 q05,Onet.pl,inbox,Authentication-Results,"dmarc=fail reason=""No valid SPF, No valid DKIM"" header.from=q05.mailpath.io (policy=none)"
+q05,Onet.pl,inbox,X-Disposition-Quarantine,(absent)
 q06,Onet.pl,inbox,Authentication-Results,"dmarc=fail policy.published-domain-policy=quarantine policy.applied-disposition=quarantine policy.evaluated-disposition=quarantine (p=quarantine,d=quarantine,d.eval=quarantine) policy.policy-from=p header.from=q06.mailpath.io"
 q06,Onet.pl,inbox,Authentication-Results,"dmarc=fail reason=""No valid SPF, No valid DKIM"" header.from=q06.mailpath.io (policy=quarantine)"
+q06,Onet.pl,inbox,X-Disposition-Quarantine,Quarantined due to DMARC policy
 q01,Protonmail,inbox,Authentication-Results,dmarc=fail (p=none dis=none) header.from=q01.mailpath.io
 q02,Protonmail,spam,Authentication-Results,dmarc=fail (p=quarantine dis=none) header.from=q02.mailpath.io
 q02,Protonmail,spam,X-Spam,Yes

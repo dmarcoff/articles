@@ -86,7 +86,8 @@ seeds, two were not seen for q02 and q06 and none for q01 and q05: Barracuda and
 ## Receiver headers
 
 GlockApps' Header view, one seed per provider, read 2026-11-29 by 20:06Z; Apple's seed in all four cases
-on 2026-11-30 at about 05:45Z (`headers.csv`). Empty cells: not read in q2.
+on 2026-11-30 at about 05:45Z, and Onet's `X-Disposition-Quarantine` in every case on 2026-12-02
+(`headers.csv`). Empty cells: not read in q2.
 
 | Provider | q01 none | q02 quarantine | q05 `pct=0` | q06 `t=y` |
 |---|---|---|---|---|
@@ -94,7 +95,7 @@ on 2026-11-30 at about 05:45Z (`headers.csv`). Empty cells: not read in q2.
 | Google Workspace | | | `dis=NONE`, inbox | |
 | Hotmail | | | `action=none`, SCL 5, Junk | |
 | Naver | | | `dis=NONE`, inbox | |
-| Onet | | | `applied-disposition=none`, inbox | `applied-disposition=quarantine`, `X-Disposition-Quarantine`, inbox |
+| Onet | | `X-Disposition-Quarantine`, inbox | `applied-disposition=none`, inbox | `applied-disposition=quarantine`, `X-Disposition-Quarantine`, inbox |
 | Libero, Virgilio | | | `X-Iol-Dmarc: fail_monitor`, inbox | |
 | gmx.com | | | `policy.dmarc=quarantine`, inbox | |
 | Apple | `dmarc-policy=none`, `MOVE_TO_FOLDER/INBOX`, score 2.422 | `dmarc-policy=quarantine`, `DMARCINFO/Junk`, 4.424 | the same as q02, record quoted with `pct=0` | the same as q02, record quoted with `t=y` |
@@ -109,7 +110,8 @@ on 2026-11-30 at about 05:45Z (`headers.csv`). Empty cells: not read in q2.
   q05. q05 still went to spam with the same spam score (101) as q01 in the inbox; the headers don't show
   why.
 - **Onet applies quarantine to `t=y` in full** (applied and evaluated disposition, `X-Disposition-Quarantine:
-  Quarantined due to DMARC policy`, rspamd's DMARC action) and still delivers it to the inbox.
+  Quarantined due to DMARC policy`, rspamd's DMARC action) and still delivers it to the inbox. q02 carries
+  the same `X-Disposition-Quarantine` and DMARC action, as in q1; q01 and q05 carry neither.
 - **Google Workspace, Naver, Onet, Italiaonline and Outlook.com write `none` for `pct=0`,** as in q1 for
   those read then; Google Workspace and Virgilio are new. United Internet writes `policy.dmarc=quarantine`
   for q05 and delivers it to the inbox (gmx.com now, GMX.de in q1).
