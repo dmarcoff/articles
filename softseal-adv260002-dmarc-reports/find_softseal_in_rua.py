@@ -3,7 +3,7 @@
 
 usage: find_softseal_in_rua.py REPORTS [--since 2026-10-01] [--until 2026-12-06] > review.tsv
 REPORTS is a folder, read with its subfolders, or one file: .xml, .xml.gz, .zip, or archives inside a .zip. Hidden files
-and folders are ignored. Python standard library only; nothing leaves your machine. The table goes to stdout, all notes to stderr.
+and folders are ignored, in a .zip too. Python standard library only; nothing leaves your machine. The table goes to stdout, all notes to stderr.
 
 A record is listed when all of this holds:
   1. source_ip is in the ranges of spf.protection.outlook.com
@@ -11,8 +11,9 @@ A record is listed when all of this holds:
   3. policy_evaluated doesn't say dkim=pass: DMARC passed on SPF alone. A missing value is a defect of the
      report: the record is listed as "missing" and counted separately
 Reports that end before --since build the baseline: the *.onmicrosoft.com tenants whose signatures verified on your own
-Microsoft 365 mail, separately for each From: domain. Reports that start after --until stay in the list and get "yes" in
-the "after fix" column, so that you can compare the two periods.
+Microsoft 365 mail, separately for each From: domain. A report that starts before --since and has no valid end date may
+reach past it, so it isn't used as baseline: its records are listed, and a note names it. Reports that start after
+--until stay in the list and get "yes" in the "after fix" column, so that you can compare the two periods.
 
 Labels, the most interesting first. Every signature is judged on its own, and the first label that fits is used:
   UNKNOWN TENANT, VERIFIED      a signature of an *.onmicrosoft.com tenant that the baseline doesn't have, and it verified
@@ -62,7 +63,7 @@ def documents(data, where, stats, depth=0):
         if data[:2] == b"PK":
             with zipfile.ZipFile(io.BytesIO(data)) as z:
                 for m in z.infolist():
-                    if m.is_dir() or pathlib.PurePosixPath(m.filename).name.startswith("."):
+                    if m.is_dir() or any(x.startswith(".") and x != ".." for x in pathlib.PurePosixPath(m.filename).parts):
                         continue
                     try:
                         with z.open(m) as f:
@@ -141,7 +142,8 @@ def utc_day(seconds):
 
 
 def period(root):
-    """The first and the last day a report covers. A report that ends at midnight doesn't cover the next day."""
+    """The first and the last day a report covers. A report that ends at midnight doesn't cover the next day.
+    The last day is None if the report has no valid end."""
     begin, end = (text(root, f"report_metadata/date_range/{t}") for t in ("begin", "end"))
     try:
         day = utc_day(int(begin))
@@ -150,9 +152,9 @@ def period(root):
     if day < "2012":            # the year DMARC was published
         raise ValueError("no valid date_range/begin")
     try:
-        return day, max(day, utc_day(int(end) - 1))
+        return day, utc_day(int(end) - 1) if int(end) > int(begin) else None
     except (ValueError, OverflowError, OSError):
-        return day, day
+        return day, None
 
 
 def records(path, stats):
@@ -175,7 +177,9 @@ def records(path, stats):
                 stats["copies"] += 1; continue
             seen.add(digest)
             stats["reports"] += 1
-            stats["in period"] += stats["since"] <= last and day <= stats["until"]
+            stats["in period"] += stats["since"] <= (last or day) and day <= stats["until"]
+            if last is None and day < stats["since"]:
+                note(f"no valid date_range/end in {where}: it starts before {stats['since']} and may reach past it, so it isn't used as baseline")
             reporter = printable(text(root, "report_metadata/org_name"))[:100]
             if reporter[:1] in ("=", "+", "-", "@"):        # a formula in a spreadsheet
                 reporter = "'" + reporter
@@ -252,7 +256,7 @@ def main():
             unchecked += 1
         elif not microsoft or r["spf_eval"] != "pass":
             continue
-        elif r["last"] < a.since:
+        elif r["last"] and r["last"] < a.since:
             baseline[r["from"]] |= {tenant(d) for d, res in r["dkim"] if res == "pass" and tenant(d)}
         elif r["dkim_eval"] != "pass":
             found.append(r)
@@ -260,14 +264,14 @@ def main():
     if not stats["reports"]:
         sys.exit("No DMARC aggregate report was read, so there is no result.")
     if not stats["in period"]:
-        note(f"None of the reports covers a day between {a.since} and {a.until}, so this says nothing about that period.")
+        note(f"None of the reports is known to cover a day between {a.since} and {a.until}, so this says nothing about that period.")
     missing = sum(not r["dkim_eval"] for r in found)
-    note(f"{total} records read, {len(found)} to review since {a.since}: {len(found) - missing} passed DMARC on Microsoft SPF alone, "
+    note(f"{total} records read, {len(found)} to review: {len(found) - missing} passed DMARC on Microsoft SPF alone, "
          f"{missing} have no DKIM evaluation in the report")
     if unchecked:
         note(f"{unchecked} records couldn't be checked: no valid source_ip or no SPF evaluation in the report")
     for d in sorted({r["from"] for r in found if not baseline[r["from"]]}):
-        note(f"No baseline for {d or '-'}: no verified tenant signature on its Microsoft 365 mail in reports from before {a.since}, "
+        note(f"No baseline for {d or '-'}: no verified tenant signature on its Microsoft 365 mail in reports that end before {a.since}, "
              "so its own tenant is listed as unknown.")
     print("label", "day", "after fix", "reporter", "count", "from", "envelope_to", "source_ip", "dkim evaluated", "dkim signatures", sep="\t")
     for r in sorted(found, key=lambda r: r["day"]):

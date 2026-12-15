@@ -29,7 +29,7 @@ The first command checks your reports. Put `> review.tsv` after it to save the t
 2. `policy_evaluated` says `spf` is `pass`, so the receiver found an aligned SPF pass;
 3. `policy_evaluated` doesn't say `dkim` is `pass`.
 
-Give it reports from August and September too, if you have them. Reports that end before `--since` (1 October 2026 by default) are the baseline: the Microsoft 365 tenants whose signatures verified on your own mail, separately for each From domain. Reports that start after `--until` (6 December 2026, Guardio's date for Microsoft's fix) are marked in the `after fix` column. Both options take `YYYY-MM-DD`.
+Give it reports from August and September too, if you have them. Reports that end before `--since` (1 October 2026 by default) are the baseline: the Microsoft 365 tenants whose signatures verified on your own mail, separately for each From domain. A report that starts before `--since` and has no valid end date may reach past it, so it isn't used as baseline: its records are listed, and a note names it. Reports that start after `--until` (6 December 2026, Guardio's date for Microsoft's fix) are marked in the `after fix` column. Both options take `YYYY-MM-DD`.
 
 The first label that fits is used:
 
@@ -56,7 +56,7 @@ The table goes to standard output, tab-separated, one line per record:
 | `dkim evaluated` | The DKIM result in `policy_evaluated`, `missing` if it isn't there |
 | `dkim signatures` | Every signing domain with its result |
 
-Notes go to standard error: how many reports and records were read, every file that was skipped and why, how many records couldn't be checked because `source_ip` or the SPF evaluation is missing, the From domains without a baseline, and whether any report covers the period at all. Hidden files and folders are ignored without a note. If no report could be read, the script says so and exits with an error. Byte-identical copies of a report are counted once if it has a `report_id`.
+Notes go to standard error: how many reports and records were read, every file that was skipped and why, how many records couldn't be checked because `source_ip` or the SPF evaluation is missing, the From domains without a baseline, and whether any report covers the period at all. Hidden files and folders are ignored without a note, inside a `.zip` too. If no report could be read, the script says so and exits with an error. Byte-identical copies of a report are counted once if it has a `report_id`.
 
 Things to know when you read the result:
 

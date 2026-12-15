@@ -99,7 +99,7 @@ class Rua(unittest.TestCase):
 
     def test_missing_evaluation_is_counted_apart(self):
         notes, _ = self.run_on(self.base, report("2026-11-10", rec("example.org", dkim_eval=""), rec("example.org"), rec("example.org")))
-        self.assertIn("3 to review since 2026-10-01: 2 passed DMARC on Microsoft SPF alone, 1 have no DKIM evaluation", notes[1])
+        self.assertIn("3 to review: 2 passed DMARC on Microsoft SPF alone, 1 have no DKIM evaluation", notes[1])
 
     def test_missing_baseline_is_named_per_domain(self):
         notes, rows = self.run_on(self.base, report("2026-11-10", rec("example.org", (), "example.org"), rec("second.example", [(OTHER, "pass")], "second.example")))
@@ -185,6 +185,25 @@ class Rua(unittest.TestCase):
             self.assertEqual([r["label"] for r in rows], ["UNKNOWN TENANT, VERIFIED"] * 2)
         _, rows = self.run_on(self.base, report("2026-09-30", rec("example.org", [(OTHER, "pass")])), november)     # ends at midnight
         self.assertEqual([r["label"] for r in rows], ["known"])
+
+    def test_report_without_a_valid_end_is_not_baseline(self):
+        november = report("2026-11-10", rec("example.org", [(OTHER, "pass")]))
+        whole = report("2026-09-30", rec("example.org", [(OTHER, "pass")]), hour=16)
+        begin, end = (whole.split(b"<%s>" % t)[1].split(b"<")[0] for t in (b"begin", b"end"))
+        for bad in (b"", b"<end/>", b"<end>x</end>", b"<end>1</end>", b"<end>" + begin + b"</end>", b"<end>" + b"9" * 30 + b"</end>"):
+            notes, rows = self.run_on(self.base, whole.replace(b"<end>" + end + b"</end>", bad), november)
+            self.assertEqual([(r["day"], r["label"]) for r in rows], [("2026-09-30", "UNKNOWN TENANT, VERIFIED"), ("2026-11-10", "UNKNOWN TENANT, VERIFIED")], bad)
+            self.assertEqual(len([n for n in notes if n.startswith("no valid date_range/end in")]), 1, bad)
+        notes, rows = self.run_on(self.base, november.replace(b"<end>", b"<end>x"))      # starts after --since: the end changes nothing
+        self.assertEqual(len(rows), 1); self.assertFalse([n for n in notes if "date_range/end" in n])
+        for r, covered in ((november, True), (whole, False)):       # on its own, it counts for the day it starts on
+            notes, rows = self.run_on(r.replace(b"<end>", b"<end>x"))
+            self.assertEqual(len(rows), 1); self.assertEqual(not [n for n in notes if n.startswith("None of the reports")], covered)
+
+    def test_hidden_names_in_a_zip(self):
+        members = (".a.xml", ".hidden/a.xml", "sub/.hidden/a.xml", "__MACOSX/._a.xml", "sub/b.xml", "./c.xml", "../d.xml")
+        _, rows, _ = self.run_files({"a.zip": zipped({m: self.good.replace(b"Test", pathlib.PurePosixPath(m).name.encode()) for m in members})})
+        self.assertEqual(sorted(r["reporter"] for r in rows), ["b.xml", "c.xml", "d.xml"])
 
     def test_dates(self):
         for begin in (b"0", b"", b"x", b"9" * 30):
