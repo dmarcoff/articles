@@ -56,6 +56,41 @@
       "resource_type": "publication"
     },
     {
+      "identifier": "https://dmarkoff.com/blog/spf-dmarc-bounce-codes-mailbox-providers",
+      "relation": "isSupplementTo",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://dmarkoff.com/blog/spf-dmarc-top-100k-domains-2026",
+      "relation": "isSupplementTo",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://dmarkoff.com/blog/spf-softfail-vs-hardfail-dmarc-reject",
+      "relation": "isSupplementTo",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://dmarkoff.com/blog/spf-record-syntax",
+      "relation": "isSupplementTo",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://dmarkoff.com/blog/multiple-spf-records",
+      "relation": "isSupplementTo",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://dmarkoff.com/blog/dmarc-quarantine-mailbox-providers",
+      "relation": "isSupplementTo",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://dmarkoff.com/blog/softseal-adv260002-dmarc-reports",
+      "relation": "isSupplementTo",
+      "resource_type": "publication"
+    },
+    {
       "identifier": "10.14722/ndss.2019.23386",
       "relation": "cites",
       "resource_type": "publication-conferencepaper"

@@ -1,6 +1,6 @@
 # SoftSeal (ADV260002): data and a script for your DMARC reports
 
-Aggregate tables and a script behind the DMARKOFF blog article *SoftSeal (ADV260002): Why DMARC Passed and What to Check in Your Reports*. The article isn't published yet; this README will link it once it is.
+Aggregate tables and a script behind the DMARKOFF blog article [SoftSeal (ADV260002): Why DMARC Passed and What to Check in Your Reports](https://dmarkoff.com/blog/softseal-adv260002-dmarc-reports).
 
 SoftSeal is [Guardio's name](https://guard.io/labs/softseal---microsoft-365-flaw-let-attackers-forge-emails-from-major-brands) for a Microsoft 365 flaw, advisory [ADV260002](https://msrc.microsoft.com/update-guide/vulnerability/ADV260002), that let attackers send mail in other domains' names through Microsoft's shared outbound servers. SPF passed at the receiver, and so did DMARC. This folder holds two things:
 
@@ -114,4 +114,8 @@ This folder:
 
 > Markau, A. (2026). *SoftSeal (ADV260002): data and a script for DMARC reports* [Data set]. GitHub. https://github.com/dmarcoff/articles/tree/main/softseal-adv260002-dmarc-reports
 
-If you use the counts, cite the Tranco paper above as well. A citation for the article will be added here once it is published. For licensing, see [License](../README.md#license) in the repository README.
+The article:
+
+> Markau, A. (2026, December 15). *SoftSeal (ADV260002): Why DMARC Passed and What to Check in Your Reports*. DMARKOFF blog. https://dmarkoff.com/blog/softseal-adv260002-dmarc-reports
+
+If you use the counts, cite the Tranco paper above as well. For licensing, see [License](../README.md#license) in the repository README.

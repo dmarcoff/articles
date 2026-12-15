@@ -1,6 +1,6 @@
 # DMARC p=quarantine at mailbox providers: data
 
-Data behind the DMARKOFF blog article *What DMARC p=quarantine Actually Does: We Tested 21 Providers*, which isn't published yet.
+Data behind the DMARKOFF blog article [What DMARC p=quarantine Actually Does: We Tested 21 Providers](https://dmarkoff.com/blog/dmarc-quarantine-mailbox-providers).
 
 On 25 and 29 November 2026 we sent mail that fails DMARC from subdomains of `mailpath.io` through Mailgun's shared IPs to 47 GlockApps addresses: 41 seed mailboxes at 21 mailbox providers, five filter seeds and GlockApps' monitoring address. Each subdomain published its own DMARC record: `p=none`, `p=quarantine`, `p=reject`, and quarantine with the legacy `pct=0` or RFC 9989's `t=y`. Every case but the control failed SPF on an address that matches no sender and had no aligned DKIM signature, so it failed DMARC with nothing to fall back on. This folder holds what we recorded for every message: Mailgun's delivery events, where it landed, the DMARC part of the receivers' headers, and the receivers' own aggregate reports.
 
@@ -84,6 +84,8 @@ This folder:
 
 > Markau, A. (2026). *DMARC p=quarantine at mailbox providers: data* [Data set]. GitHub. https://github.com/dmarcoff/articles/tree/main/dmarc-quarantine-mailbox-providers
 
-The article will be added here once it is published.
+The article:
+
+> Markau, A. (2026, December 10). *What DMARC p=quarantine Actually Does: We Tested 21 Providers*. DMARKOFF blog. https://dmarkoff.com/blog/dmarc-quarantine-mailbox-providers
 
 For licensing, see [License](../README.md#license) in the repository README.

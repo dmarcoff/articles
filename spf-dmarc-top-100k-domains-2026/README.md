@@ -1,6 +1,6 @@
 # SPF and DMARC in the Tranco top 100,000: data
 
-Aggregate tables behind the DMARKOFF blog article *SPF and DMARC in the Tranco Top 100,000: Our October 2026 DNS Snapshot*. The article isn't published yet; this README will link it once it is.
+Aggregate tables behind the DMARKOFF blog article [SPF and DMARC in the Tranco Top 100,000: Our October 2026 DNS Snapshot](https://dmarkoff.com/blog/spf-dmarc-top-100k-domains-2026).
 
 On 27 October 2026 we queried the DNS of the first 100,000 domains of the Tranco list [W3ZV9](https://tranco-list.eu/list/W3ZV9/1000000) for SPF, DMARC and its reporting addresses, MX, MTA-STS, TLS-RPT, BIMI and DNSSEC. 99,441 domains were analyzed. This folder holds every count the article quotes or charts, the queries that produced them and the list we used to match DMARC reporting addresses to organizations.
 
@@ -85,7 +85,7 @@ Each is included by one domain. We don't publish the names.
 
 ## Syntax errors by cause
 
-Added on 7 November 2026, after release 1.0.1, for the DMARKOFF blog article *SPF Record Syntax: Mechanisms, Qualifiers, Modifiers and Common Errors*, which isn't published yet. The numbers of the census article don't change.
+Added on 7 November 2026, after release 1.0.1, for the DMARKOFF blog article [SPF Record Syntax: Mechanisms, Qualifiers, Modifiers and Common Errors](https://dmarkoff.com/blog/spf-record-syntax). The numbers of the census article don't change.
 
 The 355 records come from the query above the scan health list in [queries.sql](queries.sql), run on the same scan on 7 November 2026. We decoded each record's TXT escapes (the scan stores a non-breaking space as `\194\160`) and ran it through the SPF parser of our record checker, the one behind the [SPF Checker](https://dmarkoff.com/tools/spf-checker), in its version of 5 November 2026. The parser isn't published. Each domain is counted once, by the first error the parser reported, and the errors are grouped into the causes in `spf_syntax_errors.csv`. 98 records have more than one error; the later ones aren't counted.
 
@@ -110,4 +110,8 @@ This folder:
 
 > Markau, A. (2026). *SPF and DMARC in the Tranco top 100,000: data* [Data set]. GitHub. https://github.com/dmarcoff/articles/tree/main/spf-dmarc-top-100k-domains-2026
 
-If you use these counts, cite the Tranco paper above as well. A citation for the article will be added here once it is published. For licensing, see [License](../README.md#license) in the repository README.
+The article:
+
+> Markau, A. (2026, November 11). *SPF and DMARC in the Tranco Top 100,000: Our October 2026 DNS Snapshot*. DMARKOFF blog. https://dmarkoff.com/blog/spf-dmarc-top-100k-domains-2026
+
+If you use these counts, cite the Tranco paper above as well. For licensing, see [License](../README.md#license) in the repository README.

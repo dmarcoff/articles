@@ -2,9 +2,9 @@
 
 Data behind the DMARKOFF blog article [What Mailbox Providers Really Do With Broken SPF Records: We Tested 21 of Them](https://dmarkoff.com/blog/broken-spf-records-mailbox-providers).
 
-A follow-up article on the receivers' bounce codes, not published yet, reads the receivers' replies from the same `smtp.csv` and `events.csv`.
+A follow-up article, [What the Bounce Says: SPF and DMARC Bounce Codes From 21 Mailbox Providers](https://dmarkoff.com/blog/spf-dmarc-bounce-codes-mailbox-providers), reads the receivers' replies from the same `smtp.csv` and `events.csv`.
 
-Runs g5 and g6 are the data of *SPF ~all vs -all: Does Softfail Weaken DMARC p=reject? We Tested 20 Providers*, and run g7 is planned for *Multiple SPF Records: Why Two v=spf1 Records Break SPF and How to Merge Them*. Neither article is published yet.
+Runs g5 and g6 are the data of [SPF ~all vs -all Under DMARC p=reject: We Tested 20 Providers](https://dmarkoff.com/blog/spf-softfail-vs-hardfail-dmarc-reject), and run g7 is the data of [Multiple SPF Records: Why Two v=spf1 Records Break SPF and How to Merge Them](https://dmarkoff.com/blog/multiple-spf-records).
 
 Between 21 and 23 October 2026 we sent about 3,800 test messages from 26 subdomains of `mailpath.io`, 13 SPF configurations on each of two sending paths, to GlockApps seed mailboxes at 21 mailbox providers and five spam filters. Every subdomain had `p=reject` and, except for one control per path, no aligned DKIM signature, so DMARC depended on SPF alone. This folder holds what we recorded: every SMTP reply, where each message landed, the authentication results in the seeds' headers, and the receivers' own DMARC aggregate reports.
 
