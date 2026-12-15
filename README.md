@@ -13,6 +13,7 @@ The code is under the MIT License and the data and documentation under CC BY 4.0
 | [spf-dmarc-top-100k-domains-2026](spf-dmarc-top-100k-domains-2026/) | SPF and DMARC in the Tranco Top 100,000: Our October 2026 DNS Snapshot (October 2026) |
 | [who-clicks-email-links](who-clicks-email-links/) | Who Clicks Your Email Links? A Test Across 130 Seeds (GlockApps blog, November 2026) |
 | [dmarc-quarantine-mailbox-providers](dmarc-quarantine-mailbox-providers/) | What DMARC p=quarantine Actually Does: We Tested 21 Providers (not published yet) |
+| [softseal-adv260002-dmarc-reports](softseal-adv260002-dmarc-reports/) | SoftSeal (ADV260002): Why DMARC Passed and What to Check in Your Reports (not published yet) |
 
 ## How to cite
 

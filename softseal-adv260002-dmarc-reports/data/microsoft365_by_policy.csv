@@ -1,0 +1,11 @@
+rank_group,dmarc_policy,domains,record_on_parent,no_rua,spf_permerror,dkim_key,dkim_cname_without_key,dkim_no_microsoft_cname,dkim_unknown
+1-10000,reject,648,0,29,30,491,7,149,1
+1-10000,quarantine,448,0,30,27,331,5,112,0
+1-10000,none,406,1,64,27,256,5,143,2
+1-10000,no_record,123,0,123,9,29,2,92,0
+1-10000,invalid,0,0,0,0,0,0,0,0
+10001-100000,reject,5145,0,363,227,3860,61,1218,6
+10001-100000,quarantine,4889,2,520,315,3705,58,1126,0
+10001-100000,none,5052,25,1233,425,3035,78,1936,3
+10001-100000,no_record,1679,0,1679,90,384,17,1278,0
+10001-100000,invalid,3,0,1,0,0,0,3,0

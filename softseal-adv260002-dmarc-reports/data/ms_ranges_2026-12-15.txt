@@ -1,0 +1,13 @@
+# spf.protection.outlook.com TXT, resolved 2026-12-15 09:09:38 UTC (same answer from the scan resolver and from 1.1.1.1)
+# the record was identical in the 2026-10-27 scan
+40.92.0.0/15
+40.107.0.0/16
+52.100.0.0/15
+52.102.0.0/16
+52.103.0.0/17
+104.47.0.0/17
+2a01:111:f400::/48
+2a01:111:f403::/49
+2a01:111:f403:8000::/51
+2a01:111:f403:c000::/51
+2a01:111:f403:f000::/52

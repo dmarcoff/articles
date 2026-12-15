@@ -1,0 +1,3 @@
+rank_group,listed,analyzed,include_own_record,include_nested,not_counted_neutral,not_counted_ip4_ranges,not_counted_not_evaluated
+1-10000,10000,9953,1387,238,0,129,4
+10001-100000,90000,89488,15012,1756,2,888,79

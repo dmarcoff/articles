@@ -5,12 +5,14 @@ title: "DMARKOFF articles: data and scripts"
 abstract: >-
   Data and scripts behind articles on the DMARKOFF blog about SPF and DMARC:
   a comparison of free SPF checkers against RFC 7208, a test of how mailbox
-  providers handle broken SPF records, and a DNS snapshot of SPF and DMARC
-  across the Tranco top 100,000 domains (October 2026), and a test of what
+  providers handle broken SPF records, a DNS snapshot of SPF and DMARC
+  across the Tranco top 100,000 domains (October 2026), a test of what
   mailbox providers do with mail that fails DMARC under p=quarantine, pct=0
-  and t=y (November 2026); and, for an article on the GlockApps blog, a test
-  of which mail filters open the links in an email before the recipient does
-  (November 2026). One folder per article.
+  and t=y (November 2026), and, for SoftSeal (Microsoft ADV260002), a count
+  of the domains in the same list with Microsoft 365 in SPF and a script
+  that checks DMARC aggregate reports (December 2026); and, for an article
+  on the GlockApps blog, a test of which mail filters open the links in an
+  email before the recipient does (November 2026). One folder per article.
 authors:
   - family-names: Markau
     given-names: Aliaksandr
@@ -19,8 +21,8 @@ url: "https://github.com/dmarcoff/articles"
 repository-code: "https://github.com/dmarcoff/articles"
 license: CC-BY-4.0
 doi: 10.5281/zenodo.23809122
-version: 1.2.1
-date-released: 2026-12-04
+version: 1.3.0
+date-released: 2026-12-15
 keywords:
   - SPF
   - DMARC
@@ -33,6 +35,10 @@ keywords:
   - List-Unsubscribe
   - DMARC quarantine
   - RFC 9989
+  - SoftSeal
+  - ADV260002
+  - Microsoft 365
+  - DKIM
 references:
   - type: conference-paper
     title: "Tranco: A Research-Oriented Top Sites Ranking Hardened Against Manipulation"

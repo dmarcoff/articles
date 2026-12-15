@@ -1,0 +1,40 @@
+top 10,000
+  analyzed                                                     9,953 of  10,000   99.5%
+  Microsoft 365 in SPF                                         1,625 of   9,953   16.3%
+    in the domain's own record                                 1,387 of   9,953   13.9%
+    only through another include or a redirect                   238 of   9,953    2.4%
+ of the domains with Microsoft 365 in SPF:
+  DMARC policy: reject                                           648 of   1,625   39.9%
+  DMARC policy: quarantine                                       448 of   1,625   27.6%
+  DMARC policy: none                                             406 of   1,625   25.0%
+  DMARC policy: no_record                                        123 of   1,625    7.6%
+  DMARC policy: invalid                                            0 of   1,625    0.0%
+  published Microsoft 365 DKIM key                             1,107 of   1,625   68.1%
+  policy reject and a published key                              491 of   1,625   30.2%
+  no DMARC record, or no valid rua in the record found           246 of   1,625   15.1%
+  DMARC record on a parent domain                                  1 of   1,625    0.1%
+  SPF evaluation ends in permerror                                93 of   1,625    5.7%
+ of the domains with Microsoft 365 in SPF and policy reject:
+  published Microsoft 365 DKIM key                               491 of     648   75.8%
+  no valid rua address                                            29 of     648    4.5%
+
+top 100,000
+  analyzed                                                    99,441 of 100,000   99.4%
+  Microsoft 365 in SPF                                        18,393 of  99,441   18.5%
+    in the domain's own record                                16,399 of  99,441   16.5%
+    only through another include or a redirect                 1,994 of  99,441    2.0%
+ of the domains with Microsoft 365 in SPF:
+  DMARC policy: reject                                         5,793 of  18,393   31.5%
+  DMARC policy: quarantine                                     5,337 of  18,393   29.0%
+  DMARC policy: none                                           5,458 of  18,393   29.7%
+  DMARC policy: no_record                                      1,802 of  18,393    9.8%
+  DMARC policy: invalid                                            3 of  18,393    0.0%
+  published Microsoft 365 DKIM key                            12,091 of  18,393   65.7%
+  policy reject and a published key                            4,351 of  18,393   23.7%
+  no DMARC record, or no valid rua in the record found         4,042 of  18,393   22.0%
+  DMARC record on a parent domain                                 28 of  18,393    0.2%
+  SPF evaluation ends in permerror                             1,150 of  18,393    6.3%
+ of the domains with Microsoft 365 in SPF and policy reject:
+  published Microsoft 365 DKIM key                             4,351 of   5,793   75.1%
+  no valid rua address                                           392 of   5,793    6.8%
+
