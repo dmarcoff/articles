@@ -21,8 +21,8 @@ url: "https://github.com/dmarcoff/articles"
 repository-code: "https://github.com/dmarcoff/articles"
 license: CC-BY-4.0
 doi: 10.5281/zenodo.23809122
-version: 1.3.0
-date-released: 2026-12-15
+version: 1.3.1
+date-released: 2026-12-16
 keywords:
   - SPF
   - DMARC

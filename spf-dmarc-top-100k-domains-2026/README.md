@@ -24,7 +24,8 @@ It prints every share in the article with its numerator and denominator. The out
 - **Non-null MX:** at least one MX record that isn't a null MX (RFC 7505). It's a DNS-defined subset, not a list of domains that send mail.
 - **SPF lookups:** the DNS-querying terms evaluated for a sender the record doesn't list: the documentation address `192.0.2.1` with the envelope sender `postmaster@` plus the domain. That evaluation reaches every term, nested includes included, and a `redirect` where one applies (a `redirect` is ignored when the record has an `all` term), and the count continues past 10. Sender- or IP-dependent macros are expanded with those values; 2,844 single records use macros in their own terms. The counts are estimates from the checker's evaluation model. The include costs in `spf_includes_top50.csv` count the include term itself plus everything it pulls in, as published on the scan day.
 - **SPF permerror:** one of five checks fails, the ones the checker treats as causes of permerror: syntax, two or more records, an include or redirect target without an SPF record, the lookup limit (which a loop, such as an include of the record itself, also fails) and the void-lookup limit. Other critical findings, such as `+all`, don't make SPF fail. 4,241 of the 71,117 analyzed domains with an SPF record have permerror (`counts.csv`).
-- **DMARC record:** found with the DNS tree walk of RFC 9989. A record found only in the domain's own TXT records, with nothing at `_dmarc`, is *misplaced*. A `p=` value receivers don't recognize is *malformed*. Legacy tags such as `pct` are reported as published.
+- **DMARC record:** found with the DNS tree walk of RFC 9989. A record found only in the domain's own TXT records, with nothing at `_dmarc`, is *misplaced*. A `p=` value receivers don't recognize is *malformed*. Legacy tags such as `pct` are reported as published. A domain with two or more DMARC records counts as having none, even when a record higher up would apply (5 domains). 38 domains are covered by a record with the version in another letter case, such as `v=dmarc1`; we count them, although RFC 9989, section 4.7, says to ignore such a record.
+- **DMARC policy:** the `p` value of the domain's own record. 237 domains have no record of their own and are covered by one higher up, for example at `gov` or `gov.in`. They count as having a DMARC record, and their policy is that record's `sp` value, or its `p` if it has no `sp`, as RFC 9989, section 4.10.1, specifies for subdomains that exist. `sp` differs from `p` for 118 of them. Releases before 1.3.1 used `p`; see [Corrections](#corrections).
 - **Reporting addresses:** each `rua` address is grouped by its organizational domain under the Public Suffix List. *Own* means the same organizational domain as the policy domain; anything else is *outside*. Outside addresses are checked for the authorization record of RFC 9990, section 4 (`<policy domain>._report._dmarc.<report domain>`, wildcards included).
 - **Outside destinations** are matched to organizations with [rua-organizations.csv](rua-organizations.csv): 108 organizational domains, each a DMARC `vendor`, an `in-house` sister domain (such as youtube.com reporting to google.com), a `government` collector or personal `mailbox` addresses at a mailbox provider. Organizations not in the list are *unidentified*. A domain with several addresses can fall into several groups.
 - **BIMI:** the record at the default selector; the mark certificate from its `a=` URL, one per domain, with the expiry date read from the certificate itself.
@@ -35,7 +36,7 @@ All files are in [data/](data/). Counts are domains unless the column says other
 
 | File | In the article | Columns |
 |---|---|---|
-| `populations.csv` | lead, key numbers, first table | `group` (analyzed, non_null_mx, no_mx, null_mx), domains with SPF, with a DMARC record, with `p=reject` or `p=quarantine` |
+| `populations.csv` | lead, key numbers, first table | `group` (analyzed, non_null_mx, no_mx, null_mx), domains with SPF, with a DMARC record, with a `reject` or `quarantine` policy |
 | `rank_groups.csv` | rank group table | analyzed domains, non-null MX, one SPF record, two or more, DMARC record at `_dmarc`, misplaced DMARC record, BIMI record |
 | `counts.csv` | single figures | `measure`, `value`, `note` |
 | `spf_lookups.csv` | Figure 1 | single SPF records by lookups; `20+` is 20 or more |
@@ -47,7 +48,7 @@ All files are in [data/](data/). Counts are domains unless the column says other
 | `dmarc_policy_by_rank_mx.csv` | Figure 3 | domains with a non-null MX by rank group and policy (`no_record` for no DMARC record) |
 | `dmarc_policy_by_rank_all.csv` | not charted | the same for all analyzed domains |
 | `dmarc_malformed_p.csv` | DMARC section | malformed `p=` values as written, lowercased |
-| `dmarc_enforcing.csv` | DMARC section | domains with `p=reject` or `p=quarantine` by their `sp` value (a missing `sp` counts as the `p` value), legacy `pct` below 100 and `pct=0`, and SPF `permerror` on the domain itself by scope |
+| `dmarc_enforcing.csv` | DMARC section | domains with a `reject` or `quarantine` policy by the `sp` value of the record that covers them (a missing `sp` counts as the `p` value), legacy `pct` below 100 and `pct=0`, and SPF `permerror` on the domain itself by scope |
 | `dmarc_pct_below_100.csv` | DMARC section | DMARC records by `pct` value, for values below 100 |
 | `rua_by_rank.csv` | Figure 4 | domains with a DMARC record by rank group and where their `rua` addresses point |
 | `dmarc_policy_by_rua.csv` | Figure 5 | domains with a DMARC record by whether they have a `rua` address, and policy |
@@ -90,6 +91,26 @@ Added on 7 November 2026, after release 1.0.1, for the DMARKOFF blog article [SP
 The 355 records come from the query above the scan health list in [queries.sql](queries.sql), run on the same scan on 7 November 2026. We decoded each record's TXT escapes (the scan stores a non-breaking space as `\194\160`) and ran it through the SPF parser of our record checker, the one behind the [SPF Checker](https://dmarkoff.com/tools/spf-checker), in its version of 5 November 2026. The parser isn't published. Each domain is counted once, by the first error the parser reported, and the errors are grouped into the causes in `spf_syntax_errors.csv`. 98 records have more than one error; the later ones aren't counted.
 
 The causes are our grouping of the parser's messages, and another parser could put a few records elsewhere. The examples use documentation addresses and example names, not the records we found. As with the other tables, the records themselves aren't published.
+
+## Corrections
+
+**1.3.1, 16 December 2026.** Releases before this one counted the 237 domains covered by a DMARC record higher up under that record's `p` value. RFC 9989, section 4.10.1, applies `sp` to them, and they now count under it:
+
+| All 99,441 analyzed domains | Before | Now |
+|---|---:|---:|
+| `reject` | 21,569 | 21,456 |
+| `quarantine` | 17,026 | 17,023 |
+| `none` | 21,134 | 21,250 |
+| `reject` or `quarantine` | 38,595 | 38,479 |
+| `reject` or `quarantine` with `sp=none` | 2,756 | 2,639 |
+| `reject` or `quarantine` with SPF `permerror` | 1,748 | 1,745 |
+| `none` without a `rua` address | 7,218 | 7,220 |
+| `reject` or `quarantine` without a `rua` address | 5,296 | 5,294 |
+| No mail server in MX, `v=spf1 -all` and `reject` | 2,094 | 2,087 |
+
+The article quotes some of these counts and shares based on them, so its numbers change too. No percentage in it moves by more than 0.3 points.
+
+The changed files are `populations.csv`, `counts.csv`, `dmarc_enforcing.csv`, `dmarc_policy_by_rank_all.csv`, `dmarc_policy_by_rank_mx.csv`, `dmarc_policy_by_rua.csv`, `summary.txt` and `queries.sql`. `counts.csv` also has three new rows, and the note on `no_mx_spf_minus_all` now says that it includes domains with a null MX (289 of the 2,591). The number of domains with a DMARC record stays the same, and so does every other table.
 
 ## Caveats
 

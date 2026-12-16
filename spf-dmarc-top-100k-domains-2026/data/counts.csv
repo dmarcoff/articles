@@ -3,8 +3,11 @@ domains_in_list,100000,"Tranco W3ZV9, first 100,000 entries"
 not_analyzed,559,"temporary DNS failure or timeout, also on the retry"
 spf_records_without_all_with_redirect,1587,
 spf_records_without_all_or_redirect,310,neutral for a sender no mechanism matches
-no_mx_spf_minus_all,2591,no MX record and SPF v=spf1 -all
-no_mx_spf_minus_all_dmarc_reject,2094,the same with DMARC p=reject
+no_mx_spf_minus_all,2591,"no mail server in MX (no MX record or a null MX) and SPF v=spf1 -all"
+no_mx_spf_minus_all_dmarc_reject,2087,the same with a DMARC reject policy
+no_mx_spf_minus_all_dmarc_reject_null_mx,234,"of those, domains with a null MX; the other 1,853 have no MX record"
+dmarc_record_above,237,"no DMARC record of their own, covered by one higher up such as gov; counted under its sp"
+dmarc_record_above_sp_differs,118,"of those, domains where sp differs from p"
 domains_with_outside_rua,30816,
 outside_rua_unauthorized,4875,at least one outside rua address without the RFC 9990 authorization record
 outside_rua_lookup_failed,12,the authorization lookup failed
