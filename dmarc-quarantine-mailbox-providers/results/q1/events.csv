@@ -450,7 +450,7 @@ time,run,case,rcpt_domain,event,severity,code,mx,attempt,reply,reason,enhanced_c
 2026-11-25T13:59:27.166925Z,q1,q04,mail.ru,accepted,,,,,,,,
 2026-11-25T13:59:33.310861Z,q1,q04,mail.ru,failed,permanent,550,mxs.mail.ru,1,5.7.1 This message was not accepted due to domain (q04.mailpath.io) owner DMARC policy (RFC 7489) https://help.mail.ru/mail-help/postmaster/dmarc,espblock,5.7.1,Russian
 2026-11-25T13:59:17.732832Z,q1,q04,mailo.com,accepted,,,,,,,,
-2026-11-25T13:59:22.974021Z,q1,q04,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=ytGhZA3yiB8J2OkTQPMJVvqJ8p6sgWhlW58twy0ujvw70553iXAwZ5uB2BGO1zXzkdXsG%2fw5bX7Cd9DMdHGBeNEOKtMZ5zBaj2DamDjLaUy6fNIb77jBz1iexha2zCpmlnScrIWBu%2bThwlzOWV1RtMR7hEbQ%2bcl1TmCzbCrhEwdWwjEmlBMUoTa4yaIVw1esKTAqeWlvBr6mUSAilg2jA%2bGYr9EHEQJeQLoBSjhtcaFw2%2bD8Mj4Jpg0JLDlfo%2bCVT0Ln%2bIg4XYigg3QZvnVk6ykY0htouqkRtLUbwinnICRAiwjFQNzDpLkLqF8LDal7,espblock,,Other
+2026-11-25T13:59:22.974021Z,q1,q04,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=…,espblock,,Other
 2026-11-25T13:59:09.913717Z,q1,q04,naver.com,accepted,,,,,,,,
 2026-11-25T13:59:13.224152Z,q1,q04,naver.com,delivered,,250,mx1.mail.naver.com,1,2.0.0 OK -b+4K1TyTN+0BXFIRfMABA - nsmtp,,2.0.0,Other
 2026-11-25T13:59:15.614358Z,q1,q04,onet.pl,accepted,,,,,,,,

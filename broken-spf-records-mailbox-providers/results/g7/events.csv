@@ -149,7 +149,7 @@ time,run,case,rcpt_domain,event,severity,code,mx,attempt,reply,reason,enhanced_c
 2026-11-06T07:35:04.904838Z,g7,c03,mail.ru,accepted,,,,,,,,
 2026-11-06T07:35:08.360901Z,g7,c03,mail.ru,failed,permanent,550,mxs.mail.ru,1,5.7.1 This message was not accepted due to domain (c03.cx.mailpath.io) owner DMARC policy (RFC 7489) https://help.mail.ru/mail-help/postmaster/dmarc,espblock,5.7.1,Russian
 2026-11-06T07:35:47.668022Z,g7,c03,mailo.com,accepted,,,,,,,,
-2026-11-06T07:35:53.226651Z,g7,c03,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=u12Ej97l5OkCBSEQP6X0QUTnjnvxNKKurhvRKNKW30TBtHQ0TARKWPJ41y8Wbg5AzKMmadbCwH8SnbcoEYFHqvUPwVEq9%2bZsNuS3OOojQKf7riaucPTz24D5qnj0EK%2fYyRo4KjUMfLD9koPthUnhqzf8UwIzPthmCjkVxh%2bejFHE4jVQuQ4R1IE4%2fk6b7vgUeRzbog6naqtyTCPXML4SjA%2fQKhOkvtpld4qVd%2fBxZMOcP%2bE6jTDfLfVMtbuqjn4G4mQTvzWGSDQj2dQfdy7EdKcWsa2XgiqLbgRs6LwbKx%2bIVt60zUqn3VSDGxYjl%2fAFzlBArw0Ap387U%2fFsxSyLcQ%3d%3d,espblock,,Other
+2026-11-06T07:35:53.226651Z,g7,c03,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=…,espblock,,Other
 2026-11-06T07:35:08.568601Z,g7,c03,naver.com,accepted,,,,,,,,
 2026-11-06T07:35:13.078086Z,g7,c03,naver.com,delivered,,250,mx1.mail.naver.com,1,2.0.0 OK 1yMd-ByBQV68TQZqlWTTAw - nsmtp,,2.0.0,Other
 2026-11-06T07:35:29.359657Z,g7,c03,onet.pl,accepted,,,,,,,,
@@ -249,7 +249,7 @@ time,run,case,rcpt_domain,event,severity,code,mx,attempt,reply,reason,enhanced_c
 2026-11-06T07:33:20.710673Z,g7,c04,mail.ru,accepted,,,,,,,,
 2026-11-06T07:33:24.393368Z,g7,c04,mail.ru,failed,permanent,550,mxs.mail.ru,1,5.7.1 This message was not accepted due to domain (c04.cx.mailpath.io) owner DMARC policy (RFC 7489) https://help.mail.ru/mail-help/postmaster/dmarc,espblock,5.7.1,Russian
 2026-11-06T07:33:47.556128Z,g7,c04,mailo.com,accepted,,,,,,,,
-2026-11-06T07:33:52.997770Z,g7,c04,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=zmccd8q59842osCJxdI54ww%2fmsFQd3DcEQbxdSrIyDoP0uCn8a5Ks9e8VvyRf%2bsa6mGtS5flkcWmLlxxJxJRojDTNe%2b6dJoS48%2bu5tGRkZhr%2fDxg%2bosPquGaTvKAnvoXu2M%2fvAVsnmMlW9BzGZ3Yb6GQt9z3rydM22lZ4cOQgqTkj%2b3%2bdvXaxI%2fSpqurXxYwkX6fBKX8kGPKu2J1xWBX2iOG5qRfHHnfVhtNTD3%2f4rE4gS%2bkCRO3Tm9atTvH9ZutY6NxLfWV3W9D2Bsgz%2bpG3uGuHPifNV5g2neVe3umXQBS%2fXix%2fxcQAcPItqXZdyG2xLuoefBnkMoQ5Oj%2f2J0qtw%3d%3d,espblock,,Other
+2026-11-06T07:33:52.997770Z,g7,c04,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=…,espblock,,Other
 2026-11-06T07:33:53.738951Z,g7,c04,naver.com,accepted,,,,,,,,
 2026-11-06T07:33:57.536795Z,g7,c04,naver.com,delivered,,250,mx1.mail.naver.com,1,2.0.0 OK I2YD+KAGT5edeCvsWtW-yw - nsmtp,,2.0.0,Other
 2026-11-06T07:33:04.850151Z,g7,c04,onet.pl,accepted,,,,,,,,

@@ -144,7 +144,7 @@ time,run,case,rcpt_domain,event,severity,code,mx,attempt,reply,reason,enhanced_c
 2026-11-02T12:01:06.643029Z,g5,m21,mail.ru,accepted,,,,,,,,
 2026-11-02T12:01:09.676050Z,g5,m21,mail.ru,failed,permanent,550,mxs.mail.ru,1,5.7.1 This message was not accepted due to domain (m21.mailpath.io) owner DMARC policy (RFC 7489) https://help.mail.ru/mail-help/postmaster/dmarc,espblock,5.7.1,Russian
 2026-11-02T12:01:26.051117Z,g5,m21,mailo.com,accepted,,,,,,,,
-2026-11-02T12:01:32.502568Z,g5,m21,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=N3jhmJnsigiBuqKhMvkYgd4qAdI0O1F%2bRV%2fDCfqO6F5dgnk4sicxs5T4s9yPDTTz0%2b2e0NPgeFfnkwZ8Co%2fv1faD1NbkORfTlo4xBugUL0xD0km5vHO9WVnYqkq9MIp%2fSiyA0GQDSn7bGV1vpeAR4mx%2bvPWpIVPcMP9iVvntlmE0SdrRcQu%2bfnZObxQ%2bjrOxTR04gEIRK4FKttUxt2L21dRcC%2fuUT6HcA8kxQV%2f5u4PwmbW6P2BALUhB5Okz4%2fTa93VPKABjh6FMdsjugkRqTxF1dBRkVUv%2bB12jTxgDf34ezFIkEifyA4FjqKrSk3Sq,espblock,,Other
+2026-11-02T12:01:32.502568Z,g5,m21,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=…,espblock,,Other
 2026-11-02T12:00:50.514643Z,g5,m21,naver.com,accepted,,,,,,,,
 2026-11-02T12:00:55.404769Z,g5,m21,naver.com,failed,permanent,550,mx1.mail.naver.com,1,"5.7.1 Sender rejected because SPF check failed. For more information, go to https://help.naver.com/alias/mail/newmail10.naver 1MgdHza3RHSWUNznp9wocg - nsmtp",generic,5.7.1,Other
 2026-11-02T12:01:58.342754Z,g5,m21,onet.pl,accepted,,,,,,,,
@@ -246,7 +246,7 @@ time,run,case,rcpt_domain,event,severity,code,mx,attempt,reply,reason,enhanced_c
 2026-11-02T11:56:41.315376Z,g5,m22,mail.ru,accepted,,,,,,,,
 2026-11-02T11:56:44.734384Z,g5,m22,mail.ru,failed,permanent,550,mxs.mail.ru,1,5.7.1 This message was not accepted due to domain (m22.mailpath.io) owner DMARC policy (RFC 7489) https://help.mail.ru/mail-help/postmaster/dmarc,espblock,5.7.1,Russian
 2026-11-02T11:55:19.468055Z,g5,m22,mailo.com,accepted,,,,,,,,
-2026-11-02T11:55:24.535177Z,g5,m22,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=Vc%2fFRMiv3NxhGEzS3UJNaAC2SVzmaGpyuS29KKtPEswB6%2flRK65F63iKl3JvKEVUnpiVPR9jiohvBqPbrwN2lnSOW7GR2gNCqRP97KQgK1WnIkvSo3oM4geZG%2bOzV3knpPX%2fJCQuY26R1QzT9YN7GQ4Xps880E0XX3HiqxT2lgxR7xRlO%2bqkzOfv4kdiBGegREqfzlvbYz3y9WaIuFUhE4ij0cN1BnNmcEul6yra4yLcGA%2fjSRLi25XkI1n4V77djaChviVSPzghqlC%2fJCdNlrXiGbYRcFE49CSkoHR%2by%2fHfSFv8kmmi6dqBwO9wAw1oxPQz16059zw%3d,espblock,,Other
+2026-11-02T11:55:24.535177Z,g5,m22,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=…,espblock,,Other
 2026-11-02T11:56:02.001107Z,g5,m22,naver.com,accepted,,,,,,,,
 2026-11-02T11:56:06.166038Z,g5,m22,naver.com,delivered,,250,mx1.mail.naver.com,1,2.0.0 OK lo4BoaD5Sa28RFgtavy9-w - nsmtp,,2.0.0,Other
 2026-11-02T11:56:51.097332Z,g5,m22,onet.pl,accepted,,,,,,,,
@@ -348,7 +348,7 @@ time,run,case,rcpt_domain,event,severity,code,mx,attempt,reply,reason,enhanced_c
 2026-11-02T12:04:11.481337Z,g5,m23,mail.ru,accepted,,,,,,,,
 2026-11-02T12:04:14.980727Z,g5,m23,mail.ru,failed,permanent,550,mxs.mail.ru,1,5.7.1 This message was not accepted due to domain (m23.mailpath.io) owner DMARC policy (RFC 7489) https://help.mail.ru/mail-help/postmaster/dmarc,espblock,5.7.1,Russian
 2026-11-02T12:02:39.662701Z,g5,m23,mailo.com,accepted,,,,,,,,
-2026-11-02T12:02:44.735114Z,g5,m23,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=uwTQSHU5q4zc2fDLpDZKZjrZFlJl29ePohCIazDbhXTxCEVfqRJ62n%2fwKxzEPOm30G4OKy%2bk3r3%2fFs8ZUGW%2fHl7zFsjHMAVBrBsByRWaRBdk2Iff5HxcMBZIVDJY7mSQ67UG4ilFFjJ01RbWRc6bt7yVzBeRwshxiPm68D2qUT3LBULgOO%2b2oiCpEIKfNMycMgoHpeYk9XPrsdCaPS9cpLgy169DA1rp%2fdEJ2NYbRKfpUwJcmHwKWi9TscA8I3jETcrMa2e3XpmUV11McvSlSwEot54lAqKhRWYrQPQxdsLR7VvZFhHT3I2wtT6CSXmL,espblock,,Other
+2026-11-02T12:02:44.735114Z,g5,m23,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=…,espblock,,Other
 2026-11-02T12:04:17.998081Z,g5,m23,naver.com,accepted,,,,,,,,
 2026-11-02T12:04:21.076973Z,g5,m23,naver.com,delivered,,250,mx1.mail.naver.com,1,2.0.0 OK ohzjzhmCStiIgSm+JJJxcA - nsmtp,,2.0.0,Other
 2026-11-02T12:03:58.365762Z,g5,m23,onet.pl,accepted,,,,,,,,
