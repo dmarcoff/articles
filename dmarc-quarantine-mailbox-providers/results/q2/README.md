@@ -14,10 +14,11 @@ shared IPs, DKIM signing off. This time all four cases went to every address wit
 | q06 | `ip4:192.0.2.1 ~all` | `p=quarantine; t=y` | 13:00 | 44 of 47 | 2026-11-29-12:53:57:159t |
 
 **Sending right after the switch avoided q1's refusals.** The domains were verified with Mailgun's SPF
-(active at 12:55:32), then switched to the case records. A script waited until all four Route 53 name
-servers served the case SPF (13:00:26), wrote `dns.json` and sent the four cases in parallel, 13:00:28 to
-13:01:07. Mailgun queued 47 of 47 for each case and refused none; the domains were still active after the
-send.
+(active at 12:55:32), then switched to the case records at 12:56:46, the time of the Route 53 change in AWS
+CloudTrail. A script waited until DNS lookups returned the case SPF (13:00:26), recorded the answers that
+became `dns.json` and sent the four cases in parallel, 13:00:28 to 13:01:07. The lookups went through a
+caching resolver, so the wait was most likely for its copy of the old SPF (TTL 300) to expire. Mailgun queued
+47 of 47 for each case and refused none; the domains were still active after the send.
 
 ## Placement
 
@@ -120,8 +121,10 @@ on 2026-11-30 at about 05:45Z, and Onet's `X-Disposition-Quarantine` in every ca
 
 - `events.csv`: every Mailgun event for these messages up to 2026-11-30 05:32 UTC (last event 2026-11-29
   21:05:59), recipients reduced to their domain.
-- `dns.json`: the case records right before sending (13:00:26), asked of each of the zone's four Route 53
-  name servers with dig; `servers` lists those that gave the answer (all four for every TXT record).
+- `dns.json`: the case records right before sending (13:00:26), as a caching resolver returned them; `queries`
+  counts the identical answers recorded (four for each case TXT record). Until 2026-12-16 this file and the
+  README said that the zone's four Route 53 name servers had been asked directly. dig was pointed at them, but
+  the network the script ran on intercepts DNS, so that was wrong. The records are unchanged.
 - `glockapps.csv`: GlockApps' per-group placement, `not_delivered` meaning refused, deferred or held (see
   `events.csv`). `headers.csv`: the DMARC part of the receivers' headers, some values shortened, without
   seed addresses. Both written to CSV by a script in our private repository,

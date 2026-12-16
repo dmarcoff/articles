@@ -1,6 +1,6 @@
 {
   "time": "2026-11-29T13:00:26Z",
-  "resolver": "the zone's Route 53 name servers, asked directly with dig",
+  "resolver": "a caching resolver, not Route 53: dig was pointed at the zone's name servers, but the network the script ran on intercepts DNS",
   "records": [
     {
       "name": "q01.mailpath.io",
@@ -8,12 +8,7 @@
       "answer": [
         "v=spf1 ip4:192.0.2.1 ~all"
       ],
-      "servers": [
-        "ns-1064.awsdns-05.org",
-        "ns-1723.awsdns-23.co.uk",
-        "ns-461.awsdns-57.com",
-        "ns-753.awsdns-30.net"
-      ]
+      "queries": 4
     },
     {
       "name": "_dmarc.q01.mailpath.io",
@@ -21,12 +16,7 @@
       "answer": [
         "v=DMARC1; p=none; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com"
       ],
-      "servers": [
-        "ns-1064.awsdns-05.org",
-        "ns-1723.awsdns-23.co.uk",
-        "ns-461.awsdns-57.com",
-        "ns-753.awsdns-30.net"
-      ]
+      "queries": 4
     },
     {
       "name": "q02.mailpath.io",
@@ -34,12 +24,7 @@
       "answer": [
         "v=spf1 ip4:192.0.2.1 ~all"
       ],
-      "servers": [
-        "ns-1064.awsdns-05.org",
-        "ns-1723.awsdns-23.co.uk",
-        "ns-461.awsdns-57.com",
-        "ns-753.awsdns-30.net"
-      ]
+      "queries": 4
     },
     {
       "name": "_dmarc.q02.mailpath.io",
@@ -47,12 +32,7 @@
       "answer": [
         "v=DMARC1; p=quarantine; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com"
       ],
-      "servers": [
-        "ns-1064.awsdns-05.org",
-        "ns-1723.awsdns-23.co.uk",
-        "ns-461.awsdns-57.com",
-        "ns-753.awsdns-30.net"
-      ]
+      "queries": 4
     },
     {
       "name": "q05.mailpath.io",
@@ -60,12 +40,7 @@
       "answer": [
         "v=spf1 ip4:192.0.2.1 ~all"
       ],
-      "servers": [
-        "ns-1064.awsdns-05.org",
-        "ns-1723.awsdns-23.co.uk",
-        "ns-461.awsdns-57.com",
-        "ns-753.awsdns-30.net"
-      ]
+      "queries": 4
     },
     {
       "name": "_dmarc.q05.mailpath.io",
@@ -73,12 +48,7 @@
       "answer": [
         "v=DMARC1; p=quarantine; pct=0; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com"
       ],
-      "servers": [
-        "ns-1064.awsdns-05.org",
-        "ns-1723.awsdns-23.co.uk",
-        "ns-461.awsdns-57.com",
-        "ns-753.awsdns-30.net"
-      ]
+      "queries": 4
     },
     {
       "name": "q06.mailpath.io",
@@ -86,12 +56,7 @@
       "answer": [
         "v=spf1 ip4:192.0.2.1 ~all"
       ],
-      "servers": [
-        "ns-1064.awsdns-05.org",
-        "ns-1723.awsdns-23.co.uk",
-        "ns-461.awsdns-57.com",
-        "ns-753.awsdns-30.net"
-      ]
+      "queries": 4
     },
     {
       "name": "_dmarc.q06.mailpath.io",
@@ -99,12 +64,7 @@
       "answer": [
         "v=DMARC1; p=quarantine; t=y; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com"
       ],
-      "servers": [
-        "ns-1064.awsdns-05.org",
-        "ns-1723.awsdns-23.co.uk",
-        "ns-461.awsdns-57.com",
-        "ns-753.awsdns-30.net"
-      ]
+      "queries": 4
     },
     {
       "name": "q01.mailpath.io",
@@ -113,9 +73,7 @@
         "10 mxa.mailgun.org.",
         "10 mxb.mailgun.org."
       ],
-      "servers": [
-        "ns-461.awsdns-57.com"
-      ]
+      "queries": 1
     },
     {
       "name": "q02.mailpath.io",
@@ -124,9 +82,7 @@
         "10 mxa.mailgun.org.",
         "10 mxb.mailgun.org."
       ],
-      "servers": [
-        "ns-461.awsdns-57.com"
-      ]
+      "queries": 1
     },
     {
       "name": "q05.mailpath.io",
@@ -135,9 +91,7 @@
         "10 mxa.mailgun.org.",
         "10 mxb.mailgun.org."
       ],
-      "servers": [
-        "ns-461.awsdns-57.com"
-      ]
+      "queries": 1
     },
     {
       "name": "q06.mailpath.io",
@@ -146,9 +100,7 @@
         "10 mxa.mailgun.org.",
         "10 mxb.mailgun.org."
       ],
-      "servers": [
-        "ns-461.awsdns-57.com"
-      ]
+      "queries": 1
     },
     {
       "name": "_dmarc.mailpath.io",
@@ -156,9 +108,7 @@
       "answer": [
         "v=DMARC1; p=reject; sp=reject; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com; fo=1;"
       ],
-      "servers": [
-        "ns-461.awsdns-57.com"
-      ]
+      "queries": 1
     }
   ]
 }
