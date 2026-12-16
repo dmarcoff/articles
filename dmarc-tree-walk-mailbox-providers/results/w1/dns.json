@@ -1,0 +1,233 @@
+{
+  "time": "2026-12-11T11:36:41Z",
+  "resolver": "a caching resolver, not Route 53: dig was pointed at the zone's name servers, but the network the script ran on intercepts DNS",
+  "records": [
+    {
+      "name": "w00.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=spf1 ip4:192.0.2.1 ~all"
+      ],
+      "queries": 4
+    },
+    {
+      "name": "_dmarc.w00.mailpath.io",
+      "type": "TXT",
+      "answer": [],
+      "queries": 4,
+      "rcode": "NXDOMAIN"
+    },
+    {
+      "name": "w01.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=spf1 ip4:192.0.2.1 ~all"
+      ],
+      "queries": 4
+    },
+    {
+      "name": "_dmarc.w01.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=DMARC1; p=none; sp=none; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com"
+      ],
+      "queries": 4
+    },
+    {
+      "name": "w02.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=spf1 ip4:192.0.2.1 ~all"
+      ],
+      "queries": 4
+    },
+    {
+      "name": "_dmarc.w02.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=DMARC1; p=none; sp=none; psd=n; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com"
+      ],
+      "queries": 4
+    },
+    {
+      "name": "w03.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=spf1 include:_spf.mailgun.org -all"
+      ],
+      "queries": 4
+    },
+    {
+      "name": "_dmarc.w03.mailpath.io",
+      "type": "TXT",
+      "answer": [],
+      "queries": 4,
+      "rcode": "NXDOMAIN"
+    },
+    {
+      "name": "w04.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=spf1 include:_spf.mailgun.org -all"
+      ],
+      "queries": 4
+    },
+    {
+      "name": "_dmarc.w04.mailpath.io",
+      "type": "TXT",
+      "answer": [],
+      "queries": 4,
+      "rcode": "NXDOMAIN"
+    },
+    {
+      "name": "w05.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=spf1 ip4:192.0.2.1 ~all"
+      ],
+      "queries": 4
+    },
+    {
+      "name": "_dmarc.w05.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=DMARC1; p=none; psd=n; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com"
+      ],
+      "queries": 4
+    },
+    {
+      "name": "w06.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=spf1 ip4:192.0.2.1 ~all"
+      ],
+      "queries": 4
+    },
+    {
+      "name": "_dmarc.w06.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=DMARC1; p=none; np=reject; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com"
+      ],
+      "queries": 4
+    },
+    {
+      "name": "a.b.w00.mailpath.io",
+      "type": "MX",
+      "answer": [
+        "10 mxa.mailgun.org.",
+        "10 mxb.mailgun.org."
+      ],
+      "queries": 4
+    },
+    {
+      "name": "_dmarc.a.b.w00.mailpath.io",
+      "type": "TXT",
+      "answer": [],
+      "queries": 4,
+      "rcode": "NXDOMAIN"
+    },
+    {
+      "name": "_dmarc.b.w00.mailpath.io",
+      "type": "TXT",
+      "answer": [],
+      "queries": 4,
+      "rcode": "NXDOMAIN"
+    },
+    {
+      "name": "a.b.w01.mailpath.io",
+      "type": "MX",
+      "answer": [
+        "10 mxa.mailgun.org.",
+        "10 mxb.mailgun.org."
+      ],
+      "queries": 4
+    },
+    {
+      "name": "_dmarc.a.b.w01.mailpath.io",
+      "type": "TXT",
+      "answer": [],
+      "queries": 4,
+      "rcode": "NXDOMAIN"
+    },
+    {
+      "name": "_dmarc.b.w01.mailpath.io",
+      "type": "TXT",
+      "answer": [],
+      "queries": 4,
+      "rcode": "NXDOMAIN"
+    },
+    {
+      "name": "a.b.w02.mailpath.io",
+      "type": "MX",
+      "answer": [
+        "10 mxa.mailgun.org.",
+        "10 mxb.mailgun.org."
+      ],
+      "queries": 4
+    },
+    {
+      "name": "_dmarc.a.b.w02.mailpath.io",
+      "type": "TXT",
+      "answer": [],
+      "queries": 4,
+      "rcode": "NXDOMAIN"
+    },
+    {
+      "name": "_dmarc.b.w02.mailpath.io",
+      "type": "TXT",
+      "answer": [],
+      "queries": 4,
+      "rcode": "NXDOMAIN"
+    },
+    {
+      "name": "x.w03.mailpath.io",
+      "type": "MX",
+      "answer": [
+        "10 mxa.mailgun.org.",
+        "10 mxb.mailgun.org."
+      ],
+      "queries": 4
+    },
+    {
+      "name": "_dmarc.x.w03.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=DMARC1; p=reject; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com"
+      ],
+      "queries": 4
+    },
+    {
+      "name": "x.w04.mailpath.io",
+      "type": "MX",
+      "answer": [
+        "10 mxa.mailgun.org.",
+        "10 mxb.mailgun.org."
+      ],
+      "queries": 4
+    },
+    {
+      "name": "_dmarc.x.w04.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=DMARC1; p=reject; psd=n; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com"
+      ],
+      "queries": 4
+    },
+    {
+      "name": "_dmarc.mailpath.io",
+      "type": "TXT",
+      "answer": [
+        "v=DMARC1; p=reject; sp=reject; rua=mailto:ac2.pr1k7.ar@reports.dmarkoff.com; fo=1;"
+      ],
+      "queries": 4
+    },
+    {
+      "name": "_dmarc.io",
+      "type": "TXT",
+      "answer": [],
+      "queries": 1,
+      "rcode": "NXDOMAIN"
+    }
+  ]
+}

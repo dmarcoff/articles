@@ -1,0 +1,712 @@
+time,run,case,rcpt_domain,event,severity,code,mx,attempt,reply,reason,enhanced_code,provider
+2026-12-11T11:37:00.350955Z,w1,w00,aol.com,accepted,,,,,,,,
+2026-12-11T11:37:01.443073Z,w1,w00,aol.com,accepted,,,,,,,,
+2026-12-11T11:37:01.537817Z,w1,w00,aol.com,failed,permanent,554,mx-aol.mail.gm0.yahoodns.net,1,5.7.9 This mail has been blocked because it failed authentication checks against the sending domains DMARC policy. See https://senders.yahooinc.com/smtp-error-codes#dmarc-fail for more information.,espblock,5.7.9,Yahoo US
+2026-12-11T11:37:02.827885Z,w1,w00,aol.com,failed,permanent,554,mx-aol.mail.gm0.yahoodns.net,1,5.7.9 This mail has been blocked because it failed authentication checks against the sending domains DMARC policy. See https://senders.yahooinc.com/smtp-error-codes#dmarc-fail for more information.,espblock,5.7.9,Yahoo US
+2026-12-11T11:37:13.979589Z,w1,w00,att.net,accepted,,,,,,,,
+2026-12-11T11:37:14.833472Z,w1,w00,att.net,failed,permanent,554,mx-att.mail.am0.yahoodns.net,1,5.7.9 This mail has been blocked because it failed authentication checks against the sending domains DMARC policy. See https://senders.yahooinc.com/smtp-error-codes#dmarc-fail for more information.,espblock,5.7.9,AT&T
+2026-12-11T11:36:42.777215Z,w1,w00,spamassassin-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:45.075326Z,w1,w00,spamassassin-filter.seed.example,delivered,,250,mx.spamassassin-filter.seed.example,1,2.0.0 Ok: queued as C711B207C5,,2.0.0,Other
+2026-12-11T11:36:55.666929Z,w1,w00,spamassassin-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:58.086586Z,w1,w00,spamassassin-filter.seed.example,delivered,,250,mx.spamassassin-filter.seed.example,1,2.0.0 Ok: queued as CA272207C1,,2.0.0,Other
+2026-12-11T11:36:47.453441Z,w1,w00,proofpoint-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:48.662000Z,w1,w00,proofpoint-filter.seed.example,delivered,,250,mx2-usg2.ppe-hosted.com,1,2.0.0 Ok: queued as 6B6D1680054,,2.0.0,Other
+2026-12-11T11:37:03.710702Z,w1,w00,workspace-4y-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:04.269319Z,w1,w00,workspace-4y-b.seed.example,failed,permanent,550,aspmx.l.google.com,1,"5.7.26 Unauthenticated email from mailpath.io is not accepted due to 5.7.26 domain's DMARC policy. Please contact the administrator of 5.7.26 mailpath.io domain if this was a legitimate mail. To learn about the 5.7.26 DMARC initiative, go to 5.7.26 https://support.google.com/mail/?p=DmarcRejection af79cd13be357-94ae4a1cf01si195216285a.23 - gsmtp",espblock,5.7.26,Google Workspace
+2026-12-11T11:37:06.888341Z,w1,w00,workspace-4y-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:08.071911Z,w1,w00,workspace-4y-b.seed.example,failed,permanent,550,aspmx.l.google.com,1,"5.7.26 Unauthenticated email from mailpath.io is not accepted due to 5.7.26 domain's DMARC policy. Please contact the administrator of 5.7.26 mailpath.io domain if this was a legitimate mail. To learn about the 5.7.26 DMARC initiative, go to 5.7.26 https://support.google.com/mail/?p=DmarcRejection 6a1803df08f44-923e3fae494si17606616d6.373 - gsmtp",espblock,5.7.26,Google Workspace
+2026-12-11T11:37:18.628221Z,w1,w00,freenet.de,accepted,,,,,,,,
+2026-12-11T11:37:20.570191Z,w1,w00,freenet.de,failed,temporary,457,mx.freenet.de,1,"Greylisted, please come back later",generic,,German
+2026-12-11T11:47:23.467606Z,w1,w00,freenet.de,delivered,,250,mx.freenet.de,2,OK id=1xbz5v-0000000DLVy-0ZGO,,,German
+2026-12-11T11:37:19.368196Z,w1,w00,workmail-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:19.992924Z,w1,w00,workmail-b.seed.example,delivered,,250,inbound-smtp.us-east-1.amazonaws.com,1,OK 51f3t7bg7tj1i4jhp8h260cbss39gsqsv18s7v81,,,Other
+2026-12-11T11:37:17.879197Z,w1,w00,microsoft365-a.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:20.153955Z,w1,w00,microsoft365-a.seed.example,delivered,,250,microsoft365-a-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w00.mailpath.io> [InternalId=549755836490, Hostname=DU7PPF647A9442E.EURP192.PROD.OUTLOOK.COM] 10957 bytes in 0.130, 82.183 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:37:23.763340Z,w1,w00,microsoft365-a.seed.example,failed,permanent,550,,,"smtp;550 5.7.509 Access denied, sending domain a.b.w00.mailpath.io does not pass DMARC verification and has a DMARC policy of reject.",espblock,5.7.509,Outlook 365
+2026-12-11T11:36:43.573781Z,w1,w00,gmail.com,accepted,,,,,,,,
+2026-12-11T11:36:44.487064Z,w1,w00,gmail.com,failed,permanent,550,gmail-smtp-in.l.google.com,1,"5.7.26 Unauthenticated email from mailpath.io is not accepted due to 5.7.26 domain's DMARC policy. Please contact the administrator of 5.7.26 mailpath.io domain if this was a legitimate mail. To learn about the 5.7.26 DMARC initiative, go to 5.7.26 https://support.google.com/mail/?p=DmarcRejection d75a77b69052e-55e9bb5bb40si14041711cf.11 - gsmtp",espblock,5.7.26,Gmail
+2026-12-11T11:36:58.027210Z,w1,w00,gmail.com,accepted,,,,,,,,
+2026-12-11T11:36:58.915010Z,w1,w00,gmail.com,failed,permanent,550,gmail-smtp-in.l.google.com,1,"5.7.26 Unauthenticated email from mailpath.io is not accepted due to 5.7.26 domain's DMARC policy. Please contact the administrator of 5.7.26 mailpath.io domain if this was a legitimate mail. To learn about the 5.7.26 DMARC initiative, go to 5.7.26 https://support.google.com/mail/?p=DmarcRejection af79cd13be357-94ae522b1a2si188057485a.474 - gsmtp",espblock,5.7.26,Gmail
+2026-12-11T11:37:06.048270Z,w1,w00,gmail.com,accepted,,,,,,,,
+2026-12-11T11:37:06.764992Z,w1,w00,gmail.com,failed,permanent,550,gmail-smtp-in.l.google.com,1,"5.7.26 Unauthenticated email from mailpath.io is not accepted due to 5.7.26 domain's DMARC policy. Please contact the administrator of 5.7.26 mailpath.io domain if this was a legitimate mail. To learn about the 5.7.26 DMARC initiative, go to 5.7.26 https://support.google.com/mail/?p=DmarcRejection 6a1803df08f44-923e3d7f1ccsi17700896d6.26 - gsmtp",espblock,5.7.26,Gmail
+2026-12-11T11:37:02.947214Z,w1,w00,gmx.com,accepted,,,,,,,,
+2026-12-11T11:37:05.690251Z,w1,w00,gmx.com,failed,permanent,554,mx00.gmx.net,1,Transaction failed Reject due to sender domain's DMARC policy For explanation visit https://postmaster.gmx.net/en/case?c=r2001&i=ip&v=159.135.228.62&r=1MStP2-1y0dqx1azW-00UNrs,espblock,,German
+2026-12-11T11:36:44.319861Z,w1,w00,gmx.de,accepted,,,,,,,,
+2026-12-11T11:36:46.645998Z,w1,w00,gmx.de,failed,permanent,554,mx01.emig.gmx.net,1,Transaction failed Reject due to sender domain's DMARC policy For explanation visit https://postmaster.gmx.net/en/case?c=r2001&i=ip&v=159.135.228.62&r=1Mca8L-1y9gJf1SCz-00cvcG,espblock,,German
+2026-12-11T11:37:16.325023Z,w1,w00,hotmail.com,accepted,,,,,,,,
+2026-12-11T11:37:17.109027Z,w1,w00,hotmail.com,accepted,,,,,,,,
+2026-12-11T11:37:18.625482Z,w1,w00,hotmail.com,failed,permanent,550,hotmail-com.olc.protection.outlook.com,1,"5.7.509 Access denied, sending domain [A.B.W00.MAILPATH.IO] does not pass DMARC verification and has a DMARC policy of reject. [FRWPR02MB11182.eurprd02.prod.outlook.com 2026-12-11T11:37:18.402Z 08DF562FF8D649FF] [MAD0EPF000008EE.ESPP292.PROD.OUTLOOK.COM 2026-12-11T11:37:18.420Z 08DF561921A9DF8B] [MAD0EPF000008C2.eurprd05.prod.outlook.com 2026-12-11T11:37:18.420Z 08DF56D84F5131EB]",espblock,5.7.509,Outlook US
+2026-12-11T11:37:19.703520Z,w1,w00,hotmail.com,failed,permanent,550,hotmail-com.olc.protection.outlook.com,1,"5.7.509 Access denied, sending domain [A.B.W00.MAILPATH.IO] does not pass DMARC verification and has a DMARC policy of reject. [DM8PR02MB8295.namprd02.prod.outlook.com 2026-12-11T11:37:19.433Z 08DF559DB1ECF90A] [PA7P264CA0158.FRAP264.PROD.OUTLOOK.COM 2026-12-11T11:37:19.493Z 08DF563B1CDB7BA7] [MAD0EPF000008C3.eurprd05.prod.outlook.com 2026-12-11T11:37:19.501Z 08DF56F0887D529C]",espblock,5.7.509,Outlook US
+2026-12-11T11:36:46.683290Z,w1,w00,icloud.com,accepted,,,,,,,,
+2026-12-11T11:36:52.642226Z,w1,w00,icloud.com,failed,permanent,554,mx02.mail.icloud.com,1,5.7.1 Your message was rejected due to mailpath.io's DMARC policy. See https://support.apple.com/en-us/HT204137 for info. Txn ID 88f5ce8b-e9ca-4ef1-bf37-325b4307af83,espblock,5.7.1,Apple
+2026-12-11T11:37:02.200960Z,w1,w00,interia.pl,accepted,,,,,,,,
+2026-12-11T11:37:04.213213Z,w1,w00,interia.pl,failed,temporary,451,mx.interia.pl,1,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T11:47:06.406779Z,w1,w00,interia.pl,failed,temporary,451,mx.interia.pl,2,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T11:57:08.494335Z,w1,w00,interia.pl,failed,temporary,451,mx.interia.pl,3,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T12:12:10.111735Z,w1,w00,interia.pl,failed,temporary,451,mx.interia.pl,4,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T12:42:12.260933Z,w1,w00,interia.pl,failed,temporary,451,mx.interia.pl,5,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T13:42:15.234754Z,w1,w00,interia.pl,failed,temporary,451,mx.interia.pl,6,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T15:42:16.823420Z,w1,w00,interia.pl,failed,temporary,451,mx.interia.pl,7,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T19:42:19.257793Z,w1,w00,interia.pl,failed,permanent,602,mx.interia.pl,8,Too old,old,,Other
+2026-12-11T11:36:49.764306Z,w1,w00,laposte.net,accepted,,,,,,,,
+2026-12-11T11:36:56.747479Z,w1,w00,laposte.net,failed,permanent,550,smtpz4.laposte.net,1,5.7.1 Email rejected per DMARC policy for a.b.w00.mailpath.io 5.7.1 a.b.w00.mailpath.io: Emetteur refuse conformement a la politique DMARC. Email rejected per DMARC policy. LPN007_517,espblock,5.7.1,French
+2026-12-11T11:36:45.090542Z,w1,w00,libero.it,accepted,,,,,,,,
+2026-12-11T11:36:47.570368Z,w1,w00,libero.it,delivered,,250,smtp-in.libero.it,1,byvdxgvUzsffNbyvexqrrK mail accepted for delivery,,,Italian
+2026-12-11T11:36:58.804537Z,w1,w00,mail.com,accepted,,,,,,,,
+2026-12-11T11:36:59.682095Z,w1,w00,mail.com,failed,permanent,554,mx00.mail.com,1,Transaction failed Reject due to sender domain's DMARC policy For explanation visit https://postmaster.mail.com/en/case?c=r2001&i=ip&v=159.135.228.39&r=1N3oqs-1ybKzj2GZs-00zqul,espblock,,German
+2026-12-11T11:37:07.665004Z,w1,w00,mail.ru,accepted,,,,,,,,
+2026-12-11T11:37:11.263450Z,w1,w00,mail.ru,failed,permanent,550,mxs.mail.ru,1,5.7.1 This message was not accepted due to domain (a.b.w00.mailpath.io) owner DMARC policy (RFC 7489) https://help.mail.ru/mail-help/postmaster/dmarc,espblock,5.7.1,Russian
+2026-12-11T11:37:10.137467Z,w1,w00,mailo.com,accepted,,,,,,,,
+2026-12-11T11:37:15.643852Z,w1,w00,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=…,espblock,,Other
+2026-12-11T11:37:12.401306Z,w1,w00,naver.com,accepted,,,,,,,,
+2026-12-11T11:37:16.207747Z,w1,w00,naver.com,delivered,,250,mx1.mail.naver.com,1,2.0.0 OK Srw2ITlYTWq8ogiNRu1aYw - nsmtp,,2.0.0,Other
+2026-12-11T11:36:51.496899Z,w1,w00,onet.pl,accepted,,,,,,,,
+2026-12-11T11:36:54.119409Z,w1,w00,onet.pl,failed,permanent,554,mx.poczta.onet.pl,1,5.7.1 Message rejected by security policy; support id: 4jm6x13Ftjz51gD,espblock,5.7.1,Other EU
+2026-12-11T11:37:09.356390Z,w1,w00,outlook.com,accepted,,,,,,,,
+2026-12-11T11:37:14.467206Z,w1,w00,outlook.com,failed,permanent,550,outlook-com.olc.protection.outlook.com,1,"5.7.509 Access denied, sending domain [A.B.W00.MAILPATH.IO] does not pass DMARC verification and has a DMARC policy of reject. [GVQP194MB596070.EURP194.PROD.OUTLOOK.COM 2026-12-11T11:37:14.012Z 08DF5725B3383ECE] [JH0PR04CA0031.apcprd04.prod.outlook.com 2026-12-11T11:37:14.087Z 08DF55E32C62EE47] [SG2PEPF000B66D0.apcprd03.prod.outlook.com 2026-12-11T11:37:14.089Z 08DF511330CD432A]",espblock,5.7.509,Outlook US
+2026-12-11T11:37:15.527726Z,w1,w00,outlook.com,accepted,,,,,,,,
+2026-12-11T11:37:18.131794Z,w1,w00,outlook.com,failed,permanent,550,outlook-com.olc.protection.outlook.com,1,"5.7.509 Access denied, sending domain [A.B.W00.MAILPATH.IO] does not pass DMARC verification and has a DMARC policy of reject. [AS2PR02MB9167.eurprd02.prod.outlook.com 2026-12-11T11:37:17.978Z 08DF55B79762329C] [MN2PR01CA0056.prod.exchangelabs.com 2026-12-11T11:37:18.017Z 08DF55CBA8F61E33] [BN2PEPF0000A98E.namprd04.prod.outlook.com 2026-12-11T11:37:18.021Z 08DF50D00E9708DF]",espblock,5.7.509,Outlook US
+2026-12-11T11:36:45.886379Z,w1,w00,outlook.de,accepted,,,,,,,,
+2026-12-11T11:36:48.314605Z,w1,w00,outlook.de,failed,permanent,550,eur.olc.protection.outlook.com,1,"5.7.509 Access denied, sending domain [A.B.W00.MAILPATH.IO] does not pass DMARC verification and has a DMARC policy of reject. [DS4PR05MB733601.namprd05.prod.outlook.com 2026-12-11T11:36:48.090Z 08DF557FB8ED7910] [DU2PR04CA0008.eurprd04.prod.outlook.com 2026-12-11T11:36:48.110Z 08DF556F3502D67B] [DB3PEPF0000885E.eurprd02.prod.outlook.com 2026-12-11T11:36:48.139Z 08DF50C58D474A39]",espblock,5.7.509,Outlook EU
+2026-12-11T11:36:53.037071Z,w1,w00,outlook.fr,accepted,,,,,,,,
+2026-12-11T11:36:55.086218Z,w1,w00,outlook.fr,failed,permanent,550,eur.olc.protection.outlook.com,1,"5.7.509 Access denied, sending domain [A.B.W00.MAILPATH.IO] does not pass DMARC verification and has a DMARC policy of reject. [MI6P293MB0655.ITAP293.PROD.OUTLOOK.COM 2026-12-11T11:36:54.869Z 08DF54CE17147F5D] [AM0PR02CA0152.eurprd02.prod.outlook.com 2026-12-11T11:36:54.883Z 08DF5632C2E4A1E7] [AMS1EPF0000008F.eurprd05.prod.outlook.com 2026-12-11T11:36:54.884Z 08DF56F84B71F6AA]",espblock,5.7.509,Outlook EU
+2026-12-11T11:37:04.497711Z,w1,w00,protonmail.com,accepted,,,,,,,,
+2026-12-11T11:37:14.748824Z,w1,w00,protonmail.com,delivered,,250,mail.protonmail.ch,1,2.0.0 Ok: queued as 4jm6xM0NNNz3B,,2.0.0,Proton
+2026-12-11T11:37:11.623143Z,w1,w00,rambler.ru,accepted,,,,,,,,
+2026-12-11T11:37:14.144486Z,w1,w00,rambler.ru,delivered,,250,inmx.rambler.ru,1,2.0.0 Ok: queued on 1vm0065.prod.mail.rambler.tech as bB1i7qt0-bC1ihRWE,,2.0.0,Russian
+2026-12-11T11:36:54.866564Z,w1,w00,microsoft365-c.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:57.728778Z,w1,w00,microsoft365-c.seed.example,delivered,,250,microsoft365-c-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w00.mailpath.io> [InternalId=9771050621260, Hostname=AM7P192MB0610.EURP192.PROD.OUTLOOK.COM] 11124 bytes in 0.135, 80.321 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:37:02.401073Z,w1,w00,microsoft365-c.seed.example,failed,permanent,550,,,"smtp;550 5.7.509 Access denied, sending domain a.b.w00.mailpath.io does not pass DMARC verification and has a DMARC policy of reject.",espblock,5.7.509,Outlook 365
+2026-12-11T11:37:05.285335Z,w1,w00,seznam.cz,accepted,,,,,,,,
+2026-12-11T11:37:08.394631Z,w1,w00,seznam.cz,delivered,,250,mx1.seznam.cz,1,2.0.0 message queued (szn-id:3bd5e2e4-4f6a-462e-b249-5167e2ceb963),,2.0.0,Other EU
+2026-12-11T11:37:14.768788Z,w1,w00,barracuda-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:15.986328Z,w1,w00,barracuda-filter.seed.example,failed,permanent,550,d68475a.ess.barracudanetworks.com,1,permanent failure for one or more recipients (…@barracuda-filter.seed.example:blocked),generic,,Other
+2026-12-11T11:36:48.247378Z,w1,w00,microsoft365-d.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:54.470012Z,w1,w00,microsoft365-d.seed.example,delivered,,250,microsoft365-d-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w00.mailpath.io> [InternalId=91225105388342, Hostname=GV1P192MB1905.EURP192.PROD.OUTLOOK.COM] 11046 bytes in 4.118, 2.619 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:37:05.798029Z,w1,w00,microsoft365-d.seed.example,failed,permanent,550,,,"smtp;550 5.7.509 Access denied, sending domain a.b.w00.mailpath.io does not pass DMARC verification and has a DMARC policy of reject.",espblock,5.7.509,Outlook 365
+2026-12-11T11:36:56.430342Z,w1,w00,ukr.net,accepted,,,,,,,,
+2026-12-11T11:36:57.986690Z,w1,w00,ukr.net,delivered,,250,mxs.ukr.net,1,2.0.0 Accepted id=EEi0HO-Xb3zxlV69v [un.20261211.0SaOOETqOQ],,2.0.0,Other EU
+2026-12-11T11:36:50.546615Z,w1,w00,microsoft-eop-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:52.908582Z,w1,w00,microsoft-eop-filter.seed.example,delivered,,250,microsoft-eop-filter-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w00.mailpath.io> [InternalId=244813158310, Hostname=AM7PPF5A11051FD.EURP192.PROD.OUTLOOK.COM] 10940 bytes in 0.230, 46.350 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:54.088154Z,w1,w00,microsoft-eop-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:55.093915Z,w1,w00,microsoft-eop-filter.seed.example,delivered,,250,microsoft-eop-filter-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w00.mailpath.io> [InternalId=132491151170224, Hostname=PR3P192MB0909.EURP192.PROD.OUTLOOK.COM] 10817 bytes in 0.112, 94.144 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:37:00.369674Z,w1,w00,microsoft-eop-filter.seed.example,failed,permanent,550,,,"smtp;550 5.7.509 Access denied, sending domain a.b.w00.mailpath.io does not pass DMARC verification and has a DMARC policy of reject.",espblock,5.7.509,Outlook 365
+2026-12-11T11:37:05.107546Z,w1,w00,microsoft-eop-filter.seed.example,failed,permanent,550,,,"smtp;550 5.7.509 Access denied, sending domain a.b.w00.mailpath.io does not pass DMARC verification and has a DMARC policy of reject.",espblock,5.7.509,Outlook 365
+2026-12-11T11:36:59.564567Z,w1,w00,virgilio.it,accepted,,,,,,,,
+2026-12-11T11:37:02.811450Z,w1,w00,virgilio.it,delivered,,250,smtp-in.virgilio.it,1,byvtxPLX2B6DjbyvuxzOGu mail accepted for delivery,,,Italian
+2026-12-11T11:36:57.239886Z,w1,w00,vodafonemail.de,accepted,,,,,,,,
+2026-12-11T11:37:03.725021Z,w1,w00,vodafonemail.de,failed,permanent,554,mx80.vodafonemail.de,1,"5.7.1 DMARC-Reject: BED75425311 - based on SENDER Domain policy (invalid DMARC, invalid SPF, invalid DKIM). Ask your domain-admin for help.",espblock,5.7.1,Other
+2026-12-11T11:37:13.188808Z,w1,w00,web.de,accepted,,,,,,,,
+2026-12-11T11:37:15.085971Z,w1,w00,web.de,failed,permanent,554,mx-ha03.web.de,1,Transaction failed Reject due to sender domain's DMARC policy For explanation visit https://postmaster.web.de/en/case?c=r2001&i=ip&v=159.135.228.62&r=1MVbYe-1y3Nfy3VOm-00RZCo,espblock,,German
+2026-12-11T11:36:49.027830Z,w1,w00,yahoo.com,accepted,,,,,,,,
+2026-12-11T11:36:49.690315Z,w1,w00,yahoo.com,failed,permanent,554,mta6.am0.yahoodns.net,1,5.7.9 This mail has been blocked because it failed authentication checks against the sending domains DMARC policy. See https://senders.yahooinc.com/smtp-error-codes#dmarc-fail for more information.,espblock,5.7.9,Yahoo US
+2026-12-11T11:37:10.887774Z,w1,w00,yahoo.com,accepted,,,,,,,,
+2026-12-11T11:37:12.024399Z,w1,w00,yahoo.com,failed,permanent,554,mta6.am0.yahoodns.net,1,5.7.9 This mail has been blocked because it failed authentication checks against the sending domains DMARC policy. See https://senders.yahooinc.com/smtp-error-codes#dmarc-fail for more information.,espblock,5.7.9,Yahoo US
+2026-12-11T11:37:08.577718Z,w1,w00,yandex.ru,accepted,,,,,,,,
+2026-12-11T11:37:12.113775Z,w1,w00,yandex.ru,delivered,,250,mx.yandex.ru,1,2.0.0 Ok: queued on mail-nwsmtp-mxfront-production-main-96 1796989032-8bScBeCXq0U0-ca3LEzDO,,2.0.0,Russian
+2026-12-11T11:36:52.270015Z,w1,w00,zoho.com,accepted,,,,,,,,
+2026-12-11T11:36:53.701586Z,w1,w00,zoho.com,failed,permanent,550,smtpin.zoho.com,1,5.7.1 Email rejected per DMARC policy for a.b.w00.mailpath.io,espblock,5.7.1,Other
+2026-12-11T11:37:00.773227Z,w1,w01,aol.com,accepted,,,,,,,,
+2026-12-11T11:37:01.558855Z,w1,w01,aol.com,accepted,,,,,,,,
+2026-12-11T11:37:02.122125Z,w1,w01,aol.com,failed,permanent,554,mx-aol.mail.gm0.yahoodns.net,1,5.7.9 This mail has been blocked because it failed authentication checks against the sending domains DMARC policy. See https://senders.yahooinc.com/smtp-error-codes#dmarc-fail for more information.,espblock,5.7.9,Yahoo US
+2026-12-11T11:37:02.467857Z,w1,w01,aol.com,failed,permanent,554,mx-aol.mail.gm0.yahoodns.net,1,5.7.9 This mail has been blocked because it failed authentication checks against the sending domains DMARC policy. See https://senders.yahooinc.com/smtp-error-codes#dmarc-fail for more information.,espblock,5.7.9,Yahoo US
+2026-12-11T11:37:13.928727Z,w1,w01,att.net,accepted,,,,,,,,
+2026-12-11T11:37:14.968686Z,w1,w01,att.net,failed,permanent,554,mx-att.mail.am0.yahoodns.net,1,5.7.9 This mail has been blocked because it failed authentication checks against the sending domains DMARC policy. See https://senders.yahooinc.com/smtp-error-codes#dmarc-fail for more information.,espblock,5.7.9,AT&T
+2026-12-11T11:36:42.784727Z,w1,w01,spamassassin-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:44.939888Z,w1,w01,spamassassin-filter.seed.example,delivered,,250,mx.spamassassin-filter.seed.example,1,2.0.0 Ok: queued as A47F5207C0,,2.0.0,Other
+2026-12-11T11:36:55.716533Z,w1,w01,spamassassin-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:58.126946Z,w1,w01,spamassassin-filter.seed.example,delivered,,250,mx.spamassassin-filter.seed.example,1,2.0.0 Ok: queued as D634B207C3,,2.0.0,Other
+2026-12-11T11:36:47.441601Z,w1,w01,proofpoint-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:48.176780Z,w1,w01,proofpoint-filter.seed.example,delivered,,250,mx3-usg2.ppe-hosted.com,1,2.0.0 Ok: queued as 0A16D38004F,,2.0.0,Other
+2026-12-11T11:37:03.920799Z,w1,w01,workspace-4y-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:04.652624Z,w1,w01,workspace-4y-b.seed.example,failed,permanent,550,aspmx.l.google.com,1,"5.7.26 Unauthenticated email from mailpath.io is not accepted due to 5.7.26 domain's DMARC policy. Please contact the administrator of 5.7.26 mailpath.io domain if this was a legitimate mail. To learn about the 5.7.26 DMARC initiative, go to 5.7.26 https://support.google.com/mail/?p=DmarcRejection d75a77b69052e-55e9bcc6ef4si13354651cf.314 - gsmtp",espblock,5.7.26,Google Workspace
+2026-12-11T11:37:07.057496Z,w1,w01,workspace-4y-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:07.446865Z,w1,w01,workspace-4y-b.seed.example,failed,permanent,550,aspmx.l.google.com,1,"5.7.26 Unauthenticated email from mailpath.io is not accepted due to 5.7.26 domain's DMARC policy. Please contact the administrator of 5.7.26 mailpath.io domain if this was a legitimate mail. To learn about the 5.7.26 DMARC initiative, go to 5.7.26 https://support.google.com/mail/?p=DmarcRejection af79cd13be357-94ae4bf3864si193965185a.79 - gsmtp",espblock,5.7.26,Google Workspace
+2026-12-11T11:37:18.563115Z,w1,w01,freenet.de,accepted,,,,,,,,
+2026-12-11T11:37:20.497714Z,w1,w01,freenet.de,failed,temporary,457,mx.freenet.de,1,"Greylisted, please come back later",generic,,German
+2026-12-11T11:47:22.836132Z,w1,w01,freenet.de,delivered,,250,mx.freenet.de,2,OK id=1xbz5u-0000000DCYO-29nI,,,German
+2026-12-11T11:37:19.356287Z,w1,w01,workmail-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:20.192821Z,w1,w01,workmail-b.seed.example,delivered,,250,inbound-smtp.us-east-1.amazonaws.com,1,OK 951j705dotjiqghcbcf7rkk4a6o2thfa9u0h6b81,,,Other
+2026-12-11T11:37:17.780037Z,w1,w01,microsoft365-a.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:20.541701Z,w1,w01,microsoft365-a.seed.example,delivered,,250,microsoft365-a-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w01.mailpath.io> [InternalId=36464272366060, Hostname=AMBP192MB3379.EURP192.PROD.OUTLOOK.COM] 10998 bytes in 0.133, 80.324 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:37:23.829437Z,w1,w01,microsoft365-a.seed.example,failed,permanent,550,,,"smtp;550 5.7.509 Access denied, sending domain a.b.w01.mailpath.io does not pass DMARC verification and has a DMARC policy of reject.",espblock,5.7.509,Outlook 365
+2026-12-11T11:36:43.565071Z,w1,w01,gmail.com,accepted,,,,,,,,
+2026-12-11T11:36:44.311245Z,w1,w01,gmail.com,failed,permanent,550,gmail-smtp-in.l.google.com,1,"5.7.26 Unauthenticated email from mailpath.io is not accepted due to 5.7.26 domain's DMARC policy. Please contact the administrator of 5.7.26 mailpath.io domain if this was a legitimate mail. To learn about the 5.7.26 DMARC initiative, go to 5.7.26 https://support.google.com/mail/?p=DmarcRejection d75a77b69052e-55e9bb5b0b3si13420191cf.21 - gsmtp",espblock,5.7.26,Gmail
+2026-12-11T11:36:58.517662Z,w1,w01,gmail.com,accepted,,,,,,,,
+2026-12-11T11:36:59.097215Z,w1,w01,gmail.com,failed,permanent,550,gmail-smtp-in.l.google.com,1,"5.7.26 Unauthenticated email from mailpath.io is not accepted due to 5.7.26 domain's DMARC policy. Please contact the administrator of 5.7.26 mailpath.io domain if this was a legitimate mail. To learn about the 5.7.26 DMARC initiative, go to 5.7.26 https://support.google.com/mail/?p=DmarcRejection 6a1803df08f44-923e3fdfd15si17745516d6.472 - gsmtp",espblock,5.7.26,Gmail
+2026-12-11T11:37:06.259903Z,w1,w01,gmail.com,accepted,,,,,,,,
+2026-12-11T11:37:07.034241Z,w1,w01,gmail.com,failed,permanent,550,gmail-smtp-in.l.google.com,1,"5.7.26 Unauthenticated email from mailpath.io is not accepted due to 5.7.26 domain's DMARC policy. Please contact the administrator of 5.7.26 mailpath.io domain if this was a legitimate mail. To learn about the 5.7.26 DMARC initiative, go to 5.7.26 https://support.google.com/mail/?p=DmarcRejection d75a77b69052e-55e9bc731d3si13283931cf.50 - gsmtp",espblock,5.7.26,Gmail
+2026-12-11T11:37:03.136880Z,w1,w01,gmx.com,accepted,,,,,,,,
+2026-12-11T11:37:04.921869Z,w1,w01,gmx.com,failed,permanent,554,mx00.gmx.net,1,Transaction failed Reject due to sender domain's DMARC policy For explanation visit https://postmaster.gmx.net/en/case?c=r2001&i=ip&v=159.135.228.15&r=1MxYbL-1yLj0D2ikL-00xtR4,espblock,,German
+2026-12-11T11:36:44.339830Z,w1,w01,gmx.de,accepted,,,,,,,,
+2026-12-11T11:36:46.758523Z,w1,w01,gmx.de,failed,permanent,554,mx01.emig.gmx.net,1,Transaction failed Reject due to sender domain's DMARC policy For explanation visit https://postmaster.gmx.net/en/case?c=r2001&i=ip&v=159.135.228.15&r=1MxX05-1yLizf1vrd-00xtEU,espblock,,German
+2026-12-11T11:37:16.227143Z,w1,w01,hotmail.com,accepted,,,,,,,,
+2026-12-11T11:37:17.030808Z,w1,w01,hotmail.com,accepted,,,,,,,,
+2026-12-11T11:37:19.226019Z,w1,w01,hotmail.com,failed,permanent,550,hotmail-com.olc.protection.outlook.com,1,"5.7.509 Access denied, sending domain [A.B.W01.MAILPATH.IO] does not pass DMARC verification and has a DMARC policy of reject. [CO1PR02MB8633.namprd02.prod.outlook.com 2026-12-11T11:37:19.112Z 08DF54C390F24BAC] [MN2PR01CA0043.prod.exchangelabs.com 2026-12-11T11:37:19.141Z 08DF55A9D638F40E] [BN7PEPF000000A0.namprd04.prod.outlook.com 2026-12-11T11:37:19.145Z 08DF50D7EEAE870E]",espblock,5.7.509,Outlook US
+2026-12-11T11:37:19.633744Z,w1,w01,hotmail.com,failed,permanent,550,hotmail-com.olc.protection.outlook.com,1,"5.7.509 Access denied, sending domain [A.B.W01.MAILPATH.IO] does not pass DMARC verification and has a DMARC policy of reject. [AS8PR02MB8272.eurprd02.prod.outlook.com 2026-12-11T11:37:19.385Z 08DF554EE1836BA3] [SJ0PR03CA0164.namprd03.prod.outlook.com 2026-12-11T11:37:19.454Z 08DF531BEB76D945] [CO1PEPF00018865.namprd03.prod.outlook.com 2026-12-11T11:37:19.466Z 08DF50E20307508F]",espblock,5.7.509,Outlook US
+2026-12-11T11:36:46.658631Z,w1,w01,icloud.com,accepted,,,,,,,,
+2026-12-11T11:36:52.266350Z,w1,w01,icloud.com,failed,permanent,554,mx02.mail.icloud.com,1,5.7.1 Your message was rejected due to mailpath.io's DMARC policy. See https://support.apple.com/en-us/HT204137 for info. Txn ID 4a9e1f9d-8880-4f6c-9c8b-1895b6b0f5f0,espblock,5.7.1,Apple
+2026-12-11T11:37:02.338681Z,w1,w01,interia.pl,accepted,,,,,,,,
+2026-12-11T11:37:03.895729Z,w1,w01,interia.pl,failed,temporary,451,mx.interia.pl,1,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T11:47:06.073938Z,w1,w01,interia.pl,failed,temporary,451,mx.interia.pl,2,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T11:57:08.252730Z,w1,w01,interia.pl,failed,temporary,451,mx.interia.pl,3,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T12:12:10.504596Z,w1,w01,interia.pl,failed,temporary,451,mx.interia.pl,4,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T12:42:12.062951Z,w1,w01,interia.pl,failed,temporary,451,mx.interia.pl,5,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T13:42:14.631746Z,w1,w01,interia.pl,failed,temporary,451,mx.interia.pl,6,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T15:42:16.815457Z,w1,w01,interia.pl,failed,temporary,451,mx.interia.pl,7,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T19:42:18.848766Z,w1,w01,interia.pl,failed,permanent,602,mx.interia.pl,8,Too old,old,,Other
+2026-12-11T11:36:49.830248Z,w1,w01,laposte.net,accepted,,,,,,,,
+2026-12-11T11:36:57.625610Z,w1,w01,laposte.net,failed,permanent,550,smtpz4.laposte.net,1,5.7.1 Email rejected per DMARC policy for a.b.w01.mailpath.io 5.7.1 a.b.w01.mailpath.io: Emetteur refuse conformement a la politique DMARC. Email rejected per DMARC policy. LPN007_517,espblock,5.7.1,French
+2026-12-11T11:36:45.114162Z,w1,w01,libero.it,accepted,,,,,,,,
+2026-12-11T11:37:46.248469Z,w1,w01,libero.it,delivered,,250,smtp-in.libero.it,2,byvdxZzJC3sGRbywbxds8k mail accepted for delivery,,,Italian
+2026-12-11T11:36:59.259750Z,w1,w01,mail.com,accepted,,,,,,,,
+2026-12-11T11:37:00.461800Z,w1,w01,mail.com,failed,permanent,554,mx00.mail.com,1,Transaction failed Reject due to sender domain's DMARC policy For explanation visit https://postmaster.mail.com/en/case?c=r2001&i=ip&v=159.135.228.61&r=1Mdw76-1yBbCM1D5a-00b103,espblock,,German
+2026-12-11T11:37:07.842987Z,w1,w01,mail.ru,accepted,,,,,,,,
+2026-12-11T11:37:11.342663Z,w1,w01,mail.ru,failed,permanent,550,mxs.mail.ru,1,spam message rejected. Please visit https://help.mail.ru/notspam-support/id?c=… or report details to …@corp.mail.ru. Error code: …. ID: ….,espblock,,Russian
+2026-12-11T11:37:10.130948Z,w1,w01,mailo.com,accepted,,,,,,,,
+2026-12-11T11:37:15.293505Z,w1,w01,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=…,espblock,,Other
+2026-12-11T11:37:12.400265Z,w1,w01,naver.com,accepted,,,,,,,,
+2026-12-11T11:37:15.649963Z,w1,w01,naver.com,delivered,,250,mx1.mail.naver.com,1,2.0.0 OK 99RvjinnReitLdsxxBVHyQ - nsmtp,,2.0.0,Other
+2026-12-11T11:36:51.491635Z,w1,w01,onet.pl,accepted,,,,,,,,
+2026-12-11T11:36:54.487000Z,w1,w01,onet.pl,failed,permanent,554,mx.poczta.onet.pl,1,5.7.1 Message rejected by security policy; support id: 4jm6x12WVZz18Tt,espblock,5.7.1,Other EU
+2026-12-11T11:37:09.360671Z,w1,w01,outlook.com,accepted,,,,,,,,
+2026-12-11T11:37:11.491379Z,w1,w01,outlook.com,failed,permanent,550,outlook-com.olc.protection.outlook.com,1,"5.7.509 Access denied, sending domain [A.B.W01.MAILPATH.IO] does not pass DMARC verification and has a DMARC policy of reject. [GV1P194MB2635.EURP194.PROD.OUTLOOK.COM 2026-12-11T11:37:11.269Z 08DF560D42667CF0] [AM0P309CA0001.EURP309.PROD.OUTLOOK.COM 2026-12-11T11:37:11.266Z 08DF5771838FB9C0] [AMS0EPF00000569.eurprd02.prod.outlook.com 2026-12-11T11:37:11.283Z 08DF525DF7F73E07]",espblock,5.7.509,Outlook US
+2026-12-11T11:37:15.437051Z,w1,w01,outlook.com,accepted,,,,,,,,
+2026-12-11T11:37:17.595536Z,w1,w01,outlook.com,failed,permanent,550,outlook-com.olc.protection.outlook.com,1,"5.7.509 Access denied, sending domain [A.B.W01.MAILPATH.IO] does not pass DMARC verification and has a DMARC policy of reject. [DU4PR02MB11051.eurprd02.prod.outlook.com 2026-12-11T11:37:17.457Z 08DF56BC36F697A1] [MN0P222CA0013.NAMP222.PROD.OUTLOOK.COM 2026-12-11T11:37:17.504Z 08DF55C9470D9765] [IA0PEPF00000042.namprd04.prod.outlook.com 2026-12-11T11:37:17.493Z 08DF565C9E26E5DC]",espblock,5.7.509,Outlook US
+2026-12-11T11:36:45.914487Z,w1,w01,outlook.de,accepted,,,,,,,,
+2026-12-11T11:36:49.491390Z,w1,w01,outlook.de,failed,permanent,550,eur.olc.protection.outlook.com,1,"5.7.509 Access denied, sending domain [A.B.W01.MAILPATH.IO] does not pass DMARC verification and has a DMARC policy of reject. [LV2PR05MB420565.namprd05.prod.outlook.com 2026-12-11T11:36:49.176Z 08DF531FF6BA356C] [PAZP264CA0150.FRAP264.PROD.OUTLOOK.COM 2026-12-11T11:36:49.217Z 08DF562C5B3DC59D] [ZR1PEPF0000E6B4.eurprd05.prod.outlook.com 2026-12-11T11:36:49.225Z 08DF50EC19D21D2B]",espblock,5.7.509,Outlook EU
+2026-12-11T11:36:53.008847Z,w1,w01,outlook.fr,accepted,,,,,,,,
+2026-12-11T11:36:54.275275Z,w1,w01,outlook.fr,failed,permanent,550,eur.olc.protection.outlook.com,1,"5.7.509 Access denied, sending domain [A.B.W01.MAILPATH.IO] does not pass DMARC verification and has a DMARC policy of reject. [MI6P293MB0642.ITAP293.PROD.OUTLOOK.COM 2026-12-11T11:36:54.053Z 08DF54FE1E544980] [DU7P189CA0029.EURP189.PROD.OUTLOOK.COM 2026-12-11T11:36:54.069Z 08DF562A6A372496] [MA3PEPF00000404.eurprd04.prod.outlook.com 2026-12-11T11:36:54.085Z 08DF49D03697D9A7]",espblock,5.7.509,Outlook EU
+2026-12-11T11:37:04.677927Z,w1,w01,protonmail.com,accepted,,,,,,,,
+2026-12-11T11:37:13.633829Z,w1,w01,protonmail.com,delivered,,250,mail.protonmail.ch,1,2.0.0 Ok: queued as 4jm6xN2KlWz9vNPd,,2.0.0,Proton
+2026-12-11T11:37:11.606218Z,w1,w01,rambler.ru,accepted,,,,,,,,
+2026-12-11T11:37:13.744794Z,w1,w01,rambler.ru,delivered,,250,inmx.rambler.ru,1,2.0.0 Ok: queued on 0vm0064.prod.mail.rambler.tech as bB14K6Kb-bC1STO6w,,2.0.0,Russian
+2026-12-11T11:36:54.911576Z,w1,w01,microsoft365-c.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:58.487314Z,w1,w01,microsoft365-c.seed.example,delivered,,250,microsoft365-c-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w01.mailpath.io> [InternalId=98359046068686, Hostname=DU4P192MB2472.EURP192.PROD.OUTLOOK.COM] 11033 bytes in 1.181, 9.122 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:37:02.588853Z,w1,w01,microsoft365-c.seed.example,failed,permanent,550,,,"smtp;550 5.7.509 Access denied, sending domain a.b.w01.mailpath.io does not pass DMARC verification and has a DMARC policy of reject.",espblock,5.7.509,Outlook 365
+2026-12-11T11:37:05.482289Z,w1,w01,seznam.cz,accepted,,,,,,,,
+2026-12-11T11:37:08.749788Z,w1,w01,seznam.cz,delivered,,250,mx1.seznam.cz,1,2.0.0 message queued (szn-id:d6adbf3d-bb5f-48df-b485-52946d182d50),,2.0.0,Other EU
+2026-12-11T11:37:14.674972Z,w1,w01,barracuda-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:15.598047Z,w1,w01,barracuda-filter.seed.example,failed,permanent,550,d68475a.ess.barracudanetworks.com,1,permanent failure for one or more recipients (…@barracuda-filter.seed.example:blocked),generic,,Other
+2026-12-11T11:36:48.229017Z,w1,w01,microsoft365-d.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:50.621345Z,w1,w01,microsoft365-d.seed.example,delivered,,250,microsoft365-d-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w01.mailpath.io> [InternalId=60928406083434, Hostname=DB8P192MB0742.EURP192.PROD.OUTLOOK.COM] 10981 bytes in 0.196, 54.684 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:56.375437Z,w1,w01,microsoft365-d.seed.example,failed,permanent,550,,,"smtp;550 5.7.509 Access denied, sending domain a.b.w01.mailpath.io does not pass DMARC verification and has a DMARC policy of reject.",espblock,5.7.509,Outlook 365
+2026-12-11T11:36:56.551581Z,w1,w01,ukr.net,accepted,,,,,,,,
+2026-12-11T11:36:58.119093Z,w1,w01,ukr.net,delivered,,250,mxs.ukr.net,1,2.0.0 Accepted id=fG3VyX-W428G2kSXh [un.20261211.enOwRxybUj],,2.0.0,Other EU
+2026-12-11T11:36:50.633662Z,w1,w01,microsoft-eop-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:54.143910Z,w1,w01,microsoft-eop-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:55.078861Z,w1,w01,microsoft-eop-filter.seed.example,delivered,,250,microsoft-eop-filter-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w01.mailpath.io> [InternalId=58892591583756, Hostname=DB9P192MB2820.EURP192.PROD.OUTLOOK.COM] 10965 bytes in 0.250, 42.811 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:57.431442Z,w1,w01,microsoft-eop-filter.seed.example,delivered,,250,microsoft-eop-filter-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w01.mailpath.io> [InternalId=16844861757674, Hostname=GV4P192MB3167.EURP192.PROD.OUTLOOK.COM] 10929 bytes in 0.358, 29.787 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:37:05.694599Z,w1,w01,microsoft-eop-filter.seed.example,failed,permanent,550,,,"smtp;550 5.7.509 Access denied, sending domain a.b.w01.mailpath.io does not pass DMARC verification and has a DMARC policy of reject.",espblock,5.7.509,Outlook 365
+2026-12-11T11:37:05.706364Z,w1,w01,microsoft-eop-filter.seed.example,failed,permanent,550,,,"smtp;550 5.7.509 Access denied, sending domain a.b.w01.mailpath.io does not pass DMARC verification and has a DMARC policy of reject.",espblock,5.7.509,Outlook 365
+2026-12-11T11:37:00.014131Z,w1,w01,virgilio.it,accepted,,,,,,,,
+2026-12-11T11:37:02.741344Z,w1,w01,virgilio.it,delivered,,250,smtp-in.virgilio.it,1,byvtxsKlO4mV6byvuxF5vb mail accepted for delivery,,,Italian
+2026-12-11T11:36:57.322253Z,w1,w01,vodafonemail.de,accepted,,,,,,,,
+2026-12-11T11:37:03.180490Z,w1,w01,vodafonemail.de,failed,permanent,554,mx80.vodafonemail.de,1,"5.7.1 DMARC-Reject: 741FB425382 - based on SENDER Domain policy (invalid DMARC, invalid SPF, invalid DKIM). Ask your domain-admin for help.",espblock,5.7.1,Other
+2026-12-11T11:37:13.191258Z,w1,w01,web.de,accepted,,,,,,,,
+2026-12-11T11:37:15.673994Z,w1,w01,web.de,failed,permanent,554,mx-ha02.web.de,1,Transaction failed Reject due to sender domain's DMARC policy For explanation visit https://postmaster.web.de/en/case?c=r2001&i=ip&v=159.135.228.15&r=1MN5Jv-1xuLGg1Sir-00J3mk,espblock,,German
+2026-12-11T11:36:49.010069Z,w1,w01,yahoo.com,accepted,,,,,,,,
+2026-12-11T11:36:50.123190Z,w1,w01,yahoo.com,failed,permanent,554,mta7.am0.yahoodns.net,1,5.7.9 This mail has been blocked because it failed authentication checks against the sending domains DMARC policy. See https://senders.yahooinc.com/smtp-error-codes#dmarc-fail for more information.,espblock,5.7.9,Yahoo US
+2026-12-11T11:37:10.861113Z,w1,w01,yahoo.com,accepted,,,,,,,,
+2026-12-11T11:37:11.884000Z,w1,w01,yahoo.com,failed,permanent,554,mta5.am0.yahoodns.net,1,5.7.9 This mail has been blocked because it failed authentication checks against the sending domains DMARC policy. See https://senders.yahooinc.com/smtp-error-codes#dmarc-fail for more information.,espblock,5.7.9,Yahoo US
+2026-12-11T11:37:08.605815Z,w1,w01,yandex.ru,accepted,,,,,,,,
+2026-12-11T11:37:14.332296Z,w1,w01,yandex.ru,delivered,,250,mx.yandex.ru,1,2.0.0 Ok: queued on mail-nwsmtp-mxfront-production-main-78 1796989034-9bS5mYEjV0U0-lf5X8Jkz,,2.0.0,Russian
+2026-12-11T11:36:52.250600Z,w1,w01,zoho.com,accepted,,,,,,,,
+2026-12-11T11:36:53.610092Z,w1,w01,zoho.com,failed,permanent,550,smtpin.zoho.com,1,5.7.1 Email rejected per DMARC policy for a.b.w01.mailpath.io,espblock,5.7.1,Other
+2026-12-11T11:37:00.903244Z,w1,w02,aol.com,accepted,,,,,,,,
+2026-12-11T11:37:01.638953Z,w1,w02,aol.com,accepted,,,,,,,,
+2026-12-11T11:37:02.130035Z,w1,w02,aol.com,failed,permanent,554,mx-aol.mail.gm0.yahoodns.net,1,5.7.9 This mail has been blocked because it failed authentication checks against the sending domains DMARC policy. See https://senders.yahooinc.com/smtp-error-codes#dmarc-fail for more information.,espblock,5.7.9,Yahoo US
+2026-12-11T11:37:02.613714Z,w1,w02,aol.com,failed,permanent,554,mx-aol.mail.gm0.yahoodns.net,1,5.7.9 This mail has been blocked because it failed authentication checks against the sending domains DMARC policy. See https://senders.yahooinc.com/smtp-error-codes#dmarc-fail for more information.,espblock,5.7.9,Yahoo US
+2026-12-11T11:37:13.982558Z,w1,w02,att.net,accepted,,,,,,,,
+2026-12-11T11:37:15.720188Z,w1,w02,att.net,failed,permanent,554,mx-att.mail.am0.yahoodns.net,1,5.7.9 This mail has been blocked because it failed authentication checks against the sending domains DMARC policy. See https://senders.yahooinc.com/smtp-error-codes#dmarc-fail for more information.,espblock,5.7.9,AT&T
+2026-12-11T11:36:42.784606Z,w1,w02,spamassassin-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:44.839818Z,w1,w02,spamassassin-filter.seed.example,delivered,,250,mx.spamassassin-filter.seed.example,1,2.0.0 Ok: queued as 7F344207BF,,2.0.0,Other
+2026-12-11T11:36:55.709803Z,w1,w02,spamassassin-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:57.721768Z,w1,w02,spamassassin-filter.seed.example,delivered,,250,mx.spamassassin-filter.seed.example,1,2.0.0 Ok: queued as 70B0020586,,2.0.0,Other
+2026-12-11T11:36:47.515399Z,w1,w02,proofpoint-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:48.257060Z,w1,w02,proofpoint-filter.seed.example,delivered,,250,mx3-usg2.ppe-hosted.com,1,2.0.0 Ok: queued as EDF0C80079,,2.0.0,Other
+2026-12-11T11:37:03.956880Z,w1,w02,workspace-4y-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:04.298261Z,w1,w02,workspace-4y-b.seed.example,failed,permanent,550,aspmx.l.google.com,1,"5.7.26 Unauthenticated email from mailpath.io is not accepted due to 5.7.26 domain's DMARC policy. Please contact the administrator of 5.7.26 mailpath.io domain if this was a legitimate mail. To learn about the 5.7.26 DMARC initiative, go to 5.7.26 https://support.google.com/mail/?p=DmarcRejection 6a1803df08f44-923e3f55393si17283016d6.233 - gsmtp",espblock,5.7.26,Google Workspace
+2026-12-11T11:37:07.064098Z,w1,w02,workspace-4y-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:07.697401Z,w1,w02,workspace-4y-b.seed.example,failed,permanent,550,aspmx.l.google.com,1,"5.7.26 Unauthenticated email from mailpath.io is not accepted due to 5.7.26 domain's DMARC policy. Please contact the administrator of 5.7.26 mailpath.io domain if this was a legitimate mail. To learn about the 5.7.26 DMARC initiative, go to 5.7.26 https://support.google.com/mail/?p=DmarcRejection af79cd13be357-94ae4bf2192si188665785a.50 - gsmtp",espblock,5.7.26,Google Workspace
+2026-12-11T11:37:18.610497Z,w1,w02,freenet.de,accepted,,,,,,,,
+2026-12-11T11:37:20.472367Z,w1,w02,freenet.de,failed,temporary,457,mx.freenet.de,1,"Greylisted, please come back later",generic,,German
+2026-12-11T11:47:22.406832Z,w1,w02,freenet.de,delivered,,250,mx.freenet.de,2,OK id=1xbz5u-0000000DEax-0SKc,,,German
+2026-12-11T11:37:19.386344Z,w1,w02,workmail-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:20.273884Z,w1,w02,workmail-b.seed.example,delivered,,250,inbound-smtp.us-east-1.amazonaws.com,1,OK k9lcc964s07b0j23hooad3tmoojrikjtree0sc01,,,Other
+2026-12-11T11:37:17.828744Z,w1,w02,microsoft365-a.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:22.028152Z,w1,w02,microsoft365-a.seed.example,delivered,,250,microsoft365-a-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w02.mailpath.io> [InternalId=89708981933626, Hostname=AS8P192MB1871.EURP192.PROD.OUTLOOK.COM] 10924 bytes in 1.726, 6.180 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:37:33.036184Z,w1,w02,microsoft365-a.seed.example,failed,permanent,550,,,"smtp;550 5.7.509 Access denied, sending domain a.b.w02.mailpath.io does not pass DMARC verification and has a DMARC policy of reject.",espblock,5.7.509,Outlook 365
+2026-12-11T11:36:43.598864Z,w1,w02,gmail.com,accepted,,,,,,,,
+2026-12-11T11:36:44.273914Z,w1,w02,gmail.com,failed,permanent,550,gmail-smtp-in.l.google.com,1,"5.7.26 Unauthenticated email from mailpath.io is not accepted due to 5.7.26 domain's DMARC policy. Please contact the administrator of 5.7.26 mailpath.io domain if this was a legitimate mail. To learn about the 5.7.26 DMARC initiative, go to 5.7.26 https://support.google.com/mail/?p=DmarcRejection d75a77b69052e-55e9bce8880si13166811cf.396 - gsmtp",espblock,5.7.26,Gmail
+2026-12-11T11:36:58.544420Z,w1,w02,gmail.com,accepted,,,,,,,,
+2026-12-11T11:36:58.962263Z,w1,w02,gmail.com,failed,permanent,550,gmail-smtp-in.l.google.com,1,"5.7.26 Unauthenticated email from mailpath.io is not accepted due to 5.7.26 domain's DMARC policy. Please contact the administrator of 5.7.26 mailpath.io domain if this was a legitimate mail. To learn about the 5.7.26 DMARC initiative, go to 5.7.26 https://support.google.com/mail/?p=DmarcRejection af79cd13be357-94ae4c19262si198556585a.226 - gsmtp",espblock,5.7.26,Gmail
+2026-12-11T11:37:06.288964Z,w1,w02,gmail.com,accepted,,,,,,,,
+2026-12-11T11:37:07.017452Z,w1,w02,gmail.com,failed,permanent,550,gmail-smtp-in.l.google.com,1,"5.7.26 Unauthenticated email from mailpath.io is not accepted due to 5.7.26 domain's DMARC policy. Please contact the administrator of 5.7.26 mailpath.io domain if this was a legitimate mail. To learn about the 5.7.26 DMARC initiative, go to 5.7.26 https://support.google.com/mail/?p=DmarcRejection 6a1803df08f44-923e3d7c070si17970386d6.21 - gsmtp",espblock,5.7.26,Gmail
+2026-12-11T11:37:03.175819Z,w1,w02,gmx.com,accepted,,,,,,,,
+2026-12-11T11:37:05.423098Z,w1,w02,gmx.com,failed,permanent,554,mx01.gmx.net,1,Transaction failed Reject due to sender domain's DMARC policy For explanation visit https://postmaster.gmx.net/en/case?c=r2001&i=ip&v=159.135.228.13&r=1Mou8M-1yDn3f0cPO-00qPz4,espblock,,German
+2026-12-11T11:36:44.360025Z,w1,w02,gmx.de,accepted,,,,,,,,
+2026-12-11T11:36:46.635893Z,w1,w02,gmx.de,failed,permanent,554,mx00.emig.gmx.net,1,Transaction failed Reject due to sender domain's DMARC policy For explanation visit https://postmaster.gmx.net/en/case?c=r2001&i=ip&v=159.135.228.13&r=1MuDgF-1yRDAR1TtF-00ubQp,espblock,,German
+2026-12-11T11:37:16.262212Z,w1,w02,hotmail.com,accepted,,,,,,,,
+2026-12-11T11:37:17.043890Z,w1,w02,hotmail.com,accepted,,,,,,,,
+2026-12-11T11:37:19.683059Z,w1,w02,hotmail.com,failed,permanent,550,hotmail-com.olc.protection.outlook.com,1,"5.7.509 Access denied, sending domain [A.B.W02.MAILPATH.IO] does not pass DMARC verification and has a DMARC policy of reject. [PAXPR02MB7934.eurprd02.prod.outlook.com 2026-12-11T11:37:19.421Z 08DF534AA29AD146] [SJ0PR03CA0064.namprd03.prod.outlook.com 2026-12-11T11:37:19.495Z 08DF41C5566DE681] [CO1PEPF00018869.namprd03.prod.outlook.com 2026-12-11T11:37:19.509Z 08DF50FDF4981772]",espblock,5.7.509,Outlook US
+2026-12-11T11:37:20.075886Z,w1,w02,hotmail.com,failed,permanent,550,hotmail-com.olc.protection.outlook.com,1,"5.7.509 Access denied, sending domain [A.B.W02.MAILPATH.IO] does not pass DMARC verification and has a DMARC policy of reject. [BL1PR02MB793570.namprd02.prod.outlook.com 2026-12-11T11:37:19.825Z 08DF54BACDA93249] [DUZP191CA0038.EURP191.PROD.OUTLOOK.COM 2026-12-11T11:37:19.853Z 08DF563E1FC764F3] [DB3PEPF00008860.eurprd02.prod.outlook.com 2026-12-11T11:37:19.860Z 08DF54B99831E632]",espblock,5.7.509,Outlook US
+2026-12-11T11:36:46.762682Z,w1,w02,icloud.com,accepted,,,,,,,,
+2026-12-11T11:36:52.113832Z,w1,w02,icloud.com,failed,permanent,554,mx01.mail.icloud.com,1,5.7.1 Your message was rejected due to mailpath.io's DMARC policy. See https://support.apple.com/en-us/HT204137 for info. Txn ID 0611abeb-26cf-46bc-9bd5-6997d7171261,espblock,5.7.1,Apple
+2026-12-11T11:37:02.394730Z,w1,w02,interia.pl,accepted,,,,,,,,
+2026-12-11T11:37:04.034101Z,w1,w02,interia.pl,failed,temporary,451,mx.interia.pl,1,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T11:47:06.364542Z,w1,w02,interia.pl,failed,temporary,451,mx.interia.pl,2,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T11:57:08.270325Z,w1,w02,interia.pl,failed,temporary,451,mx.interia.pl,3,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T12:12:10.188383Z,w1,w02,interia.pl,failed,temporary,451,mx.interia.pl,4,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T12:42:12.297526Z,w1,w02,interia.pl,failed,temporary,451,mx.interia.pl,5,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T13:42:14.245318Z,w1,w02,interia.pl,failed,temporary,451,mx.interia.pl,6,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T15:42:16.464875Z,w1,w02,interia.pl,failed,temporary,451,mx.interia.pl,7,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T19:42:18.477939Z,w1,w02,interia.pl,failed,permanent,602,mx.interia.pl,8,Too old,old,,Other
+2026-12-11T11:36:49.883591Z,w1,w02,laposte.net,accepted,,,,,,,,
+2026-12-11T11:36:57.854908Z,w1,w02,laposte.net,failed,permanent,550,smtpz4.laposte.net,1,5.7.1 Email rejected per DMARC policy for a.b.w02.mailpath.io 5.7.1 a.b.w02.mailpath.io: Emetteur refuse conformement a la politique DMARC. Email rejected per DMARC policy. LPN007_517,espblock,5.7.1,French
+2026-12-11T11:36:45.155843Z,w1,w02,libero.it,accepted,,,,,,,,
+2026-12-11T11:36:47.627666Z,w1,w02,libero.it,delivered,,250,smtp-in.libero.it,1,byvdxQqKIvNEXbyvexzhql mail accepted for delivery,,,Italian
+2026-12-11T11:36:59.337112Z,w1,w02,mail.com,accepted,,,,,,,,
+2026-12-11T11:37:00.367864Z,w1,w02,mail.com,failed,permanent,554,mx00.mail.com,1,Transaction failed Reject due to sender domain's DMARC policy For explanation visit https://postmaster.mail.com/en/case?c=r2001&i=ip&v=159.135.228.5&r=1M3mDV-1xb9zD0p51-000qEl,espblock,,German
+2026-12-11T11:37:07.802756Z,w1,w02,mail.ru,accepted,,,,,,,,
+2026-12-11T11:37:11.246332Z,w1,w02,mail.ru,failed,permanent,550,mxs.mail.ru,1,spam message rejected. Please visit https://help.mail.ru/notspam-support/id?c=… or report details to …@corp.mail.ru. Error code: …. ID: ….,espblock,,Russian
+2026-12-11T11:37:10.139288Z,w1,w02,mailo.com,accepted,,,,,,,,
+2026-12-11T11:37:16.333097Z,w1,w02,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=…,espblock,,Other
+2026-12-11T11:37:12.431269Z,w1,w02,naver.com,accepted,,,,,,,,
+2026-12-11T11:37:16.690998Z,w1,w02,naver.com,delivered,,250,mx1.mail.naver.com,1,2.0.0 OK Ky4BhTAdT+ST4--qhoIzmA - nsmtp,,2.0.0,Other
+2026-12-11T11:36:51.499118Z,w1,w02,onet.pl,accepted,,,,,,,,
+2026-12-11T11:36:54.355118Z,w1,w02,onet.pl,failed,permanent,554,mx.poczta.onet.pl,1,5.7.1 Message rejected by security policy; support id: 4jm6x146x1zFc5X,espblock,5.7.1,Other EU
+2026-12-11T11:37:09.400642Z,w1,w02,outlook.com,accepted,,,,,,,,
+2026-12-11T11:37:11.481145Z,w1,w02,outlook.com,failed,permanent,550,outlook-com.olc.protection.outlook.com,1,"5.7.509 Access denied, sending domain [A.B.W02.MAILPATH.IO] does not pass DMARC verification and has a DMARC policy of reject. [DU0P194MB1891.EURP194.PROD.OUTLOOK.COM 2026-12-11T11:37:11.232Z 08DF576290232192] [PAZP264CA0012.FRAP264.PROD.OUTLOOK.COM 2026-12-11T11:37:11.239Z 08DF55A09712D94F] [MI3PEPF00008485.eurprd02.prod.outlook.com 2026-12-11T11:37:11.254Z 08DF5183D464411B]",espblock,5.7.509,Outlook US
+2026-12-11T11:37:15.503083Z,w1,w02,outlook.com,accepted,,,,,,,,
+2026-12-11T11:37:17.261852Z,w1,w02,outlook.com,failed,permanent,550,outlook-com.olc.protection.outlook.com,1,"5.7.509 Access denied, sending domain [A.B.W02.MAILPATH.IO] does not pass DMARC verification and has a DMARC policy of reject. [DBAPR02MB6166.eurprd02.prod.outlook.com 2026-12-11T11:37:17.048Z 08DF57629176CDDB] [DU7P251CA0022.EURP251.PROD.OUTLOOK.COM 2026-12-11T11:37:17.053Z 08DF55B7D5331929] [DU2PEPF00028D0A.eurprd03.prod.outlook.com 2026-12-11T11:37:17.054Z 08DF50EFD538CDB1]",espblock,5.7.509,Outlook US
+2026-12-11T11:36:45.949878Z,w1,w02,outlook.de,accepted,,,,,,,,
+2026-12-11T11:36:49.851613Z,w1,w02,outlook.de,failed,permanent,550,eur.olc.protection.outlook.com,1,"5.7.509 Access denied, sending domain [A.B.W02.MAILPATH.IO] does not pass DMARC verification and has a DMARC policy of reject. [DS6PR05MB751878.namprd05.prod.outlook.com 2026-12-11T11:36:49.586Z 08DF54EC959AD1C5] [PA7P264CA0296.FRAP264.PROD.OUTLOOK.COM 2026-12-11T11:36:49.648Z 08DF561AE857E94E] [MAD0EPF000008B2.eurprd04.prod.outlook.com 2026-12-11T11:36:49.654Z 08DF56799967BD7A]",espblock,5.7.509,Outlook EU
+2026-12-11T11:36:53.059855Z,w1,w02,outlook.fr,accepted,,,,,,,,
+2026-12-11T11:36:55.813365Z,w1,w02,outlook.fr,failed,permanent,550,eur.olc.protection.outlook.com,1,"5.7.509 Access denied, sending domain [A.B.W02.MAILPATH.IO] does not pass DMARC verification and has a DMARC policy of reject. [MI2P293MB0168.ITAP293.PROD.OUTLOOK.COM 2026-12-11T11:36:55.574Z 08DF54D4291EF4F9] [DB8PR06CA0049.eurprd06.prod.outlook.com 2026-12-11T11:36:55.588Z 08DF5630E709E275] [DU2PEPF00028D03.eurprd03.prod.outlook.com 2026-12-11T11:36:55.591Z 08DF54B3FA7D8D14]",espblock,5.7.509,Outlook EU
+2026-12-11T11:37:04.759172Z,w1,w02,protonmail.com,accepted,,,,,,,,
+2026-12-11T11:37:09.579749Z,w1,w02,protonmail.com,delivered,,250,mail.protonmail.ch,1,2.0.0 Ok: queued as 4jm6xG2062z9vNQ6,,2.0.0,Proton
+2026-12-11T11:37:11.649218Z,w1,w02,rambler.ru,accepted,,,,,,,,
+2026-12-11T11:37:13.766522Z,w1,w02,rambler.ru,delivered,,250,inmx.rambler.ru,1,2.0.0 Ok: queued on 1vm0132.prod.mail.rambler.tech as bB10KHap-bC1m8JZu,,2.0.0,Russian
+2026-12-11T11:36:54.919981Z,w1,w02,microsoft365-c.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:57.687819Z,w1,w02,microsoft365-c.seed.example,delivered,,250,microsoft365-c-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w02.mailpath.io> [InternalId=450971587535, Hostname=DU2PPF6D2D8BC39.EURP192.PROD.OUTLOOK.COM] 11073 bytes in 0.155, 69.614 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:37:04.586781Z,w1,w02,microsoft365-c.seed.example,failed,permanent,550,,,"smtp;550 5.7.509 Access denied, sending domain a.b.w02.mailpath.io does not pass DMARC verification and has a DMARC policy of reject.",espblock,5.7.509,Outlook 365
+2026-12-11T11:37:05.510083Z,w1,w02,seznam.cz,accepted,,,,,,,,
+2026-12-11T11:37:09.194417Z,w1,w02,seznam.cz,delivered,,250,mx1.seznam.cz,1,2.0.0 message queued (szn-id:63703926-75cc-4dfe-94a5-fe98abf632ac),,2.0.0,Other EU
+2026-12-11T11:37:14.751202Z,w1,w02,barracuda-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:16.336448Z,w1,w02,barracuda-filter.seed.example,failed,permanent,550,d68475a.ess.barracudanetworks.com,1,permanent failure for one or more recipients (…@barracuda-filter.seed.example:blocked),generic,,Other
+2026-12-11T11:36:48.310965Z,w1,w02,microsoft365-d.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:54.311009Z,w1,w02,microsoft365-d.seed.example,delivered,,250,microsoft365-d-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w02.mailpath.io> [InternalId=152200756091146, Hostname=DU2P192MB2218.EURP192.PROD.OUTLOOK.COM] 11004 bytes in 3.260, 3.295 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:37:05.319174Z,w1,w02,microsoft365-d.seed.example,failed,permanent,550,,,"smtp;550 5.7.509 Access denied, sending domain a.b.w02.mailpath.io does not pass DMARC verification and has a DMARC policy of reject.",espblock,5.7.509,Outlook 365
+2026-12-11T11:36:56.534978Z,w1,w02,ukr.net,accepted,,,,,,,,
+2026-12-11T11:36:58.078208Z,w1,w02,ukr.net,delivered,,250,mxs.ukr.net,1,2.0.0 Accepted id=zy8lVM-CnH1ofLkQZ [un.20261211.sG0QKw9LMN],,2.0.0,Other EU
+2026-12-11T11:36:50.669268Z,w1,w02,microsoft-eop-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:53.704840Z,w1,w02,microsoft-eop-filter.seed.example,delivered,,250,microsoft-eop-filter-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w02.mailpath.io> [InternalId=10239202056162, Hostname=GV2P192MB923432.EURP192.PROD.OUTLOOK.COM] 11025 bytes in 0.264, 40.760 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:54.166099Z,w1,w02,microsoft-eop-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:56.473312Z,w1,w02,microsoft-eop-filter.seed.example,delivered,,250,microsoft-eop-filter-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w02.mailpath.io> [InternalId=10200547351018, Hostname=AMBP192MB325559.EURP192.PROD.OUTLOOK.COM] 10920 bytes in 0.049, 214.910 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:58.771459Z,w1,w02,microsoft-eop-filter.seed.example,failed,permanent,550,,,"smtp;550 5.7.509 Access denied, sending domain a.b.w02.mailpath.io does not pass DMARC verification and has a DMARC policy of reject.",espblock,5.7.509,Outlook 365
+2026-12-11T11:37:05.500454Z,w1,w02,microsoft-eop-filter.seed.example,failed,permanent,550,,,"smtp;550 5.7.509 Access denied, sending domain a.b.w02.mailpath.io does not pass DMARC verification and has a DMARC policy of reject.",espblock,5.7.509,Outlook 365
+2026-12-11T11:37:00.122323Z,w1,w02,virgilio.it,accepted,,,,,,,,
+2026-12-11T11:37:03.740967Z,w1,w02,virgilio.it,delivered,,250,smtp-in.virgilio.it,1,byvtx0hibU5MnbyvvxoBWw mail accepted for delivery,,,Italian
+2026-12-11T11:36:57.347197Z,w1,w02,vodafonemail.de,accepted,,,,,,,,
+2026-12-11T11:37:03.646672Z,w1,w02,vodafonemail.de,failed,permanent,554,mx50.vodafonemail.de,1,"5.7.1 DMARC-Reject: B66343D959 - based on SENDER Domain policy (invalid DMARC, invalid SPF, invalid DKIM). Ask your domain-admin for help.",espblock,5.7.1,Other
+2026-12-11T11:37:13.194942Z,w1,w02,web.de,accepted,,,,,,,,
+2026-12-11T11:37:15.152388Z,w1,w02,web.de,failed,permanent,554,mx-ha03.web.de,1,Transaction failed Reject due to sender domain's DMARC policy For explanation visit https://postmaster.web.de/en/case?c=r2001&i=ip&v=159.135.228.5&r=1Mi2WD-1y6O0h3ivh-00e0uN,espblock,,German
+2026-12-11T11:36:49.104759Z,w1,w02,yahoo.com,accepted,,,,,,,,
+2026-12-11T11:36:50.290443Z,w1,w02,yahoo.com,failed,permanent,554,mta7.am0.yahoodns.net,1,5.7.9 This mail has been blocked because it failed authentication checks against the sending domains DMARC policy. See https://senders.yahooinc.com/smtp-error-codes#dmarc-fail for more information.,espblock,5.7.9,Yahoo US
+2026-12-11T11:37:10.892402Z,w1,w02,yahoo.com,accepted,,,,,,,,
+2026-12-11T11:37:12.358385Z,w1,w02,yahoo.com,failed,permanent,554,mta6.am0.yahoodns.net,1,5.7.9 This mail has been blocked because it failed authentication checks against the sending domains DMARC policy. See https://senders.yahooinc.com/smtp-error-codes#dmarc-fail for more information.,espblock,5.7.9,Yahoo US
+2026-12-11T11:37:08.612710Z,w1,w02,yandex.ru,accepted,,,,,,,,
+2026-12-11T11:37:12.157437Z,w1,w02,yandex.ru,delivered,,250,mx.yandex.ru,1,2.0.0 Ok: queued on mail-nwsmtp-mxfront-production-main-66 1796989032-8bSEmmCXpqM0-mITJgek7,,2.0.0,Russian
+2026-12-11T11:36:52.289389Z,w1,w02,zoho.com,accepted,,,,,,,,
+2026-12-11T11:36:53.735279Z,w1,w02,zoho.com,failed,permanent,550,smtpin.zoho.com,1,5.7.1 Email rejected per DMARC policy for a.b.w02.mailpath.io,espblock,5.7.1,Other
+2026-12-11T11:37:00.082758Z,w1,w03,aol.com,accepted,,,,,,,,
+2026-12-11T11:37:00.860284Z,w1,w03,aol.com,accepted,,,,,,,,
+2026-12-11T11:37:01.320037Z,w1,w03,aol.com,delivered,,250,mx-aol.mail.gm0.yahoodns.net,1,ok dirdel,,,Yahoo US
+2026-12-11T11:37:02.274558Z,w1,w03,aol.com,delivered,,250,mx-aol.mail.gm0.yahoodns.net,1,ok dirdel,,,Yahoo US
+2026-12-11T11:37:13.295512Z,w1,w03,att.net,accepted,,,,,,,,
+2026-12-11T11:37:14.793354Z,w1,w03,att.net,delivered,,250,mx-att.mail.am0.yahoodns.net,1,ok dirdel,,,AT&T
+2026-12-11T11:36:42.711753Z,w1,w03,spamassassin-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:44.783902Z,w1,w03,spamassassin-filter.seed.example,delivered,,250,mx.spamassassin-filter.seed.example,1,2.0.0 Ok: queued as 7C50E20586,,2.0.0,Other
+2026-12-11T11:36:55.386645Z,w1,w03,spamassassin-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:57.508674Z,w1,w03,spamassassin-filter.seed.example,delivered,,250,mx.spamassassin-filter.seed.example,1,2.0.0 Ok: queued as 3BE1820282,,2.0.0,Other
+2026-12-11T11:36:47.405799Z,w1,w03,proofpoint-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:49.484759Z,w1,w03,proofpoint-filter.seed.example,delivered,,250,mx1-usg2.ppe-hosted.com,1,2.0.0 Ok: queued as 598B854005F,,2.0.0,Other
+2026-12-11T11:37:03.170190Z,w1,w03,workspace-4y-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:03.624694Z,w1,w03,workspace-4y-b.seed.example,delivered,,250,aspmx.l.google.com,1,2.0.0 OK 1796989023 6a1803df08f44-923e3f55393si17283016d6.233 - gsmtp,,2.0.0,Google Workspace
+2026-12-11T11:37:06.317106Z,w1,w03,workspace-4y-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:07.139229Z,w1,w03,workspace-4y-b.seed.example,delivered,,250,aspmx.l.google.com,1,2.0.0 OK 1796989027 af79cd13be357-94ae524223esi187560585a.556 - gsmtp,,2.0.0,Google Workspace
+2026-12-11T11:37:17.918276Z,w1,w03,freenet.de,accepted,,,,,,,,
+2026-12-11T11:37:19.737250Z,w1,w03,freenet.de,delivered,,250,mx.freenet.de,1,OK id=1xbywB-00000009YpB-1pO5,,,German
+2026-12-11T11:37:18.747713Z,w1,w03,workmail-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:19.991978Z,w1,w03,workmail-b.seed.example,delivered,,250,inbound-smtp.us-east-1.amazonaws.com,1,OK pc2jlio9613e34c0tcs8bclr4v35hcss72njq0o1,,,Other
+2026-12-11T11:37:17.121734Z,w1,w03,microsoft365-a.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:19.763973Z,w1,w03,microsoft365-a.seed.example,delivered,,250,microsoft365-a-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w03.mailpath.io> [InternalId=6485400642616, Hostname=WA4P192MB016862.EURP192.PROD.OUTLOOK.COM] 11239 bytes in 0.203, 53.966 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:43.504849Z,w1,w03,gmail.com,accepted,,,,,,,,
+2026-12-11T11:36:44.123306Z,w1,w03,gmail.com,delivered,,250,gmail-smtp-in.l.google.com,1,2.0.0 OK 1796989004 af79cd13be357-94ae4bf1054si190220785a.98 - gsmtp,,2.0.0,Gmail
+2026-12-11T11:36:57.696850Z,w1,w03,gmail.com,accepted,,,,,,,,
+2026-12-11T11:36:58.230470Z,w1,w03,gmail.com,delivered,,250,gmail-smtp-in.l.google.com,1,2.0.0 OK 1796989018 af79cd13be357-94ae512e648si191394585a.456 - gsmtp,,2.0.0,Gmail
+2026-12-11T11:37:05.532790Z,w1,w03,gmail.com,accepted,,,,,,,,
+2026-12-11T11:37:06.607711Z,w1,w03,gmail.com,delivered,,250,gmail-smtp-in.l.google.com,1,2.0.0 OK 1796989026 af79cd13be357-94ae512e648si191394585a.456 - gsmtp,,2.0.0,Gmail
+2026-12-11T11:37:02.397751Z,w1,w03,gmx.com,accepted,,,,,,,,
+2026-12-11T11:37:04.705738Z,w1,w03,gmx.com,delivered,,250,mx01.gmx.net,1,"Requested mail action okay, completed: id=1MJXDE-1xrJvL421Y-00Jutz",,,German
+2026-12-11T11:36:44.290718Z,w1,w03,gmx.de,accepted,,,,,,,,
+2026-12-11T11:36:46.594249Z,w1,w03,gmx.de,delivered,,250,mx01.emig.gmx.net,1,"Requested mail action okay, completed: id=1MWxTV-1xvQfM3WTB-00XN3T",,,German
+2026-12-11T11:37:15.597351Z,w1,w03,hotmail.com,accepted,,,,,,,,
+2026-12-11T11:37:16.337114Z,w1,w03,hotmail.com,accepted,,,,,,,,
+2026-12-11T11:37:17.792331Z,w1,w03,hotmail.com,delivered,,250,hotmail-com.olc.protection.outlook.com,1,"2.6.0 <…@w03.mailpath.io> [InternalId=215182156511493, Hostname=PAXPR02MB7262.eurprd02.prod.outlook.com] 9857 bytes in 0.130, 74.039 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook US
+2026-12-11T11:37:19.476180Z,w1,w03,hotmail.com,delivered,,250,hotmail-com.olc.protection.outlook.com,1,"2.6.0 <…@w03.mailpath.io> [InternalId=123793842385799, Hostname=SA1PR02MB8639.namprd02.prod.outlook.com] 9859 bytes in 0.246, 39.131 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook US
+2026-12-11T11:36:46.631459Z,w1,w03,icloud.com,accepted,,,,,,,,
+2026-12-11T11:36:50.518025Z,w1,w03,icloud.com,delivered,,250,mx02.mail.icloud.com,1,2.0.0 Ok: queued as E1907C0023F,,2.0.0,Apple
+2026-12-11T11:37:01.645274Z,w1,w03,interia.pl,accepted,,,,,,,,
+2026-12-11T11:37:04.451898Z,w1,w03,interia.pl,delivered,,250,mx.interia.pl,1,OK. ID: a2a804451a6d8e2c,,,Other
+2026-12-11T11:36:49.751198Z,w1,w03,laposte.net,accepted,,,,,,,,
+2026-12-11T11:36:56.854904Z,w1,w03,laposte.net,delivered,,250,smtpz4.laposte.net,1,2.0.0 Ok: queued as 4jm6x42DG7z1lt8F,,2.0.0,French
+2026-12-11T11:36:45.074407Z,w1,w03,libero.it,accepted,,,,,,,,
+2026-12-11T11:36:47.686416Z,w1,w03,libero.it,delivered,,250,smtp-in.libero.it,1,byvdxyGPM6Jtibyvfx4Zxb mail accepted for delivery,,,Italian
+2026-12-11T11:36:58.529959Z,w1,w03,mail.com,accepted,,,,,,,,
+2026-12-11T11:36:59.826231Z,w1,w03,mail.com,delivered,,250,mx00.mail.com,1,"Requested mail action okay, completed: id=1MBEOG-1xj70n0bJ0-00CgWV",,,German
+2026-12-11T11:37:07.059078Z,w1,w03,mail.ru,accepted,,,,,,,,
+2026-12-11T11:37:10.214691Z,w1,w03,mail.ru,delivered,,250,mxs.mail.ru,1,OK id=1xbyw1-000000001D8-0DUx,,,Russian
+2026-12-11T11:37:09.373404Z,w1,w03,mailo.com,accepted,,,,,,,,
+2026-12-11T11:37:11.587543Z,w1,w03,mailo.com,delivered,,250,mx.mailo.com,1,Message to be delivered,,,Other
+2026-12-11T11:37:11.713335Z,w1,w03,naver.com,accepted,,,,,,,,
+2026-12-11T11:37:16.176340Z,w1,w03,naver.com,delivered,,250,mx1.mail.naver.com,1,2.0.0 OK BW6f071LTEuQnRODu3fHYA - nsmtp,,2.0.0,Other
+2026-12-11T11:36:51.498199Z,w1,w03,onet.pl,accepted,,,,,,,,
+2026-12-11T11:36:55.744077Z,w1,w03,onet.pl,delivered,,250,mx.poczta.onet.pl,1,2.0.0 Ok: queued as 4jm6x141LxzFc66,,2.0.0,Other EU
+2026-12-11T11:37:08.609139Z,w1,w03,outlook.com,accepted,,,,,,,,
+2026-12-11T11:37:11.072053Z,w1,w03,outlook.com,delivered,,250,outlook-com.olc.protection.outlook.com,1,"2.6.0 <…@w03.mailpath.io> [InternalId=76257144357508, Hostname=AS4P194MB1837.EURP194.PROD.OUTLOOK.COM] 9869 bytes in 0.163, 58.913 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook US
+2026-12-11T11:37:14.818365Z,w1,w03,outlook.com,accepted,,,,,,,,
+2026-12-11T11:37:16.870632Z,w1,w03,outlook.com,delivered,,250,outlook-com.olc.protection.outlook.com,1,"2.6.0 <…@w03.mailpath.io> [InternalId=163805757716640, Hostname=PAVPR02MB9280.eurprd02.prod.outlook.com] 9863 bytes in 0.212, 45.238 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook US
+2026-12-11T11:36:45.874153Z,w1,w03,outlook.de,accepted,,,,,,,,
+2026-12-11T11:36:49.522648Z,w1,w03,outlook.de,delivered,,250,eur.olc.protection.outlook.com,1,"2.6.0 <…@w03.mailpath.io> [InternalId=29545080041500, Hostname=SA0PR05MB7369.namprd05.prod.outlook.com] 9852 bytes in 0.205, 46.781 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook EU
+2026-12-11T11:36:53.020666Z,w1,w03,outlook.fr,accepted,,,,,,,,
+2026-12-11T11:36:54.719446Z,w1,w03,outlook.fr,delivered,,250,eur.olc.protection.outlook.com,1,"2.6.0 <…@w03.mailpath.io> [InternalId=93372589037137, Hostname=MI1P293MB0100.ITAP293.PROD.OUTLOOK.COM] 9918 bytes in 0.316, 30.628 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook EU
+2026-12-11T11:37:03.975982Z,w1,w03,protonmail.com,accepted,,,,,,,,
+2026-12-11T11:37:09.692127Z,w1,w03,protonmail.com,delivered,,250,mail.protonmail.ch,1,2.0.0 Ok: queued as 4jm6xG0c5fz3L,,2.0.0,Proton
+2026-12-11T11:37:10.928003Z,w1,w03,rambler.ru,accepted,,,,,,,,
+2026-12-11T11:37:13.330956Z,w1,w03,rambler.ru,delivered,,250,inmx.rambler.ru,1,2.0.0 Ok: queued on 0vm0063.prod.mail.rambler.tech as bB1CcM36-bC1mWMNZ,,2.0.0,Russian
+2026-12-11T11:36:54.589435Z,w1,w03,microsoft365-c.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:59.424557Z,w1,w03,microsoft365-c.seed.example,delivered,,250,microsoft365-c-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w03.mailpath.io> [InternalId=493921261128, Hostname=DU7PPF44C936008.EURP192.PROD.OUTLOOK.COM] 11240 bytes in 0.273, 40.066 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:37:04.745869Z,w1,w03,seznam.cz,accepted,,,,,,,,
+2026-12-11T11:37:07.904241Z,w1,w03,seznam.cz,delivered,,250,mx1.seznam.cz,1,2.0.0 message queued (szn-id:0200c58e-c4b7-4efd-b744-0943719ff879),,2.0.0,Other EU
+2026-12-11T11:37:14.072247Z,w1,w03,barracuda-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:15.718267Z,w1,w03,barracuda-filter.seed.example,delivered,,250,d68475a.ess.barracudanetworks.com,1,OK (…@barracuda-filter.seed.example:250 OK id=1xbyw8-0000000FJWX-07yX),,,Other
+2026-12-11T11:36:48.177700Z,w1,w03,microsoft365-d.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:50.750031Z,w1,w03,microsoft365-d.seed.example,delivered,,250,microsoft365-d-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w03.mailpath.io> [InternalId=262456861544647, Hostname=PR3P192MB0636.EURP192.PROD.OUTLOOK.COM] 11227 bytes in 0.132, 82.688 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:56.137049Z,w1,w03,ukr.net,accepted,,,,,,,,
+2026-12-11T11:36:58.026351Z,w1,w03,ukr.net,delivered,,250,mxs.ukr.net,1,2.0.0 Accepted id=yaqEWv-lgLPxuCHAF [un.20261211.Hj4ZkNSgcz],,2.0.0,Other EU
+2026-12-11T11:36:50.548916Z,w1,w03,microsoft-eop-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:53.796709Z,w1,w03,microsoft-eop-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:54.689876Z,w1,w03,microsoft-eop-filter.seed.example,delivered,,250,microsoft-eop-filter-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w03.mailpath.io> [InternalId=65279207952973, Hostname=DB9P192MB1753.EURP192.PROD.OUTLOOK.COM] 11152 bytes in 0.416, 26.157 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:55.184299Z,w1,w03,microsoft-eop-filter.seed.example,delivered,,250,microsoft-eop-filter-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w03.mailpath.io> [InternalId=54107998019191, Hostname=VI0P192MB3095.EURP192.PROD.OUTLOOK.COM] 11136 bytes in 0.133, 81.298 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:59.329954Z,w1,w03,virgilio.it,accepted,,,,,,,,
+2026-12-11T11:37:02.752744Z,w1,w03,virgilio.it,delivered,,250,smtp-in.virgilio.it,1,byvsxiwaQC7aNbyvuxtdpk mail accepted for delivery,,,Italian
+2026-12-11T11:36:56.928154Z,w1,w03,vodafonemail.de,accepted,,,,,,,,
+2026-12-11T11:37:03.590992Z,w1,w03,vodafonemail.de,delivered,,250,mx70.vodafonemail.de,1,2.0.0 Ok: queued as DE3A43DD5B,,2.0.0,Other
+2026-12-11T11:37:12.516626Z,w1,w03,web.de,accepted,,,,,,,,
+2026-12-11T11:37:14.999645Z,w1,w03,web.de,delivered,,250,mx-ha02.web.de,1,"Requested mail action okay, completed: id=1N8nGe-1yXVlf3ubu-015tB8",,,German
+2026-12-11T11:36:48.957917Z,w1,w03,yahoo.com,accepted,,,,,,,,
+2026-12-11T11:36:49.795264Z,w1,w03,yahoo.com,delivered,,250,mta7.am0.yahoodns.net,1,ok dirdel,,,Yahoo US
+2026-12-11T11:37:10.148740Z,w1,w03,yahoo.com,accepted,,,,,,,,
+2026-12-11T11:37:10.853524Z,w1,w03,yahoo.com,delivered,,250,mta5.am0.yahoodns.net,1,ok dirdel,,,Yahoo US
+2026-12-11T11:37:07.846975Z,w1,w03,yandex.ru,accepted,,,,,,,,
+2026-12-11T11:37:11.331179Z,w1,w03,yandex.ru,delivered,,250,mx.yandex.ru,1,2.0.0 Ok: queued on mail-nwsmtp-mxfront-production-main-27 1796989031-8bSkQcCFQiE0-okEv5eW9,,2.0.0,Russian
+2026-12-11T11:36:52.276082Z,w1,w03,zoho.com,accepted,,,,,,,,
+2026-12-11T11:36:53.618102Z,w1,w03,zoho.com,delivered,,250,smtpin.zoho.com,1,2.0.0 Message received,,2.0.0,Other
+2026-12-11T11:37:00.455546Z,w1,w04,aol.com,accepted,,,,,,,,
+2026-12-11T11:37:01.237863Z,w1,w04,aol.com,accepted,,,,,,,,
+2026-12-11T11:37:02.032980Z,w1,w04,aol.com,delivered,,250,mx-aol.mail.gm0.yahoodns.net,1,ok dirdel,,,Yahoo US
+2026-12-11T11:37:02.259577Z,w1,w04,aol.com,delivered,,250,mx-aol.mail.gm0.yahoodns.net,1,ok dirdel,,,Yahoo US
+2026-12-11T11:37:13.790098Z,w1,w04,att.net,accepted,,,,,,,,
+2026-12-11T11:37:14.673924Z,w1,w04,att.net,delivered,,250,mx-att.mail.am0.yahoodns.net,1,ok dirdel,,,AT&T
+2026-12-11T11:36:42.759278Z,w1,w04,spamassassin-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:45.039925Z,w1,w04,spamassassin-filter.seed.example,delivered,,250,mx.spamassassin-filter.seed.example,1,2.0.0 Ok: queued as B9A04207C2,,2.0.0,Other
+2026-12-11T11:36:55.679867Z,w1,w04,spamassassin-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:58.070670Z,w1,w04,spamassassin-filter.seed.example,delivered,,250,mx.spamassassin-filter.seed.example,1,2.0.0 Ok: queued as CE278207C2,,2.0.0,Other
+2026-12-11T11:36:47.399019Z,w1,w04,proofpoint-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:49.490625Z,w1,w04,proofpoint-filter.seed.example,delivered,,250,mx3-usg2.ppe-hosted.com,1,2.0.0 Ok: queued as 5A36A38004F,,2.0.0,Other
+2026-12-11T11:37:03.571215Z,w1,w04,workspace-4y-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:04.620194Z,w1,w04,workspace-4y-b.seed.example,delivered,,250,aspmx.l.google.com,1,2.0.0 OK 1796989024 af79cd13be357-94ae4bf3864si193965185a.79 - gsmtp,,2.0.0,Google Workspace
+2026-12-11T11:37:06.904850Z,w1,w04,workspace-4y-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:07.496050Z,w1,w04,workspace-4y-b.seed.example,delivered,,250,aspmx.l.google.com,1,2.0.0 OK 1796989027 6a1803df08f44-923e3fb9addsi17297336d6.400 - gsmtp,,2.0.0,Google Workspace
+2026-12-11T11:37:18.416319Z,w1,w04,freenet.de,accepted,,,,,,,,
+2026-12-11T11:37:20.660486Z,w1,w04,freenet.de,delivered,,250,mx.freenet.de,1,OK id=1xbywC-0000000HQt5-1P4V,,,German
+2026-12-11T11:37:19.207853Z,w1,w04,workmail-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:20.165749Z,w1,w04,workmail-b.seed.example,delivered,,250,inbound-smtp.us-east-1.amazonaws.com,1,OK v9lnu233toebcb5jr81l4isoeqbgjomdd13d9qg1,,,Other
+2026-12-11T11:37:17.677109Z,w1,w04,microsoft365-a.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:19.757311Z,w1,w04,microsoft365-a.seed.example,delivered,,250,microsoft365-a-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w04.mailpath.io> [InternalId=79869211861331, Hostname=AS2P192MB2095.EURP192.PROD.OUTLOOK.COM] 11168 bytes in 0.193, 56.294 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:43.507667Z,w1,w04,gmail.com,accepted,,,,,,,,
+2026-12-11T11:36:44.198541Z,w1,w04,gmail.com,delivered,,250,gmail-smtp-in.l.google.com,1,2.0.0 OK 1796989004 6a1803df08f44-923e3fcb143si17211896d6.430 - gsmtp,,2.0.0,Gmail
+2026-12-11T11:36:58.099999Z,w1,w04,gmail.com,accepted,,,,,,,,
+2026-12-11T11:36:58.600611Z,w1,w04,gmail.com,delivered,,250,gmail-smtp-in.l.google.com,1,2.0.0 OK 1796989018 af79cd13be357-94ae4bf1054si190220785a.98 - gsmtp,,2.0.0,Gmail
+2026-12-11T11:37:05.978585Z,w1,w04,gmail.com,accepted,,,,,,,,
+2026-12-11T11:37:06.699640Z,w1,w04,gmail.com,delivered,,250,gmail-smtp-in.l.google.com,1,2.0.0 OK 1796989026 af79cd13be357-94ae4bf1054si190220785a.98 - gsmtp,,2.0.0,Gmail
+2026-12-11T11:37:02.780751Z,w1,w04,gmx.com,accepted,,,,,,,,
+2026-12-11T11:37:04.881877Z,w1,w04,gmx.com,delivered,,250,mx00.gmx.net,1,"Requested mail action okay, completed: id=1MVbIE-1y3Ngh42hI-00Rc4L",,,German
+2026-12-11T11:36:44.288747Z,w1,w04,gmx.de,accepted,,,,,,,,
+2026-12-11T11:36:46.158848Z,w1,w04,gmx.de,delivered,,250,mx00.emig.gmx.net,1,"Requested mail action okay, completed: id=1MyKQ2-1yN6R72B36-00yhqb",,,German
+2026-12-11T11:37:16.110457Z,w1,w04,hotmail.com,accepted,,,,,,,,
+2026-12-11T11:37:16.896441Z,w1,w04,hotmail.com,accepted,,,,,,,,
+2026-12-11T11:37:18.102214Z,w1,w04,hotmail.com,delivered,,250,hotmail-com.olc.protection.outlook.com,1,"2.6.0 <…@w04.mailpath.io> [InternalId=132040179595419, Hostname=CH3PR02MB10220.namprd02.prod.outlook.com] 9890 bytes in 0.201, 47.905 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook US
+2026-12-11T11:37:18.341716Z,w1,w04,hotmail.com,delivered,,250,hotmail-com.olc.protection.outlook.com,1,"2.6.0 <…@w04.mailpath.io> [InternalId=133852655793716, Hostname=AS8PR02MB10243.eurprd02.prod.outlook.com] 9853 bytes in 0.156, 61.652 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook US
+2026-12-11T11:36:46.615405Z,w1,w04,icloud.com,accepted,,,,,,,,
+2026-12-11T11:36:53.645906Z,w1,w04,icloud.com,delivered,,250,mx01.mail.icloud.com,1,2.0.0 Ok: queued as 1A3C81800152,,2.0.0,Apple
+2026-12-11T11:37:02.021014Z,w1,w04,interia.pl,accepted,,,,,,,,
+2026-12-11T11:37:04.295017Z,w1,w04,interia.pl,delivered,,250,mx.interia.pl,1,OK. ID: d51cf3de06a6f165,,,Other
+2026-12-11T11:36:49.757705Z,w1,w04,laposte.net,accepted,,,,,,,,
+2026-12-11T11:38:20.932903Z,w1,w04,laposte.net,delivered,,250,smtpz4.laposte.net,2,2.0.0 Ok: queued as 4jm6yh3WcMz1lt8J,,2.0.0,French
+2026-12-11T11:36:45.041099Z,w1,w04,libero.it,accepted,,,,,,,,
+2026-12-11T11:36:48.399147Z,w1,w04,libero.it,delivered,,250,smtp-in.libero.it,1,byvdxZzJC3sGRbyvexdqEq mail accepted for delivery,,,Italian
+2026-12-11T11:36:58.883917Z,w1,w04,mail.com,accepted,,,,,,,,
+2026-12-11T11:36:59.888496Z,w1,w04,mail.com,delivered,,250,mx01.mail.com,1,"Requested mail action okay, completed: id=1N5V92-1yUDRp1apO-0170Wj",,,German
+2026-12-11T11:37:07.682724Z,w1,w04,mail.ru,accepted,,,,,,,,
+2026-12-11T11:37:11.149301Z,w1,w04,mail.ru,delivered,,250,mxs.mail.ru,1,OK id=1xbyw2-00000000Mm6-034m,,,Russian
+2026-12-11T11:37:10.026124Z,w1,w04,mailo.com,accepted,,,,,,,,
+2026-12-11T11:37:13.162859Z,w1,w04,mailo.com,delivered,,250,mx.mailo.com,1,Message to be delivered,,,Other
+2026-12-11T11:37:12.302164Z,w1,w04,naver.com,accepted,,,,,,,,
+2026-12-11T11:37:15.358971Z,w1,w04,naver.com,delivered,,250,mx1.mail.naver.com,1,2.0.0 OK lxwAx0oIRuWHsilp8p0byg - nsmtp,,2.0.0,Other
+2026-12-11T11:36:51.497268Z,w1,w04,onet.pl,accepted,,,,,,,,
+2026-12-11T11:36:55.873561Z,w1,w04,onet.pl,delivered,,250,mx.poczta.onet.pl,1,2.0.0 Ok: queued as 4jm6x14Hw4z45Gy,,2.0.0,Other EU
+2026-12-11T11:37:09.243566Z,w1,w04,outlook.com,accepted,,,,,,,,
+2026-12-11T11:37:11.244783Z,w1,w04,outlook.com,delivered,,250,outlook-com.olc.protection.outlook.com,1,"2.6.0 <…@w04.mailpath.io> [InternalId=132748849201626, Hostname=PR3P194MB0953.EURP194.PROD.OUTLOOK.COM] 9949 bytes in 0.216, 44.799 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook US
+2026-12-11T11:37:15.331814Z,w1,w04,outlook.com,accepted,,,,,,,,
+2026-12-11T11:37:16.874197Z,w1,w04,outlook.com,delivered,,250,outlook-com.olc.protection.outlook.com,1,"2.6.0 <…@w04.mailpath.io> [InternalId=33827162437928, Hostname=GV2PR02MB12195.eurprd02.prod.outlook.com] 9853 bytes in 0.117, 82.003 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook US
+2026-12-11T11:36:45.831527Z,w1,w04,outlook.de,accepted,,,,,,,,
+2026-12-11T11:36:49.337083Z,w1,w04,outlook.de,delivered,,250,eur.olc.protection.outlook.com,1,"2.6.0 <…@w04.mailpath.io> [InternalId=136146168329373, Hostname=CY5PR05MB8986.namprd05.prod.outlook.com] 9944 bytes in 0.326, 29.705 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook EU
+2026-12-11T11:36:53.062516Z,w1,w04,outlook.fr,accepted,,,,,,,,
+2026-12-11T11:36:54.012222Z,w1,w04,outlook.fr,delivered,,250,eur.olc.protection.outlook.com,1,"2.6.0 <…@w04.mailpath.io> [InternalId=82540681515847, Hostname=MI2P293MB0138.ITAP293.PROD.OUTLOOK.COM] 9836 bytes in 0.231, 41.527 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook EU
+2026-12-11T11:37:04.368529Z,w1,w04,protonmail.com,accepted,,,,,,,,
+2026-12-11T11:37:16.500880Z,w1,w04,protonmail.com,delivered,,250,mail.protonmail.ch,1,2.0.0 Ok: queued as 4jm6xM36jQz3W,,2.0.0,Proton
+2026-12-11T11:37:11.521605Z,w1,w04,rambler.ru,accepted,,,,,,,,
+2026-12-11T11:37:17.014904Z,w1,w04,rambler.ru,delivered,,250,inmx.rambler.ru,1,2.0.0 Ok: queued on 1vm0044.prod.mail.rambler.tech as bB1qOINA-bC1eJBme,,2.0.0,Russian
+2026-12-11T11:36:54.895321Z,w1,w04,microsoft365-c.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:57.766675Z,w1,w04,microsoft365-c.seed.example,delivered,,250,microsoft365-c-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w04.mailpath.io> [InternalId=47871705503786, Hostname=VI0P192MB3127.EURP192.PROD.OUTLOOK.COM] 11252 bytes in 0.254, 43.248 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:37:05.171882Z,w1,w04,seznam.cz,accepted,,,,,,,,
+2026-12-11T11:37:08.038286Z,w1,w04,seznam.cz,delivered,,250,mx1.seznam.cz,1,2.0.0 message queued (szn-id:2668074e-2259-443a-9029-71959dbb394a),,2.0.0,Other EU
+2026-12-11T11:37:14.585493Z,w1,w04,barracuda-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:16.183578Z,w1,w04,barracuda-filter.seed.example,delivered,,250,d68475a.ess.barracudanetworks.com,1,OK (…@barracuda-filter.seed.example:250 OK id=1xbyw8-0000000FJWZ-2BLx),,,Other
+2026-12-11T11:36:48.184322Z,w1,w04,microsoft365-d.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:53.424190Z,w1,w04,microsoft365-d.seed.example,delivered,,250,microsoft365-d-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w04.mailpath.io> [InternalId=605590410025, Hostname=DU7PPF826422669.EURP192.PROD.OUTLOOK.COM] 11224 bytes in 2.532, 4.328 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:56.488660Z,w1,w04,ukr.net,accepted,,,,,,,,
+2026-12-11T11:36:58.028092Z,w1,w04,ukr.net,delivered,,250,mxs.ukr.net,1,2.0.0 Accepted id=7OadgT-MMVSERMyru [un.20261211.I5ltg9qyNk],,2.0.0,Other EU
+2026-12-11T11:36:50.544264Z,w1,w04,microsoft-eop-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:53.634851Z,w1,w04,microsoft-eop-filter.seed.example,delivered,,250,microsoft-eop-filter-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w04.mailpath.io> [InternalId=100115687691737, Hostname=GV1P192MB1859.EURP192.PROD.OUTLOOK.COM] 11233 bytes in 0.127, 85.982 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:54.113623Z,w1,w04,microsoft-eop-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:56.373664Z,w1,w04,microsoft-eop-filter.seed.example,delivered,,250,microsoft-eop-filter-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w04.mailpath.io> [InternalId=10260676894033, Hostname=GVXP192MB357041.EURP192.PROD.OUTLOOK.COM] 11173 bytes in 0.163, 66.570 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:59.672900Z,w1,w04,virgilio.it,accepted,,,,,,,,
+2026-12-11T11:37:02.542109Z,w1,w04,virgilio.it,delivered,,250,smtp-in.virgilio.it,1,byvtxiwaWC7aNbyvtxtdpj mail accepted for delivery,,,Italian
+2026-12-11T11:36:57.316210Z,w1,w04,vodafonemail.de,accepted,,,,,,,,
+2026-12-11T11:37:03.237657Z,w1,w04,vodafonemail.de,delivered,,250,mx70.vodafonemail.de,1,2.0.0 Ok: queued as 9581F3DB29,,2.0.0,Other
+2026-12-11T11:37:13.059336Z,w1,w04,web.de,accepted,,,,,,,,
+2026-12-11T11:37:15.276642Z,w1,w04,web.de,delivered,,250,mx-ha02.web.de,1,"Requested mail action okay, completed: id=1MeUoQ-1yC9AU1QCy-00aSTu",,,German
+2026-12-11T11:36:48.972534Z,w1,w04,yahoo.com,accepted,,,,,,,,
+2026-12-11T11:36:50.375811Z,w1,w04,yahoo.com,delivered,,250,mta5.am0.yahoodns.net,1,ok dirdel,,,Yahoo US
+2026-12-11T11:37:10.789158Z,w1,w04,yahoo.com,accepted,,,,,,,,
+2026-12-11T11:37:12.230372Z,w1,w04,yahoo.com,delivered,,250,mta7.am0.yahoodns.net,1,ok dirdel,,,Yahoo US
+2026-12-11T11:37:08.468312Z,w1,w04,yandex.ru,accepted,,,,,,,,
+2026-12-11T11:37:13.550472Z,w1,w04,yandex.ru,delivered,,250,mx.yandex.ru,1,2.0.0 Ok: queued on mail-nwsmtp-mxfront-production-main-29 1796989033-9bSkKeCWoW20-smOHtRAu,,2.0.0,Russian
+2026-12-11T11:36:52.265789Z,w1,w04,zoho.com,accepted,,,,,,,,
+2026-12-11T11:36:53.653121Z,w1,w04,zoho.com,delivered,,250,smtpin.zoho.com,1,2.0.0 Message received,,2.0.0,Other
+2026-12-11T11:37:00.841131Z,w1,w05,aol.com,accepted,,,,,,,,
+2026-12-11T11:37:01.587210Z,w1,w05,aol.com,accepted,,,,,,,,
+2026-12-11T11:37:02.527288Z,w1,w05,aol.com,delivered,,250,mx-aol.mail.gm0.yahoodns.net,1,ok dirdel,,,Yahoo US
+2026-12-11T11:37:02.653251Z,w1,w05,aol.com,delivered,,250,mx-aol.mail.gm0.yahoodns.net,1,ok dirdel,,,Yahoo US
+2026-12-11T11:37:13.914180Z,w1,w05,att.net,accepted,,,,,,,,
+2026-12-11T11:37:15.880909Z,w1,w05,att.net,delivered,,250,mx-att.mail.am0.yahoodns.net,1,ok dirdel,,,AT&T
+2026-12-11T11:36:42.773988Z,w1,w05,spamassassin-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:44.768060Z,w1,w05,spamassassin-filter.seed.example,delivered,,250,mx.spamassassin-filter.seed.example,1,2.0.0 Ok: queued as 77FDB20282,,2.0.0,Other
+2026-12-11T11:36:55.718124Z,w1,w05,spamassassin-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:57.916100Z,w1,w05,spamassassin-filter.seed.example,delivered,,250,mx.spamassassin-filter.seed.example,1,2.0.0 Ok: queued as 9D753207BF,,2.0.0,Other
+2026-12-11T11:36:47.474295Z,w1,w05,proofpoint-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:49.634237Z,w1,w05,proofpoint-filter.seed.example,delivered,,250,mx2-usg2.ppe-hosted.com,1,2.0.0 Ok: queued as 77461500054,,2.0.0,Other
+2026-12-11T11:37:03.886606Z,w1,w05,workspace-4y-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:05.431401Z,w1,w05,workspace-4y-b.seed.example,delivered,,250,aspmx.l.google.com,1,2.0.0 OK 1796989025 6a1803df08f44-923e3f36c84si17227256d6.194 - gsmtp,,2.0.0,Google Workspace
+2026-12-11T11:37:07.008398Z,w1,w05,workspace-4y-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:07.480486Z,w1,w05,workspace-4y-b.seed.example,delivered,,250,aspmx.l.google.com,1,2.0.0 OK 1796989027 6a1803df08f44-923e3f082adsi17564296d6.139 - gsmtp,,2.0.0,Google Workspace
+2026-12-11T11:37:18.605071Z,w1,w05,freenet.de,accepted,,,,,,,,
+2026-12-11T11:37:20.338836Z,w1,w05,freenet.de,delivered,,250,mx.freenet.de,1,OK id=1xbywC-00000009Yq3-0F7p,,,German
+2026-12-11T11:37:19.380200Z,w1,w05,workmail-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:20.229218Z,w1,w05,workmail-b.seed.example,delivered,,250,inbound-smtp.us-east-1.amazonaws.com,1,OK fdb04jfttig9h3e5h8jnanqg1rnn36ll220h6b81,,,Other
+2026-12-11T11:37:17.824414Z,w1,w05,microsoft365-a.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:20.553782Z,w1,w05,microsoft365-a.seed.example,delivered,,250,microsoft365-a-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w05.mailpath.io> [InternalId=76355928611069, Hostname=PRAP192MB1625.EURP192.PROD.OUTLOOK.COM] 10768 bytes in 0.172, 60.856 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:43.553091Z,w1,w05,gmail.com,accepted,,,,,,,,
+2026-12-11T11:36:44.614289Z,w1,w05,gmail.com,delivered,,250,gmail-smtp-in.l.google.com,1,2.0.0 OK 1796989004 6a1803df08f44-923e3ff1773si18304546d6.496 - gsmtp,,2.0.0,Gmail
+2026-12-11T11:36:58.526029Z,w1,w05,gmail.com,accepted,,,,,,,,
+2026-12-11T11:36:58.977999Z,w1,w05,gmail.com,delivered,,250,gmail-smtp-in.l.google.com,1,2.0.0 OK 1796989018 6a1803df08f44-923e3ff1773si18304546d6.496 - gsmtp,,2.0.0,Gmail
+2026-12-11T11:37:06.214377Z,w1,w05,gmail.com,accepted,,,,,,,,
+2026-12-11T11:37:06.856428Z,w1,w05,gmail.com,delivered,,250,gmail-smtp-in.l.google.com,1,2.0.0 OK 1796989026 d75a77b69052e-55e9bc8d9e4si13313051cf.127 - gsmtp,,2.0.0,Gmail
+2026-12-11T11:37:03.091932Z,w1,w05,gmx.com,accepted,,,,,,,,
+2026-12-11T11:37:05.202552Z,w1,w05,gmx.com,delivered,,250,mx01.gmx.net,1,"Requested mail action okay, completed: id=1MAusT-1xiHWL27Cr-00BKbO",,,German
+2026-12-11T11:36:44.331852Z,w1,w05,gmx.de,accepted,,,,,,,,
+2026-12-11T11:36:46.588480Z,w1,w05,gmx.de,delivered,,250,mx01.emig.gmx.net,1,"Requested mail action okay, completed: id=1MHDLM-1xgMer3VJo-00DFJU",,,German
+2026-12-11T11:37:16.297362Z,w1,w05,hotmail.com,accepted,,,,,,,,
+2026-12-11T11:37:17.078344Z,w1,w05,hotmail.com,accepted,,,,,,,,
+2026-12-11T11:37:18.689686Z,w1,w05,hotmail.com,delivered,,250,hotmail-com.olc.protection.outlook.com,1,"2.6.0 <…@w05.mailpath.io> [InternalId=96254512085864, Hostname=AS4PR02MB8262.eurprd02.prod.outlook.com] 9480 bytes in 0.297, 31.086 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook US
+2026-12-11T11:37:19.530027Z,w1,w05,hotmail.com,delivered,,250,hotmail-com.olc.protection.outlook.com,1,"2.6.0 <…@w05.mailpath.io> [InternalId=229686261069374, Hostname=PH0PR02MB7718.namprd02.prod.outlook.com] 9445 bytes in 0.243, 37.956 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook US
+2026-12-11T11:36:46.686381Z,w1,w05,icloud.com,accepted,,,,,,,,
+2026-12-11T11:36:53.551406Z,w1,w05,icloud.com,delivered,,250,mx02.mail.icloud.com,1,2.0.0 Ok: queued as 28EBEC0013A,,2.0.0,Apple
+2026-12-11T11:37:02.322814Z,w1,w05,interia.pl,accepted,,,,,,,,
+2026-12-11T11:37:04.362428Z,w1,w05,interia.pl,failed,temporary,451,mx.interia.pl,1,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T11:47:06.450598Z,w1,w05,interia.pl,failed,temporary,451,mx.interia.pl,2,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T11:57:08.597037Z,w1,w05,interia.pl,failed,temporary,451,mx.interia.pl,3,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T12:12:10.714930Z,w1,w05,interia.pl,failed,temporary,451,mx.interia.pl,4,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T12:42:12.953990Z,w1,w05,interia.pl,failed,temporary,451,mx.interia.pl,5,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T13:42:15.005768Z,w1,w05,interia.pl,failed,temporary,451,mx.interia.pl,6,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T15:42:17.102022Z,w1,w05,interia.pl,failed,temporary,451,mx.interia.pl,7,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T19:42:19.666809Z,w1,w05,interia.pl,failed,permanent,602,mx.interia.pl,8,Too old,old,,Other
+2026-12-11T11:36:49.842202Z,w1,w05,laposte.net,accepted,,,,,,,,
+2026-12-11T11:36:57.728248Z,w1,w05,laposte.net,delivered,,250,smtpz4.laposte.net,1,2.0.0 Ok: queued as 4jm6x51VrFzdZLg,,2.0.0,French
+2026-12-11T11:36:45.095172Z,w1,w05,libero.it,accepted,,,,,,,,
+2026-12-11T11:36:47.679026Z,w1,w05,libero.it,delivered,,250,smtp-in.libero.it,1,byvdxyGPN6Jtibyvfx4Zxc mail accepted for delivery,,,Italian
+2026-12-11T11:36:59.309945Z,w1,w05,mail.com,accepted,,,,,,,,
+2026-12-11T11:37:00.340089Z,w1,w05,mail.com,delivered,,250,mx00.mail.com,1,"Requested mail action okay, completed: id=1MLisI-1xtVmd3uYy-00Hg05",,,German
+2026-12-11T11:37:07.785544Z,w1,w05,mail.ru,accepted,,,,,,,,
+2026-12-11T11:37:11.604319Z,w1,w05,mail.ru,failed,permanent,550,mxs.mail.ru,1,spam message rejected. Please visit https://help.mail.ru/notspam-support/id?c=… or report details to …@corp.mail.ru. Error code: …. ID: ….,espblock,,Russian
+2026-12-11T11:37:10.065716Z,w1,w05,mailo.com,accepted,,,,,,,,
+2026-12-11T11:37:12.040723Z,w1,w05,mailo.com,delivered,,250,mx.mailo.com,1,Message to be delivered,,,Other
+2026-12-11T11:37:12.370241Z,w1,w05,naver.com,accepted,,,,,,,,
+2026-12-11T11:37:16.882486Z,w1,w05,naver.com,delivered,,250,mx1.mail.naver.com,1,2.0.0 OK Ay4eO+f7TaykCXmj3xNDMA - nsmtp,,2.0.0,Other
+2026-12-11T11:36:51.492274Z,w1,w05,onet.pl,accepted,,,,,,,,
+2026-12-11T11:36:55.892694Z,w1,w05,onet.pl,delivered,,250,mx.poczta.onet.pl,1,2.0.0 Ok: queued as 4jm6x12YvJz1BG5,,2.0.0,Other EU
+2026-12-11T11:37:09.325498Z,w1,w05,outlook.com,accepted,,,,,,,,
+2026-12-11T11:37:12.473042Z,w1,w05,outlook.com,delivered,,250,outlook-com.olc.protection.outlook.com,1,"2.6.0 <…@w05.mailpath.io> [InternalId=68569152897694, Hostname=GV2P194MB2470.EURP194.PROD.OUTLOOK.COM] 9494 bytes in 0.327, 28.284 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook US
+2026-12-11T11:37:15.533777Z,w1,w05,outlook.com,accepted,,,,,,,,
+2026-12-11T11:37:18.212507Z,w1,w05,outlook.com,delivered,,250,outlook-com.olc.protection.outlook.com,1,"2.6.0 <…@w05.mailpath.io> [InternalId=75265006915472, Hostname=AS4PR02MB7880.eurprd02.prod.outlook.com] 9383 bytes in 0.267, 34.276 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook US
+2026-12-11T11:36:45.895428Z,w1,w05,outlook.de,accepted,,,,,,,,
+2026-12-11T11:36:49.005961Z,w1,w05,outlook.de,delivered,,250,eur.olc.protection.outlook.com,1,"2.6.0 <…@w05.mailpath.io> [InternalId=96052648620941, Hostname=SA6PR05MB11058.namprd05.prod.outlook.com] 9506 bytes in 0.267, 34.733 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook EU
+2026-12-11T11:36:52.990254Z,w1,w05,outlook.fr,accepted,,,,,,,,
+2026-12-11T11:36:57.160587Z,w1,w05,outlook.fr,delivered,,250,eur.olc.protection.outlook.com,1,"2.6.0 <…@w05.mailpath.io> [InternalId=120508192413355, Hostname=MI0P293MB0269.ITAP293.PROD.OUTLOOK.COM] 9406 bytes in 1.683, 5.457 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook EU
+2026-12-11T11:37:04.661582Z,w1,w05,protonmail.com,accepted,,,,,,,,
+2026-12-11T11:37:14.751544Z,w1,w05,protonmail.com,delivered,,250,mail.protonmail.ch,1,2.0.0 Ok: queued as 4jm6xN3Fqyz5c,,2.0.0,Proton
+2026-12-11T11:37:11.595789Z,w1,w05,rambler.ru,accepted,,,,,,,,
+2026-12-11T11:37:17.121576Z,w1,w05,rambler.ru,delivered,,250,inmx.rambler.ru,1,2.0.0 Ok: queued on 1vm0078.prod.mail.rambler.tech as bB1CSxJq-bC1CURLH,,2.0.0,Russian
+2026-12-11T11:36:54.917751Z,w1,w05,microsoft365-c.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:58.855254Z,w1,w05,microsoft365-c.seed.example,delivered,,250,microsoft365-c-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w05.mailpath.io> [InternalId=40643275543537, Hostname=DB5P192MB2183.EURP192.PROD.OUTLOOK.COM] 10891 bytes in 1.171, 9.082 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:37:05.424812Z,w1,w05,seznam.cz,accepted,,,,,,,,
+2026-12-11T11:37:08.883880Z,w1,w05,seznam.cz,delivered,,250,mx1.seznam.cz,1,2.0.0 message queued (szn-id:d7e7eebb-0e60-493e-884b-535ac979f333),,2.0.0,Other EU
+2026-12-11T11:37:14.698349Z,w1,w05,barracuda-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:16.773299Z,w1,w05,barracuda-filter.seed.example,delivered,,250,d68475a.ess.barracudanetworks.com,1,OK (…@barracuda-filter.seed.example:250 OK id=1xbyw9-0000000FJWo-0NUO),,,Other
+2026-12-11T11:36:48.256442Z,w1,w05,microsoft365-d.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:50.404752Z,w1,w05,microsoft365-d.seed.example,delivered,,250,microsoft365-d-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w05.mailpath.io> [InternalId=90520730752329, Hostname=PA1P192MB2327.EURP192.PROD.OUTLOOK.COM] 10855 bytes in 0.239, 44.236 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:56.555498Z,w1,w05,ukr.net,accepted,,,,,,,,
+2026-12-11T11:36:58.127334Z,w1,w05,ukr.net,delivered,,250,mxs.ukr.net,1,2.0.0 Accepted id=XFGgG6-8suDgvN3HA [un.20261211.U7HA5kGbdB],,2.0.0,Other EU
+2026-12-11T11:36:50.632719Z,w1,w05,microsoft-eop-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:53.236585Z,w1,w05,microsoft-eop-filter.seed.example,delivered,,250,microsoft-eop-filter-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w05.mailpath.io> [InternalId=68161131007795, Hostname=GV1P192MB2635.EURP192.PROD.OUTLOOK.COM] 10761 bytes in 0.262, 40.057 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:54.138576Z,w1,w05,microsoft-eop-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:57.003250Z,w1,w05,microsoft-eop-filter.seed.example,delivered,,250,microsoft-eop-filter-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w05.mailpath.io> [InternalId=155602370187612, Hostname=GV1P192MB1666.EURP192.PROD.OUTLOOK.COM] 10814 bytes in 0.359, 29.410 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:37:00.096424Z,w1,w05,virgilio.it,accepted,,,,,,,,
+2026-12-11T11:37:02.485408Z,w1,w05,virgilio.it,delivered,,250,smtp-in.virgilio.it,1,byvtxiwaVC7aNbyvtxtdph mail accepted for delivery,,,Italian
+2026-12-11T11:36:57.337732Z,w1,w05,vodafonemail.de,accepted,,,,,,,,
+2026-12-11T11:37:03.576452Z,w1,w05,vodafonemail.de,delivered,,250,mx80.vodafonemail.de,1,2.0.0 Ok: queued as CAD8D425331,,2.0.0,Other
+2026-12-11T11:37:13.142540Z,w1,w05,web.de,accepted,,,,,,,,
+2026-12-11T11:37:14.997876Z,w1,w05,web.de,delivered,,250,mx-ha03.web.de,1,"Requested mail action okay, completed: id=1MAdtk-1xiYV80dIm-00B454",,,German
+2026-12-11T11:36:49.050669Z,w1,w05,yahoo.com,accepted,,,,,,,,
+2026-12-11T11:36:50.065554Z,w1,w05,yahoo.com,delivered,,250,mta6.am0.yahoodns.net,1,ok dirdel,,,Yahoo US
+2026-12-11T11:37:10.848548Z,w1,w05,yahoo.com,accepted,,,,,,,,
+2026-12-11T11:37:12.636317Z,w1,w05,yahoo.com,delivered,,250,mta5.am0.yahoodns.net,1,ok dirdel,,,Yahoo US
+2026-12-11T11:37:08.557843Z,w1,w05,yandex.ru,accepted,,,,,,,,
+2026-12-11T11:37:12.314361Z,w1,w05,yandex.ru,delivered,,250,mx.yandex.ru,1,2.0.0 Ok: queued on mail-nwsmtp-mxfront-production-main-16 1796989032-8bSedtCYLmI0-yZYIz5xC,,2.0.0,Russian
+2026-12-11T11:36:52.249255Z,w1,w05,zoho.com,accepted,,,,,,,,
+2026-12-11T11:36:53.680019Z,w1,w05,zoho.com,delivered,,250,smtpin.zoho.com,1,2.0.0 Message received,,2.0.0,Other
+2026-12-11T11:37:00.311374Z,w1,w06,aol.com,accepted,,,,,,,,
+2026-12-11T11:37:01.095944Z,w1,w06,aol.com,accepted,,,,,,,,
+2026-12-11T11:37:01.421921Z,w1,w06,aol.com,delivered,,250,mx-aol.mail.gm0.yahoodns.net,1,ok dirdel,,,Yahoo US
+2026-12-11T11:37:02.438190Z,w1,w06,aol.com,delivered,,250,mx-aol.mail.gm0.yahoodns.net,1,ok dirdel,,,Yahoo US
+2026-12-11T11:37:13.814165Z,w1,w06,att.net,accepted,,,,,,,,
+2026-12-11T11:37:15.157145Z,w1,w06,att.net,delivered,,250,mx-att.mail.am0.yahoodns.net,1,ok dirdel,,,AT&T
+2026-12-11T11:36:42.731942Z,w1,w06,spamassassin-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:45.017531Z,w1,w06,spamassassin-filter.seed.example,delivered,,250,mx.spamassassin-filter.seed.example,1,2.0.0 Ok: queued as B38E7207C1,,2.0.0,Other
+2026-12-11T11:36:55.631825Z,w1,w06,spamassassin-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:58.048116Z,w1,w06,spamassassin-filter.seed.example,delivered,,250,mx.spamassassin-filter.seed.example,1,2.0.0 Ok: queued as C0B90207C0,,2.0.0,Other
+2026-12-11T11:36:47.388354Z,w1,w06,proofpoint-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:48.543593Z,w1,w06,proofpoint-filter.seed.example,delivered,,250,mx2-usg2.ppe-hosted.com,1,2.0.0 Ok: queued as 514A6500061,,2.0.0,Other
+2026-12-11T11:37:03.426853Z,w1,w06,workspace-4y-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:04.386869Z,w1,w06,workspace-4y-b.seed.example,delivered,,250,aspmx.l.google.com,1,2.0.0 OK 1796989024 6a1803df08f44-923e3fb9addsi17297336d6.400 - gsmtp,,2.0.0,Google Workspace
+2026-12-11T11:37:06.878576Z,w1,w06,workspace-4y-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:07.902952Z,w1,w06,workspace-4y-b.seed.example,delivered,,250,aspmx.l.google.com,1,2.0.0 OK 1796989027 6a1803df08f44-923e3fdfb9esi17168756d6.471 - gsmtp,,2.0.0,Google Workspace
+2026-12-11T11:37:18.444946Z,w1,w06,freenet.de,accepted,,,,,,,,
+2026-12-11T11:37:20.848615Z,w1,w06,freenet.de,delivered,,250,mx.freenet.de,1,OK id=1xbywC-0000000D3JU-2B72,,,German
+2026-12-11T11:37:19.226344Z,w1,w06,workmail-b.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:20.028094Z,w1,w06,workmail-b.seed.example,delivered,,250,inbound-smtp.us-east-1.amazonaws.com,1,OK ubr1sf2deo270d6r6aodb2egaur2hgvc93t6glg1,,,Other
+2026-12-11T11:37:17.672679Z,w1,w06,microsoft365-a.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:20.636559Z,w1,w06,microsoft365-a.seed.example,delivered,,250,microsoft365-a-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w06.mailpath.io> [InternalId=10204842320071, Hostname=MMZP192MB046257.EURP192.PROD.OUTLOOK.COM] 10826 bytes in 0.139, 75.848 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:43.524523Z,w1,w06,gmail.com,accepted,,,,,,,,
+2026-12-11T11:36:44.257000Z,w1,w06,gmail.com,delivered,,250,gmail-smtp-in.l.google.com,1,2.0.0 OK 1796989004 6a1803df08f44-923e3fdb190si17627996d6.459 - gsmtp,,2.0.0,Gmail
+2026-12-11T11:36:58.028248Z,w1,w06,gmail.com,accepted,,,,,,,,
+2026-12-11T11:36:58.982047Z,w1,w06,gmail.com,delivered,,250,gmail-smtp-in.l.google.com,1,2.0.0 OK 1796989018 d75a77b69052e-55e9bcab114si13579241cf.210 - gsmtp,,2.0.0,Gmail
+2026-12-11T11:37:05.780348Z,w1,w06,gmail.com,accepted,,,,,,,,
+2026-12-11T11:37:06.654808Z,w1,w06,gmail.com,delivered,,250,gmail-smtp-in.l.google.com,1,2.0.0 OK 1796989026 6a1803df08f44-923e3fcb143si17211896d6.430 - gsmtp,,2.0.0,Gmail
+2026-12-11T11:37:02.644269Z,w1,w06,gmx.com,accepted,,,,,,,,
+2026-12-11T11:37:04.673188Z,w1,w06,gmx.com,delivered,,250,mx00.gmx.net,1,"Requested mail action okay, completed: id=1M9F49-1xXsj239CZ-006Nc1",,,German
+2026-12-11T11:36:44.312295Z,w1,w06,gmx.de,accepted,,,,,,,,
+2026-12-11T11:36:46.144769Z,w1,w06,gmx.de,delivered,,250,mx01.emig.gmx.net,1,"Requested mail action okay, completed: id=1N7xBj-1yW8Kc1y0B-0154Au",,,German
+2026-12-11T11:37:16.141992Z,w1,w06,hotmail.com,accepted,,,,,,,,
+2026-12-11T11:37:16.891118Z,w1,w06,hotmail.com,accepted,,,,,,,,
+2026-12-11T11:37:18.525653Z,w1,w06,hotmail.com,delivered,,250,hotmail-com.olc.protection.outlook.com,1,"2.6.0 <…@w06.mailpath.io> [InternalId=230394930674018, Hostname=DB9PR02MB6587.eurprd02.prod.outlook.com] 9485 bytes in 1.566, 5.912 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook US
+2026-12-11T11:37:18.955197Z,w1,w06,hotmail.com,delivered,,250,hotmail-com.olc.protection.outlook.com,1,"2.6.0 <…@w06.mailpath.io> [InternalId=229948254073562, Hostname=PH0PR02MB7478.namprd02.prod.outlook.com] 9436 bytes in 0.854, 10.783 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook US
+2026-12-11T11:36:46.601112Z,w1,w06,icloud.com,accepted,,,,,,,,
+2026-12-11T11:36:51.435797Z,w1,w06,icloud.com,delivered,,250,mx02.mail.icloud.com,1,2.0.0 Ok: queued as 256EFC00117,,2.0.0,Apple
+2026-12-11T11:37:01.884856Z,w1,w06,interia.pl,accepted,,,,,,,,
+2026-12-11T11:37:03.453012Z,w1,w06,interia.pl,failed,temporary,451,mx.interia.pl,1,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T11:47:05.137622Z,w1,w06,interia.pl,failed,temporary,451,mx.interia.pl,2,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T11:57:07.190318Z,w1,w06,interia.pl,failed,temporary,451,mx.interia.pl,3,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T12:12:09.577252Z,w1,w06,interia.pl,failed,temporary,451,mx.interia.pl,4,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T12:42:11.344586Z,w1,w06,interia.pl,failed,temporary,451,mx.interia.pl,5,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T13:42:13.385077Z,w1,w06,interia.pl,failed,temporary,451,mx.interia.pl,6,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T15:42:15.168394Z,w1,w06,interia.pl,failed,temporary,451,mx.interia.pl,7,4.4.0 <…@interia.pl>: Recipient address rejected: Deferred due to SPF unsafe http://l.int.pl/500,generic,4.4.0,Other
+2026-12-11T19:42:17.413461Z,w1,w06,interia.pl,failed,permanent,602,mx.interia.pl,8,Too old,old,,Other
+2026-12-11T11:36:49.733909Z,w1,w06,laposte.net,accepted,,,,,,,,
+2026-12-11T11:36:58.005576Z,w1,w06,laposte.net,delivered,,250,smtpz4.laposte.net,1,2.0.0 Ok: queued as 4jm6x53DkcznTVX,,2.0.0,French
+2026-12-11T11:36:45.074399Z,w1,w06,libero.it,accepted,,,,,,,,
+2026-12-11T11:36:47.496103Z,w1,w06,libero.it,delivered,,250,smtp-in.libero.it,1,byvdxZzJG3sGRbyvexdqEo mail accepted for delivery,,,Italian
+2026-12-11T11:36:58.765298Z,w1,w06,mail.com,accepted,,,,,,,,
+2026-12-11T11:36:59.623259Z,w1,w06,mail.com,delivered,,250,mx01.mail.com,1,"Requested mail action okay, completed: id=1MlbHI-1yJGB718Ik-00ijfu",,,German
+2026-12-11T11:37:07.639325Z,w1,w06,mail.ru,accepted,,,,,,,,
+2026-12-11T11:37:11.192759Z,w1,w06,mail.ru,failed,permanent,550,mxs.mail.ru,1,spam message rejected. Please visit https://help.mail.ru/notspam-support/id?c=… or report details to …@corp.mail.ru. Error code: …. ID: ….,espblock,,Russian
+2026-12-11T11:37:09.946258Z,w1,w06,mailo.com,accepted,,,,,,,,
+2026-12-11T11:37:11.704569Z,w1,w06,mailo.com,delivered,,250,mx.mailo.com,1,Message to be delivered,,,Other
+2026-12-11T11:37:12.264181Z,w1,w06,naver.com,accepted,,,,,,,,
+2026-12-11T11:37:15.323198Z,w1,w06,naver.com,delivered,,250,mx1.mail.naver.com,1,2.0.0 OK 7w9R4IX0SSWupespKGa5Hw - nsmtp,,2.0.0,Other
+2026-12-11T11:36:51.502138Z,w1,w06,onet.pl,accepted,,,,,,,,
+2026-12-11T11:36:55.822426Z,w1,w06,onet.pl,delivered,,250,mx.poczta.onet.pl,1,2.0.0 Ok: queued as 4jm6x13nxhz182V,,2.0.0,Other EU
+2026-12-11T11:37:09.184736Z,w1,w06,outlook.com,accepted,,,,,,,,
+2026-12-11T11:37:13.081010Z,w1,w06,outlook.com,delivered,,250,outlook-com.olc.protection.outlook.com,1,"2.6.0 <…@w06.mailpath.io> [InternalId=55362128464975, Hostname=BESP194MB2746.EURP194.PROD.OUTLOOK.COM] 9494 bytes in 1.583, 5.855 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook US
+2026-12-11T11:37:15.392122Z,w1,w06,outlook.com,accepted,,,,,,,,
+2026-12-11T11:37:18.095112Z,w1,w06,outlook.com,delivered,,250,outlook-com.olc.protection.outlook.com,1,"2.6.0 <…@w06.mailpath.io> [InternalId=1816771182371, Hostname=PA1PPFF94441E0E.eurprd02.prod.outlook.com] 9408 bytes in 0.093, 98.000 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook US
+2026-12-11T11:36:45.817659Z,w1,w06,outlook.de,accepted,,,,,,,,
+2026-12-11T11:36:49.599258Z,w1,w06,outlook.de,delivered,,250,eur.olc.protection.outlook.com,1,"2.6.0 <…@w06.mailpath.io> [InternalId=6098853574319, Hostname=CY5PR05MB999327.namprd05.prod.outlook.com] 9500 bytes in 0.269, 34.377 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook EU
+2026-12-11T11:36:53.052624Z,w1,w06,outlook.fr,accepted,,,,,,,,
+2026-12-11T11:36:57.475229Z,w1,w06,outlook.fr,delivered,,250,eur.olc.protection.outlook.com,1,"2.6.0 <…@w06.mailpath.io> [InternalId=132014409800185, Hostname=MI2P293MB0301.ITAP293.PROD.OUTLOOK.COM] 9371 bytes in 0.596, 15.354 KB/sec Queued mail for delivery -> 250 2.1.5",,2.6.0,Outlook EU
+2026-12-11T11:37:04.220228Z,w1,w06,protonmail.com,accepted,,,,,,,,
+2026-12-11T11:37:08.513899Z,w1,w06,protonmail.com,delivered,,250,mail.protonmail.ch,1,2.0.0 Ok: queued as 4jm6xG25WZz62,,2.0.0,Proton
+2026-12-11T11:37:11.515175Z,w1,w06,rambler.ru,accepted,,,,,,,,
+2026-12-11T11:37:14.137774Z,w1,w06,rambler.ru,delivered,,250,inmx.rambler.ru,1,2.0.0 Ok: queued on 1vm0065.prod.mail.rambler.tech as bB1K3xmb-bD1KFT43,,2.0.0,Russian
+2026-12-11T11:36:54.881977Z,w1,w06,microsoft365-c.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:57.601321Z,w1,w06,microsoft365-c.seed.example,delivered,,250,microsoft365-c-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w06.mailpath.io> [InternalId=90902982841999, Hostname=PAWP192MB2386.EURP192.PROD.OUTLOOK.COM] 10803 bytes in 0.252, 41.800 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:37:05.011838Z,w1,w06,seznam.cz,accepted,,,,,,,,
+2026-12-11T11:37:08.102345Z,w1,w06,seznam.cz,delivered,,250,mx1.seznam.cz,1,2.0.0 message queued (szn-id:06eccf66-7885-4290-8833-0095e26bcf55),,2.0.0,Other EU
+2026-12-11T11:37:14.595943Z,w1,w06,barracuda-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:37:16.140085Z,w1,w06,barracuda-filter.seed.example,delivered,,250,d68475a.ess.barracudanetworks.com,1,OK (…@barracuda-filter.seed.example:250 OK id=1xbyw8-0000000FJWf-1vtd),,,Other
+2026-12-11T11:36:48.174633Z,w1,w06,microsoft365-d.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:49.965549Z,w1,w06,microsoft365-d.seed.example,delivered,,250,microsoft365-d-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w06.mailpath.io> [InternalId=173125836755876, Hostname=DB8P192MB0805.EURP192.PROD.OUTLOOK.COM] 10810 bytes in 0.082, 128.488 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:56.429010Z,w1,w06,ukr.net,accepted,,,,,,,,
+2026-12-11T11:36:57.989234Z,w1,w06,ukr.net,delivered,,250,mxs.ukr.net,1,2.0.0 Accepted id=jbCg8Q-RZsKuGPKBS [un.20261211.KrzkmH9s2k],,2.0.0,Other EU
+2026-12-11T11:36:50.536613Z,w1,w06,microsoft-eop-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:52.497850Z,w1,w06,microsoft-eop-filter.seed.example,delivered,,250,microsoft-eop-filter-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w06.mailpath.io> [InternalId=131992934962926, Hostname=AM9P192MB1031.EURP192.PROD.OUTLOOK.COM] 10810 bytes in 0.050, 209.142 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:54.137597Z,w1,w06,microsoft-eop-filter.seed.example,accepted,,,,,,,,
+2026-12-11T11:36:55.226032Z,w1,w06,microsoft-eop-filter.seed.example,delivered,,250,microsoft-eop-filter-seed-example.mail.protection.outlook.com,1,"2.6.0 <…@w06.mailpath.io> [InternalId=234668423138957, Hostname=PR3P192MB0861.EURP192.PROD.OUTLOOK.COM] 10667 bytes in 0.145, 71.808 KB/sec Queued mail for delivery",,2.6.0,Outlook 365
+2026-12-11T11:36:59.530751Z,w1,w06,virgilio.it,accepted,,,,,,,,
+2026-12-11T11:37:02.900075Z,w1,w06,virgilio.it,delivered,,250,smtp-in.virgilio.it,1,byvtxsKlB4mV6byvuxF5vh mail accepted for delivery,,,Italian
+2026-12-11T11:36:57.239834Z,w1,w06,vodafonemail.de,accepted,,,,,,,,
+2026-12-11T11:37:03.520207Z,w1,w06,vodafonemail.de,delivered,,250,mx50.vodafonemail.de,1,2.0.0 Ok: queued as C0A1B3D984,,2.0.0,Other
+2026-12-11T11:37:13.055379Z,w1,w06,web.de,accepted,,,,,,,,
+2026-12-11T11:37:15.062088Z,w1,w06,web.de,delivered,,250,mx-ha03.web.de,1,"Requested mail action okay, completed: id=1N2TTH-1yZQdZ0osJ-013yvK",,,German
+2026-12-11T11:36:48.947795Z,w1,w06,yahoo.com,accepted,,,,,,,,
+2026-12-11T11:36:49.884346Z,w1,w06,yahoo.com,delivered,,250,mta5.am0.yahoodns.net,1,ok dirdel,,,Yahoo US
+2026-12-11T11:37:10.726991Z,w1,w06,yahoo.com,accepted,,,,,,,,
+2026-12-11T11:37:11.835137Z,w1,w06,yahoo.com,delivered,,250,mta6.am0.yahoodns.net,1,ok dirdel,,,Yahoo US
+2026-12-11T11:37:08.399908Z,w1,w06,yandex.ru,accepted,,,,,,,,
+2026-12-11T11:37:12.296170Z,w1,w06,yandex.ru,delivered,,250,mx.yandex.ru,1,2.0.0 Ok: queued on mail-nwsmtp-mxfront-production-main-90 1796989032-8bSvOREUbGk0-Jf2vPjVD,,2.0.0,Russian
+2026-12-11T11:36:52.282943Z,w1,w06,zoho.com,accepted,,,,,,,,
+2026-12-11T11:36:53.530819Z,w1,w06,zoho.com,delivered,,250,smtpin.zoho.com,1,2.0.0 Message received,,2.0.0,Other

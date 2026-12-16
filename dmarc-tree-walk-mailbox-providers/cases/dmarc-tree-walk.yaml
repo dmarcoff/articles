@@ -1,0 +1,96 @@
+# Do receivers find the DMARC policy and the organizational domain with RFC 9989's DNS tree walk
+# and its psd tag, or with a public suffix list as RFC 7489 did? Run w1.
+#
+# The expectations ("expect:" and the table below) were written before sending. The other comments are
+# shortened from the original file.
+#
+# _dmarc.mailpath.io stays "p=reject; sp=reject" throughout and is not in this file. Each case sends
+# through its own Mailgun domain wNN.mailpath.io (MAIL FROM, SPF) with From on that name or below it
+# ("from:").
+#
+# Part A, policy discovery. SPF of wNN softfails and nothing signs for our domains, so every message
+# fails DMARC; what differs is the policy applied. From is a.b.wNN, with no record at a.b.wNN or b.wNN.
+#   w00: nothing at _dmarc.w00 either: the parent's sp=reject for everyone. The control.
+#   w01: _dmarc.w01 = p=none; sp=none without psd. RFC 9989 (4.10.2, fewest labels) and a suffix list
+#        both pick mailpath.io, so reject as w00. Only a lookup that stops at the nearest record above
+#        the author domain, which is in neither RFC, applies none.
+#   w02: the same with psd=n. RFC 9989 stops the walk at w02: none. A suffix list never looks at w02:
+#        reject.
+#
+# Part B, alignment. SPF of wNN passes, From x.wNN publishes its own p=reject, and nothing is at
+# _dmarc.wNN, so a tree walk from wNN ends at mailpath.io.
+#   w03: x.w03 without psd. Both methods: organizational domain mailpath.io for From and MAIL FROM,
+#        relaxed SPF alignment, DMARC pass. The control.
+#   w04: x.w04 with psd=n. RFC 9989: x.w04 is its own organizational domain, w04's is mailpath.io, SPF
+#        not aligned, DMARC fail, p=reject. A suffix list: aligned, pass.
+#   A pass in w04 doesn't prove a suffix list: a receiver that aligns "From below MAIL FROM" by name
+#   passes it too. A reject proves RFC 9989's alignment.
+#
+# Part C, tags that only newer RFCs define (psd in RFC 9989, np in RFC 9091 and 9989), in a p=none
+# record of the From domain itself under the parent's reject. A receiver that reads the record applies
+# none; one whose parser drops the record for an unknown tag falls back to the parent's reject.
+#
+# Outcome by method (reject = as the parent's p=reject, none = delivered as p=none, pass = DMARC pass):
+#                      w00     w01     w02     w03    w04
+#   suffix list        reject  reject  reject  pass   pass
+#   RFC 9989           reject  reject  none    pass   reject
+#   nearest record     reject  none    none    (*)    (*)
+#   (*) pass where the organizational domain for alignment still comes from a suffix list; reject
+#       where it is the nearest record too (x.w0N for From, mailpath.io for w0N: not aligned).
+
+experiment: dmarc-tree-walk
+domain: mailpath.io
+via: mailgun
+mx: ["10 mxa.mailgun.org.", "10 mxb.mailgun.org."]
+from_local: test
+subject: "Mailpath delivery test"
+
+cases:
+  - id: w00
+    name: "A, control: From a.b.w00, no record below mailpath.io (the parent's sp=reject), SPF softfail, no DKIM"
+    spf: ["v=spf1 ip4:192.0.2.1 ~all"]
+    no_dmarc: true
+    from: a.b
+    expect: reject everywhere (the parent's sp=reject). What an ignored intermediate record looks like
+
+  - id: w01
+    name: "A: From a.b.w01, p=none; sp=none at w01 without psd, SPF softfail, no DKIM"
+    spf: ["v=spf1 ip4:192.0.2.1 ~all"]
+    dmarc: "v=DMARC1; p=none; sp=none; rua=mailto:{{.RUA}}"
+    from: a.b
+    expect: as w00 by RFC 9989 and by a suffix list (mailpath.io has the fewest labels); none only where the nearest record wins
+
+  - id: w02
+    name: "A: From a.b.w02, p=none; sp=none; psd=n at w02, SPF softfail, no DKIM"
+    spf: ["v=spf1 ip4:192.0.2.1 ~all"]
+    dmarc: "v=DMARC1; p=none; sp=none; psd=n; rua=mailto:{{.RUA}}"
+    from: a.b
+    expect: none where RFC 9989's tree walk runs (psd=n stops it at w02); as w00 where a suffix list is used. The main case
+
+  - id: w03
+    name: "B, control: From x.w03 with p=reject (no psd), MAIL FROM w03 with SPF pass, no DKIM"
+    spf: ["v=spf1 include:_spf.mailgun.org -all"]
+    no_dmarc: true
+    from: x
+    from_dmarc: "v=DMARC1; p=reject; rua=mailto:{{.RUA}}"
+    expect: DMARC pass by a suffix list and by RFC 9989 (organizational domain mailpath.io for both names, relaxed SPF alignment); reject only where alignment also takes the nearest record
+
+  - id: w04
+    name: "B: From x.w04 with p=reject; psd=n, MAIL FROM w04 with SPF pass, no DKIM"
+    spf: ["v=spf1 include:_spf.mailgun.org -all"]
+    no_dmarc: true
+    from: x
+    from_dmarc: "v=DMARC1; p=reject; psd=n; rua=mailto:{{.RUA}}"
+    expect: rejected where RFC 9989 sets the organizational domain (x.w04 vs mailpath.io, not aligned); as w03 where a suffix list does
+
+  - id: w05
+    name: "C: p=none; psd=n at w05 (From w05 itself), SPF softfail, no DKIM"
+    spf: ["v=spf1 ip4:192.0.2.1 ~all"]
+    dmarc: "v=DMARC1; p=none; psd=n; rua=mailto:{{.RUA}}"
+    expect: p=none applied where psd is known or ignored as RFC 7489 says; the parent's reject where a strict parser drops the record
+
+  - id: w06
+    name: "C: p=none; np=reject at w06 (From w06 itself), SPF softfail, no DKIM"
+    spf: ["v=spf1 ip4:192.0.2.1 ~all"]
+    dmarc: "v=DMARC1; p=none; np=reject; rua=mailto:{{.RUA}}"
+    expect: p=none applied (np is never the policy for the domain itself); the parent's reject where a strict parser drops the record

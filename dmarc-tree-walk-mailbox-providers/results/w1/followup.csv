@@ -1,0 +1,14 @@
+id,time,recipient_domain,mail_from_domain,header_from,event,code,reply
+m1,2026-12-16T08:39:44Z,mail.ru,dmarcjet.com,a.b.w01.mailpath.io,failed,550,non-local sender verification failed
+m2,2026-12-16T08:39:44Z,mail.ru,dmarcjet.com,a.b.w00.mailpath.io,failed,550,non-local sender verification failed
+y1,2026-12-16T08:39:47Z,yandex.ru,dmarcjet.com,w00.mailpath.io,failed,550,5.7.1 Email rejected per DMARC policy for mailpath.io 1797410387-idUh1CBXqa60-RJppTdnw
+y2,2026-12-16T08:40:20Z,yandex.ru,dmarcjet.com,b.w00.mailpath.io,failed,550,5.7.1 Email rejected per DMARC policy for mailpath.io 1797410419-HeU205BXeOs0-Xk6mZDOL
+y3,2026-12-16T08:40:21Z,yandex.ru,dmarcjet.com,a.b.w00.mailpath.io,failed,550,5.7.1 Email rejected per DMARC policy for mailpath.io 1797410421-IeUlVSCY8eA0-742N02a3
+m4,2026-12-16T08:46:16Z,mail.ru,m08.mailpath.io,a.b.w00.mailpath.io,failed,550,5.7.1 This message was not accepted due to domain (a.b.w00.mailpath.io) owner DMARC policy (RFC 7489) https://help.mail.ru/mail-help/postmaster/dmarc
+m3,2026-12-16T08:46:17Z,mail.ru,m08.mailpath.io,a.b.w01.mailpath.io,failed,550,spam message rejected. Please visit https://help.mail.ru/notspam-support/id?c=… or  report details to …@corp.mail.ru. Error code: …. ID: ….
+y4,2026-12-16T08:46:17Z,yandex.ru,dmarcjet.com,a.b.w01.mailpath.io,failed,554,5.7.1 Message rejected under suspicion of SPAM; https://ya.cc/1IrBc 1797410777-FkUpDHBULmI0-4GONDH3i
+y5,2026-12-16T08:46:18Z,yandex.ru,dmarcjet.com,a.b.w02.mailpath.io,failed,554,5.7.1 Message rejected under suspicion of SPAM; https://ya.cc/1IrBc 1797410778-FkUZSHBY54Y0-Pa4kjvvr
+y6,2026-12-16T08:49:07Z,yandex.ru,dmarcjet.com,a.b.w00.mailpath.io,failed,554,5.7.1 Message rejected under suspicion of SPAM; https://ya.cc/1IrBc 1797410947-3nU1j7BVp8c0-GZxQlVpY
+y7,2026-12-16T08:49:16Z,yandex.ru,dmarcjet.com,a.b.w01.mailpath.io,failed,554,5.7.1 Message rejected under suspicion of SPAM; https://ya.cc/1IrBc 1797410955-CnUVK4BVD8c0-0BjsEpbP
+y8,2026-12-16T08:49:24Z,yandex.ru,dmarcjet.com,a.b.w00.mailpath.io,failed,550,5.7.1 Email rejected per DMARC policy for mailpath.io 1797410964-LnU9iSBWruQ0-MFpV4MJB
+y9,2026-12-16T08:49:33Z,yandex.ru,dmarcjet.com,a.b.w02.mailpath.io,failed,554,5.7.1 Message rejected under suspicion of SPAM; https://ya.cc/1IrBc 1797410973-UnUxOuBg30U0-lyB4bp7A
