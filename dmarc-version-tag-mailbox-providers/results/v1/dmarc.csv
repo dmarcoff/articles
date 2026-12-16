@@ -1,0 +1,55 @@
+case,reporter,messages,reports,published_domain,published_p,published_sp,published_np,disposition,dmarc,spf_result,dkim_domains,discovery_method,testing,filed_under,window_begin,window_end,received
+v00,Amazon SES,1,1,,reject,reject,,reject,fail,softfail,,,,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T12:01:58Z
+v00,GMX Mail,2,1,mailpath.io,reject,reject,,reject,fail,softfail,,psl,n,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T07:44:04Z
+v00,Google,5,1,,reject,reject,reject,reject,fail,softfail,mailgun.org,,,mailpath.io,2026-12-10T00:00:00Z,2026-12-10T23:59:59Z,2026-12-11T11:18:43Z
+v00,mail.com,1,1,mailpath.io,reject,reject,,reject,fail,softfail,,psl,n,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T07:44:03Z
+v00,Mail.ru,1,1,mailpath.io,reject,reject,,reject,fail,softfail,,,,mailpath.io,2026-12-11T00:00:00Z,2026-12-12T00:00:00Z,2026-12-12T03:18:37Z
+v00,Microsoft 365,5,1,mailpath.io,reject,reject,,reject,fail,softfail,,,,mailpath.io,2026-12-11T00:00:00Z,2026-12-12T00:00:00Z,2026-12-13T11:24:03Z
+v00,Outlook.com,6,1,mailpath.io,reject,reject,,reject,fail,softfail,,,,mailpath.io,2026-12-11T00:00:00Z,2026-12-12T00:00:00Z,2026-12-13T07:14:31Z
+v00,Seznam.cz,1,1,mailpath.io,reject,reject,,reject,fail,softfail,,psl,,mailpath.io,2026-12-10T23:00:00Z,2026-12-11T23:00:00Z,2026-12-12T15:14:15Z
+v00,WEB.DE Mail,1,1,mailpath.io,reject,reject,,reject,fail,softfail,,psl,n,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T07:44:04Z
+v00,Yahoo Mail,5,3,mailpath.io,reject,reject,,reject,fail,softfail,mailgun.org,,,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T08:09:39Z
+v00,Zoho,1,1,,reject,reject,,reject,fail,softfail,,,,mailpath.io,2026-12-09T08:00:00Z,2026-12-10T08:00:00Z,2026-12-13T01:21:12Z
+v01,Amazon SES,1,1,,none,none,,none,fail,softfail,,,,v01.mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T12:01:58Z
+v01,GMX Mail,2,1,,none,none,,none,fail,softfail,,psl,n,v01.mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T10:32:02Z
+v01,Google,5,1,,none,none,none,none,fail,softfail,mailgun.org,,,v01.mailpath.io,2026-12-10T00:00:00Z,2026-12-10T23:59:59Z,2026-12-11T11:19:08Z
+v01,mail.com,1,1,,none,none,,none,fail,softfail,,psl,n,v01.mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T10:32:02Z
+v01,Mail.ru,1,1,,none,none,,none,fail,softfail,,,,v01.mailpath.io,2026-12-11T00:00:00Z,2026-12-12T00:00:00Z,2026-12-12T03:26:24Z
+v01,Microsoft 365,5,1,,none,none,,none,fail,softfail,,,,v01.mailpath.io,2026-12-11T00:00:00Z,2026-12-12T00:00:00Z,2026-12-13T17:29:33Z
+v01,Outlook.com,6,1,,none,none,,none,fail,softfail,,,,v01.mailpath.io,2026-12-11T00:00:00Z,2026-12-12T00:00:00Z,2026-12-13T01:50:33Z
+v01,Seznam.cz,1,1,,none,none,,none,fail,softfail,,psl,,v01.mailpath.io,2026-12-10T23:00:00Z,2026-12-11T23:00:00Z,2026-12-12T13:38:29Z
+v01,WEB.DE Mail,1,1,,none,none,,none,fail,softfail,,psl,n,v01.mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T10:32:02Z
+v01,Yahoo Mail,5,3,,none,none,,none,fail,softfail,mailgun.org,,,v01.mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T07:56:36Z
+v01,Zoho,1,1,,none,none,,none,fail,softfail,,,,v01.mailpath.io,2026-12-09T08:00:00Z,2026-12-10T08:00:00Z,2026-12-13T01:21:12Z
+v02,Amazon SES,1,1,mailpath.io,reject,reject,,reject,fail,softfail,,,,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T12:01:58Z
+v02,GMX Mail,2,1,mailpath.io,reject,reject,,reject,fail,softfail,,psl,n,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T07:44:04Z
+v02,Google,5,1,,none,none,none,none,fail,softfail,mailgun.org,,,v02.mailpath.io,2026-12-10T00:00:00Z,2026-12-10T23:59:59Z,2026-12-11T11:18:48Z
+v02,mail.com,1,1,mailpath.io,reject,reject,,reject,fail,softfail,,psl,n,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T07:44:04Z
+v02,Mail.ru,1,1,mailpath.io,reject,reject,,reject,fail,softfail,,,,mailpath.io,2026-12-11T00:00:00Z,2026-12-12T00:00:00Z,2026-12-12T03:18:37Z
+v02,Microsoft 365,5,1,,none,none,,none,fail,softfail,,,,v02.mailpath.io,2026-12-11T00:00:00Z,2026-12-12T00:00:00Z,2026-12-13T18:43:37Z
+v02,Outlook.com,6,1,,none,none,,none,fail,softfail,,,,v02.mailpath.io,2026-12-11T00:00:00Z,2026-12-12T00:00:00Z,2026-12-13T04:22:53Z
+v02,Seznam.cz,1,1,,none,none,,none,fail,softfail,,psl,,v02.mailpath.io,2026-12-10T23:00:00Z,2026-12-11T23:00:00Z,2026-12-12T13:22:21Z
+v02,WEB.DE Mail,1,1,mailpath.io,reject,reject,,reject,fail,softfail,,psl,n,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T07:44:04Z
+v02,Yahoo Mail,5,3,mailpath.io,reject,reject,,reject,fail,softfail,mailgun.org,,,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T08:09:39Z
+v02,Zoho,1,1,v02.mailpath.io,reject,reject,,reject,fail,softfail,,,,v02.mailpath.io,2026-12-09T08:00:00Z,2026-12-10T08:00:00Z,2026-12-13T01:21:13Z
+v03,Amazon SES,1,1,mailpath.io,reject,reject,,reject,fail,softfail,,,,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T12:01:58Z
+v03,GMX Mail,2,1,mailpath.io,reject,reject,,reject,fail,softfail,,psl,n,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T07:44:04Z
+v03,Google,5,1,,none,none,none,none,fail,softfail,mailgun.org,,,v03.mailpath.io,2026-12-10T00:00:00Z,2026-12-10T23:59:59Z,2026-12-11T12:07:04Z
+v03,mail.com,1,1,mailpath.io,reject,reject,,reject,fail,softfail,,psl,n,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T07:44:04Z
+v03,Mail.ru,1,1,,none,none,,none,fail,softfail,,,,v03.mailpath.io,2026-12-11T00:00:00Z,2026-12-12T00:00:00Z,2026-12-12T02:41:18Z
+v03,Outlook.com,6,1,,none,none,,none,fail,softfail,,,,v03.mailpath.io,2026-12-11T00:00:00Z,2026-12-12T00:00:00Z,2026-12-13T11:22:08Z
+v03,Seznam.cz,1,1,,none,none,,none,fail,softfail,,psl,,v03.mailpath.io,2026-12-10T23:00:00Z,2026-12-11T23:00:00Z,2026-12-12T14:46:20Z
+v03,WEB.DE Mail,1,1,mailpath.io,reject,reject,,reject,fail,softfail,,psl,n,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T07:44:04Z
+v03,Yahoo Mail,5,3,mailpath.io,reject,reject,,reject,fail,softfail,mailgun.org,,,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T08:09:39Z
+v03,Zoho,1,1,v03.mailpath.io,reject,reject,,reject,fail,softfail,,,,v03.mailpath.io,2026-12-09T08:00:00Z,2026-12-10T08:00:00Z,2026-12-13T01:21:12Z
+v04,Amazon SES,1,1,mailpath.io,reject,reject,,reject,fail,softfail,,,,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T12:01:58Z
+v04,GMX Mail,2,1,mailpath.io,reject,reject,,reject,fail,softfail,,psl,n,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T07:44:04Z
+v04,Google,5,1,v04.mailpath.io,none,none,none,none,fail,softfail,mailgun.org,,,mailpath.io,2026-12-10T00:00:00Z,2026-12-10T23:59:59Z,2026-12-11T11:18:52Z
+v04,mail.com,1,1,mailpath.io,reject,reject,,reject,fail,softfail,,psl,n,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T07:44:04Z
+v04,Mail.ru,1,1,mailpath.io,reject,reject,,reject,fail,softfail,,,,mailpath.io,2026-12-11T00:00:00Z,2026-12-12T00:00:00Z,2026-12-12T03:18:37Z
+v04,Microsoft 365,5,1,mailpath.io,reject,reject,,reject,fail,softfail,,,,mailpath.io,2026-12-11T00:00:00Z,2026-12-12T00:00:00Z,2026-12-13T11:24:03Z
+v04,Outlook.com,6,1,mailpath.io,reject,reject,,reject,fail,softfail,,,,mailpath.io,2026-12-11T00:00:00Z,2026-12-12T00:00:00Z,2026-12-13T07:14:31Z
+v04,Seznam.cz,1,1,mailpath.io,reject,reject,,reject,fail,softfail,,psl,,mailpath.io,2026-12-10T23:00:00Z,2026-12-11T23:00:00Z,2026-12-12T15:14:15Z
+v04,WEB.DE Mail,1,1,mailpath.io,reject,reject,,reject,fail,softfail,,psl,n,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T07:44:04Z
+v04,Yahoo Mail,5,3,v04.mailpath.io,none,none,,none,fail,softfail,mailgun.org,,,mailpath.io,2026-12-11T00:00:00Z,2026-12-11T23:59:59Z,2026-12-12T10:18:27Z
+v04,Zoho,1,1,v04.mailpath.io,none,none,,none,fail,softfail,,,,mailpath.io,2026-12-09T08:00:00Z,2026-12-10T08:00:00Z,2026-12-13T01:21:12Z

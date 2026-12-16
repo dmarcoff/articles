@@ -1,0 +1,16 @@
+record_start,record,policy,domains,records
+v=DMARC1,own,reject,21422,21422
+v=DMARC1,own,quarantine,17003,17003
+v=DMARC1,own,none,21043,21043
+v=DMARC1,own,malformed,15,15
+v=DMARC1,higher up,reject,27,10
+v=DMARC1,higher up,quarantine,15,7
+v=DMARC1,higher up,none,181,20
+v=dmarc1,own,reject,6,6
+v=dmarc1,own,quarantine,3,3
+v=dmarc1,own,none,7,7
+v=dmarc1,higher up,none,14,1
+V=DMARC1,own,reject,1,1
+V=DMARC1,own,quarantine,2,2
+V=DMARC1,own,none,5,5
+misplaced,own,,152,

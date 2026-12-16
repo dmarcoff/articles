@@ -10,11 +10,13 @@ abstract: >-
   what mailbox providers do with mail that fails DMARC under p=quarantine,
   pct=0 and t=y (November 2026), a test of whether mailbox providers find
   DMARC policies with RFC 9989's DNS tree walk and psd tag (December
-  2026), and, for SoftSeal (Microsoft ADV260002), a count of the domains
-  in the same list with Microsoft 365 in SPF and a script that checks
-  DMARC aggregate reports (December 2026); and, for an article on the
-  GlockApps blog, a test of which mail filters open the links in an email
-  before the recipient does (November 2026). One folder per article.
+  2026), a test of whether they read a DMARC record that starts with
+  v=dmarc1, V=DMARC1 or another tag (December 2026), and, for SoftSeal
+  (Microsoft ADV260002), a count of the domains in the same list with
+  Microsoft 365 in SPF and a script that checks DMARC aggregate reports
+  (December 2026); and, for an article on the GlockApps blog, a test of
+  which mail filters open the links in an email before the recipient does
+  (November 2026). One folder per article.
 authors:
   - family-names: Markau
     given-names: Aliaksandr
@@ -38,6 +40,7 @@ keywords:
   - DMARC quarantine
   - RFC 9989
   - DMARC tree walk
+  - DMARC record syntax
   - SoftSeal
   - ADV260002
   - Microsoft 365

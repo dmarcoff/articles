@@ -15,6 +15,7 @@ The code is under the MIT License and the data and documentation under CC BY 4.0
 | [dmarc-quarantine-mailbox-providers](dmarc-quarantine-mailbox-providers/) | What DMARC p=quarantine Actually Does: We Tested 21 Providers (December 2026) |
 | [softseal-adv260002-dmarc-reports](softseal-adv260002-dmarc-reports/) | SoftSeal (ADV260002): Why DMARC Passed and What to Check in Your Reports (December 2026) |
 | [dmarc-tree-walk-mailbox-providers](dmarc-tree-walk-mailbox-providers/) | Do Mailbox Providers Use the RFC 9989 DMARC Tree Walk? We Tested 21 (not published yet) |
+| [dmarc-version-tag-mailbox-providers](dmarc-version-tag-mailbox-providers/) | Does v=dmarc1 Work? We Tested 21 Mailbox Providers (not published yet) |
 
 ## How to cite
 

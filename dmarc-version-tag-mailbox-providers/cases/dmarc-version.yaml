@@ -1,0 +1,76 @@
+# Do receivers read a DMARC record whose version tag isn't written exactly "v=DMARC1" at the start? Run v1.
+#
+# The expectations ("expect:" and the list below) were written before sending and are left as they were. The
+# other comments are shortened from the original file and corrected. Two things in the expectations turned out
+# different: "V=DMARC1" is valid by one reading of the RFC only (below), and OpenDMARC doesn't read all three
+# variants. Going by its code, its DNS lookup keeps only a TXT record that contains "v=DMARC" in that case, so it
+# reads v after p and finds neither "v=dmarc1" nor "V=DMARC1".
+#
+# q01 and q04 are cases of dmarc-quarantine-mailbox-providers, runs q1 and q2; g5 is a run of
+# broken-spf-records-mailbox-providers.
+#
+# RFC 9989 section 4.7: the value of v is case sensitive and can only be DMARC1 (section 4.8 writes it
+# %s"DMARC1"), and v must be the first tag; otherwise the whole record is ignored and policy discovery
+# (section 4.10) goes on to the parent domain. "V=DMARC1" can be read either way: the grammar in section 4.8
+# ignores the case of "v", but section 4.7 takes the tag-value syntax from DKIM, where tag names are case
+# sensitive (RFC 6376, section 3.2).
+#
+# Design: every case with a record of its own publishes p=none (v00 has none), and the organizational record
+# _dmarc.mailpath.io stays "p=reject; sp=reject" with the same rua. A receiver that reads a case record applies
+# none and treats the message like v01; a receiver that ignores it falls back to the parent's sp=reject and treats
+# the message like v00. Publishing p=reject in the cases would give a refusal both ways, since the fallback is
+# reject too. The parent record is not in this file.
+#
+# Every case fails SPF on an address from the documentation range (RFC 5737), and none signs DKIM for its own
+# domain. The subdomains are new, with no history.
+#
+# Expected, written before sending (q1/q2 results in brackets: p=none = q01, reject = q04 and g5):
+#   v00 everywhere: as p=reject [26 of 41 mailboxes refused at SMTP, 4 Microsoft 365 bounced after
+#     250, Interia deferred, 10 accepted].
+#   v01 everywhere: as p=none [q01 in q2: 19 inbox, 20 spam, Mail.ru refused, Interia deferred].
+#   v03 (valid by RFC): as v01. A receiver that treats it as v00 parses tag names case-sensitively.
+#   v02, v04: as v00 at receivers that follow the RFC; as v01 at receivers on OpenDMARC or anything
+#     equally lenient. Which of the two Gmail, Outlook.com, Microsoft 365, Yahoo and the GMX family do is
+#     the open question; public documentation says nothing.
+#   Receivers that placed q01 (p=none) and q04 (p=reject) alike in q1 and q2 can't tell the paths apart
+#     by placement, only by headers or reports: Vodafone (inbox), freenet, Rambler and ukr.net (spam),
+#     Interia (deferred), Mail.ru (refused). Libero, Virgilio and Proton put q01 in the inbox and q04 in
+#     spam, so they can.
+
+experiment: dmarc-version
+domain: mailpath.io
+via: mailgun
+mx: ["10 mxa.mailgun.org.", "10 mxb.mailgun.org."]
+dmarc: "v=DMARC1; p=none; rua=mailto:{{.RUA}}"
+from_local: test
+subject: "Mailpath delivery test"
+
+cases:
+  - id: v00
+    name: no DMARC record of its own (the parent's p=reject; sp=reject applies), SPF softfail, no DKIM
+    spf: ["v=spf1 ip4:192.0.2.1 ~all"]
+    no_dmarc: true
+    expect: treated as p=reject through the parent. What an ignored case record looks like
+
+  - id: v01
+    name: v=DMARC1 first (valid), p=none, SPF softfail, no DKIM
+    spf: ["v=spf1 ip4:192.0.2.1 ~all"]
+    expect: p=none applied. What a read case record looks like
+
+  - id: v02
+    name: v=dmarc1 (value in lowercase), p=none, SPF softfail, no DKIM
+    spf: ["v=spf1 ip4:192.0.2.1 ~all"]
+    dmarc: "v=dmarc1; p=none; rua=mailto:{{.RUA}}"
+    expect: as v00 where the RFC is followed (record ignored), as v01 where it's read. The main case
+
+  - id: v03
+    name: V=DMARC1 (tag name in uppercase, valid by RFC), p=none, SPF softfail, no DKIM
+    spf: ["v=spf1 ip4:192.0.2.1 ~all"]
+    dmarc: "V=DMARC1; p=none; rua=mailto:{{.RUA}}"
+    expect: as v01; as v00 where tag names are compared case-sensitively
+
+  - id: v04
+    name: v=DMARC1 not the first tag, p=none, SPF softfail, no DKIM
+    spf: ["v=spf1 ip4:192.0.2.1 ~all"]
+    dmarc: "p=none; v=DMARC1; rua=mailto:{{.RUA}}"
+    expect: as v00 where the RFC is followed, as v01 where the order isn't checked (OpenDMARC)
