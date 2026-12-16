@@ -1,0 +1,192 @@
+=== 1. Placement four hours after sending (GlockApps) ===
+
+Provider group (seeds)                w00    w01    w02    w03    w04    w05    w06
+Amazon WorkMail (1)                     N      N      N      I      I      I      I
+AOL (2)                                 N      N      N      S      S      S      S
+Apple (1)                               N      N      N      I      I      I      I
+att.net (1)                             N      N      N      S      S      S      S
+Exchange (Office365) (4)                N      N      N      I   3I1S      S      S
+Freenet.de (1)                          S      S      S      I      I      S      S
+Gmail (4 years+) (1)                    N      N      N      I      I      I      I
+Gmail (6 months+) (2)                   N      N      N      I      I      I      I
+gmx.com (1)                             N      N      N      I      I      I      I
+gmx.de (1)                              N      N      N      I      I      I      I
+Google Workspace (4 years+) (1)         N      N      N      I      I      I      I
+Hotmail (2)                             N      N      N   1I1S      I      S      S
+Interia.pl (1)                          N      N      N      T      T      N      N
+Laposte.net (FR) (1)                    N      N      N      I      I      S      S
+Libero.it (1)                           S      S      S      I      I      I      I
+Mail.com (1)                            N      N      N      I      I      I      I
+Mail.ru (1)                             N      N      N      I      I      N      N
+mailo.com (1)                           N      N      N      I      I      I      I
+naver.com (1)                           N      N      N      I      I      I      I
+Onet.pl (1)                             N      N      N      I      I      I      I
+Outlook (2)                             N      N      N      I   1I1S      S      S
+Outlook.de (1)                          N      N      N      I      I      S      S
+Outlook.fr (1)                          N      N      N      I      I      S      S
+Protonmail (1)                          S      S      S      I      I      I      I
+rambler.ru (1)                          S      S      S      I      I      S      S
+Seznam.cz (1)                           N      N      N      I      I      I      I
+ukr.net (1)                             S      S      S      I      I      S      S
+Virgilio.it (1)                         S      S      S      I      I      I      I
+vodafonemail.de (1)                     N      N      N      I      I      I      I
+Web.de (1)                              N      N      N      I      I      I      I
+Yahoo (2)                               N      N      N      S      S      S      S
+Yandex.ru (1)                           S      S      S      S      S      S      S
+Zoho (1)                                N      N      N      I      I      S      S
+
+=== 2. Totals over the 41 grouped seeds ===
+
+                                      w00    w01    w02    w03    w04    w05    w06
+inbox                                   0      0      0     33     32     18     18
+tab                                     0      0      0      1      1      0      0
+spam                                    7      7      7      7      8     21     21
+not delivered                          34     34     34      0      0      2      2
+
+=== 3. The control that w01 and w02 matched ===
+
+w00: mailpath.io's p=reject. w05: p=none. ?: the two look the same.
+
+Provider group (seeds)                 w01     w02
+Amazon WorkMail (1)                    w00     w00
+AOL (2)                                w00     w00
+Apple (1)                              w00     w00
+att.net (1)                            w00     w00
+Exchange (Office365) (4)               w00     w00
+Freenet.de (1)                           ?       ?
+Gmail (4 years+) (1)                   w00     w00
+Gmail (6 months+) (2)                  w00     w00
+gmx.com (1)                            w00     w00
+gmx.de (1)                             w00     w00
+Google Workspace (4 years+) (1)        w00     w00
+Hotmail (2)                            w00     w00
+Interia.pl (1)                           ?       ?
+Laposte.net (FR) (1)                   w00     w00
+Libero.it (1)                          w00     w00
+Mail.com (1)                           w00     w00
+Mail.ru (1)                              ?       ?
+mailo.com (1)                          w00     w00
+naver.com (1)                          w00     w00
+Onet.pl (1)                            w00     w00
+Outlook (2)                            w00     w00
+Outlook.de (1)                         w00     w00
+Outlook.fr (1)                         w00     w00
+Protonmail (1)                         w00     w00
+rambler.ru (1)                           ?       ?
+Seznam.cz (1)                          w00     w00
+ukr.net (1)                              ?       ?
+Virgilio.it (1)                        w00     w00
+vodafonemail.de (1)                    w00     w00
+Web.de (1)                             w00     w00
+Yahoo (2)                              w00     w00
+Yandex.ru (1)                            ?       ?
+Zoho (1)                               w00     w00
+
+w01 as w00, w02 as w00: 35 of 41 mailboxes at 15 of 21 providers
+w01 as ?, w02 as ?: 6 of 41 mailboxes at 6 of 21 providers
+
+DMARC result for w04 in the headers: pass in 16 mailboxes
+
+=== 4. How Mailgun's delivery ended (events.csv) ===
+
+Recipient domain                          w00    w01    w02    w03    w04    w05    w06
+aol.com                                     R      R      R      A      A      A      A
+att.net                                     R      R      R      A      A      A      A
+barracuda-filter.seed.example               R      R      R      A      A      A      A
+freenet.de                                  A      A      A      A      A      A      A
+gmail.com                                   R      R      R      A      A      A      A
+gmx.com                                     R      R      R      A      A      A      A
+gmx.de                                      R      R      R      A      A      A      A
+hotmail.com                                 R      R      R      A      A      A      A
+icloud.com                                  R      R      R      A      A      A      A
+interia.pl                                  X      X      X      A      A      X      X
+laposte.net                                 R      R      R      A      A      A      A
+libero.it                                   A      A      A      A      A      A      A
+mail.com                                    R      R      R      A      A      A      A
+mail.ru                                     R      R      R      A      A      R      R
+mailo.com                                   R      R      R      A      A      A      A
+microsoft-eop-filter.seed.example           B      B      B      A      A      A      A
+microsoft365-a.seed.example                 B      B      B      A      A      A      A
+microsoft365-c.seed.example                 B      B      B      A      A      A      A
+microsoft365-d.seed.example                 B      B      B      A      A      A      A
+naver.com                                   A      A      A      A      A      A      A
+onet.pl                                     R      R      R      A      A      A      A
+outlook.com                                 R      R      R      A      A      A      A
+outlook.de                                  R      R      R      A      A      A      A
+outlook.fr                                  R      R      R      A      A      A      A
+proofpoint-filter.seed.example              A      A      A      A      A      A      A
+protonmail.com                              A      A      A      A      A      A      A
+rambler.ru                                  A      A      A      A      A      A      A
+seznam.cz                                   A      A      A      A      A      A      A
+spamassassin-filter.seed.example            A      A      A      A      A      A      A
+ukr.net                                     A      A      A      A      A      A      A
+virgilio.it                                 A      A      A      A      A      A      A
+vodafonemail.de                             R      R      R      A      A      A      A
+web.de                                      R      R      R      A      A      A      A
+workmail-b.seed.example                     A      A      A      A      A      A      A
+workspace-4y-b.seed.example                 R      R      R      A      A      A      A
+yahoo.com                                   R      R      R      A      A      A      A
+yandex.ru                                   A      A      A      A      A      A      A
+zoho.com                                    R      R      R      A      A      A      A
+
+accepted                                   13     13     13     47     47     45     45
+bounced after the 250                       5      5      5      0      0      0      0
+refused at SMTP                            28     28     28      0      0      1      1
+gave up                                     1      1      1      0      0      1      1
+messages                                   47     47     47     47     47     47     47
+
+=== 5. The receivers' aggregate reports (dmarc.csv) ===
+
+w00-w02, w05, w06: the published policy the receiver reported. w03, w04: the DMARC result.
+
+Reporter             w00     w01     w02     w03     w04     w05     w06
+Amazon SES        reject  reject  reject    pass    pass    none    none
+GMX Mail          reject  reject  reject    pass    pass    none    none
+Google            reject  reject  reject    pass    pass    none    none
+Interia                -       -       -    pass       -       -       -
+mail.com          reject  reject  reject    pass    pass    none    none
+Mail.ru           reject    none    none    pass    pass    none    none
+Microsoft 365     reject  reject  reject    pass    pass    none    none
+Outlook.com       reject  reject  reject    pass    pass    none    none
+Seznam.cz         reject  reject  reject    pass    pass    none    none
+WEB.DE Mail       reject  reject  reject    pass    pass    none    none
+Yahoo Mail        reject  reject  reject    pass    pass    none    none
+Zoho              reject  reject  reject    pass    pass    none    none
+
+Reporter        domain, w01             domain, w02             discovery_method
+Amazon SES      mailpath.io             mailpath.io             not given
+GMX Mail        mailpath.io             mailpath.io             psl
+Google          mailpath.io             mailpath.io             not given
+mail.com        mailpath.io             mailpath.io             psl
+Mail.ru         w01.mailpath.io         w02.mailpath.io         not given
+Microsoft 365   mailpath.io             mailpath.io             not given
+Outlook.com     mailpath.io             mailpath.io             not given
+Seznam.cz       mailpath.io             mailpath.io             psl
+WEB.DE Mail     mailpath.io             mailpath.io             psl
+Yahoo Mail      mailpath.io             mailpath.io             not given
+Zoho            a.b.w01.mailpath.io     a.b.w02.mailpath.io     not given
+
+w04's DMARC result, from headers or reports: pass at 14 of the 14 providers where it is known, of 21
+
+204 messages in 78 rows
+
+=== 6. What Mail.ru and Yandex gave as the reason ===
+
+The run:
+  mail.ru    w00 refused: DMARC policy, w01 refused: spam, w02 refused: spam, w03 accepted, w04 accepted, w05 refused: spam, w06 refused: spam
+  yandex.ru  w00 accepted, w01 accepted, w02 accepted, w03 accepted, w04 accepted, w05 accepted, w06 accepted
+
+The follow-up:
+  m1  mail.ru    MAIL FROM dmarcjet.com     From a.b.w01.mailpath.io  refused: MAIL FROM domain
+  m2  mail.ru    MAIL FROM dmarcjet.com     From a.b.w00.mailpath.io  refused: MAIL FROM domain
+  m3  mail.ru    MAIL FROM m08.mailpath.io  From a.b.w01.mailpath.io  refused: spam
+  m4  mail.ru    MAIL FROM m08.mailpath.io  From a.b.w00.mailpath.io  refused: DMARC policy
+  y1  yandex.ru  MAIL FROM dmarcjet.com     From w00.mailpath.io      refused: DMARC policy
+  y2  yandex.ru  MAIL FROM dmarcjet.com     From b.w00.mailpath.io    refused: DMARC policy
+  y3  yandex.ru  MAIL FROM dmarcjet.com     From a.b.w00.mailpath.io  refused: DMARC policy
+  y4  yandex.ru  MAIL FROM dmarcjet.com     From a.b.w01.mailpath.io  refused: spam
+  y5  yandex.ru  MAIL FROM dmarcjet.com     From a.b.w02.mailpath.io  refused: spam
+  y6  yandex.ru  MAIL FROM dmarcjet.com     From a.b.w00.mailpath.io  refused: spam
+  y7  yandex.ru  MAIL FROM dmarcjet.com     From a.b.w01.mailpath.io  refused: spam
+  y8  yandex.ru  MAIL FROM dmarcjet.com     From a.b.w00.mailpath.io  refused: DMARC policy
+  y9  yandex.ru  MAIL FROM dmarcjet.com     From a.b.w02.mailpath.io  refused: spam
