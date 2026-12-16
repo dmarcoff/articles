@@ -1,0 +1,211 @@
+=== 1. Placement four and a half hours after sending (GlockApps) ===
+
+Provider group (seeds)                v00    v01    v02    v03    v04
+Amazon WorkMail (1)                     N      I      N      N      N
+AOL (2)                                 N      S      N      N      S
+Apple (1)                               N      I      N      N      N
+att.net (1)                             N      S      N      N      S
+Exchange (Office365) (4)                N      S      S      S      N
+Freenet.de (1)                          S      S      S      S      S
+Gmail (4 years+) (1)                    N      I      I      I      I
+Gmail (6 months+) (2)                   N      I      I      I      I
+gmx.com (1)                             N      I      N      N      N
+gmx.de (1)                              N      I      N      N      N
+Google Workspace (4 years+) (1)         N      I      I      I      I
+Hotmail (2)                             N      S      S      S      N
+Interia.pl (1)                          N      N      N      N      N
+Laposte.net (FR) (1)                    N      S      S      N      N
+Libero.it (1)                           S      I      I      I      S
+Mail.com (1)                            N      I      N      N      N
+Mail.ru (1)                             N      N      N      N      N
+mailo.com (1)                           N      I      I      I      N
+naver.com (1)                           N      I      N      N      I
+Onet.pl (1)                             N      I      N      N      N
+Outlook (2)                             N      S      S      S      N
+Outlook.de (1)                          N      S      S      S      N
+Outlook.fr (1)                          N      S      S      S      N
+Protonmail (1)                          S      I      S      S      S
+rambler.ru (1)                          S      S      S      S      S
+Seznam.cz (1)                           N      I      I      I      N
+ukr.net (1)                             S      S      S      S      S
+Virgilio.it (1)                         S      I      I      I      S
+vodafonemail.de (1)                     N      I      N      N      N
+Web.de (1)                              N      I      N      N      N
+Yahoo (2)                               N      S      N      N      S
+Yandex.ru (1)                           N      S      N      S      S
+Zoho (1)                                N      S      N      N      S
+
+=== 2. Totals over the 41 grouped seeds ===
+
+                                      v00    v01    v02    v03    v04
+inbox                                   0     18      8      8      5
+tab                                     0      0      0      0      0
+spam                                    6     21     15     15     13
+not delivered                          35      2     18     18     23
+
+=== 3. The same two policies in run w1, less than four hours later ===
+
+v00 and w00: mailpath.io's p=reject. v01 and w05: p=none.
+
+Yandex.ru     v00 N, w00 S; v01 S, w05 S
+the other 32 of 33 groups: the same outcome for each policy in both runs
+
+=== 4. Who read which record ===
+
+Provider (mailboxes)                 v02 v=dmarc1   v03 V=DMARC1   v04 v second
+Google (4)                                   read           read           read
+Libero, Virgilio (2)                         read           read        ignored
+mailo.com (1)                                read           read        ignored
+Microsoft (10)                               read           read        ignored
+Seznam.cz (1)                                read           read        ignored
+Laposte.net (FR) (1)                         read        ignored        ignored
+Mail.ru (1)                               ignored           read        ignored
+Yandex.ru (1)                             ignored        unclear        unclear
+naver.com (1)                             ignored        ignored           read
+Yahoo, AOL, AT&T (5)                      ignored        ignored           read
+Zoho (1)                                  ignored        ignored           read
+Amazon WorkMail (1)                       ignored        ignored        ignored
+Apple (1)                                 ignored        ignored        ignored
+GMX, WEB.DE, mail.com (4)                 ignored        ignored        ignored
+Onet.pl (1)                               ignored        ignored        ignored
+Protonmail (1)                            ignored        ignored        ignored
+vodafonemail.de (1)                       ignored        ignored        ignored
+Freenet.de (1)                                  ?              ?              ?
+Interia.pl (1)                                  ?              ?              ?
+rambler.ru (1)                                  ?              ?              ?
+ukr.net (1)                                     ?              ?              ?
+
+17 of 21 providers told apart, 37 of 41 mailboxes
+read                                            6              6              4
+ignored                                        11             10             12
+unclear                                         0              1              1
+
+read all three: Google
+ignored all three: 6 (Amazon WorkMail; Apple; GMX, WEB.DE, mail.com; Onet.pl; Protonmail; vodafonemail.de)
+
+=== 5. How Mailgun's delivery ended (events.csv) ===
+
+Recipient domain                          v00    v01    v02    v03    v04
+aol.com                                     R      A      R      R      A
+att.net                                     R      A      R      R      A
+barracuda-filter.seed.example               R      A      R      R      R
+freenet.de                                  A      A      A      A      A
+gmail.com                                   R      A      A      A      A
+gmx.com                                     R      A      R      R      R
+gmx.de                                      R      A      R      R      R
+hotmail.com                                 R      A      A      A      R
+icloud.com                                  R      A      R      R      R
+interia.pl                                  X      X      X      X      X
+laposte.net                                 R      A      A      R      R
+libero.it                                   A      A      A      A      A
+mail.com                                    R      A      R      R      R
+mail.ru                                     R      R      R      R      R
+mailo.com                                   R      A      A      A      R
+microsoft-eop-filter.seed.example           B      A      A      A      B
+microsoft365-a.seed.example                 B      A      A      A      B
+microsoft365-c.seed.example                 B      A      A      A      B
+microsoft365-d.seed.example                 B      A      A      A      B
+naver.com                                   A      A      A      A      A
+onet.pl                                     R      A      R      R      R
+outlook.com                                 R      A      A      A      R
+outlook.de                                  R      A      A      A      R
+outlook.fr                                  R      A      A      A      R
+proofpoint-filter.seed.example              A      A      A      A      A
+protonmail.com                              A      A      A      A      A
+rambler.ru                                  A      A      A      A      A
+seznam.cz                                   A      A      A      A      A
+spamassassin-filter.seed.example            A      A      A      A      A
+ukr.net                                     A      A      A      A      A
+virgilio.it                                 A      A      A      A      A
+vodafonemail.de                             R      A      R      R      R
+web.de                                      R      A      R      R      R
+workmail-b.seed.example                     A      A      A      A      A
+workspace-4y-b.seed.example                 R      A      A      A      A
+yahoo.com                                   R      A      R      R      A
+yandex.ru                                   R      A      R      A      A
+zoho.com                                    R      A      R      R      A
+
+accepted                                   12     45     30     30     24
+bounced after the 250                       5      0      0      0      5
+refused at SMTP                            29      1     16     16     17
+gave up                                     1      1      1      1      1
+messages                                   47     47     47     47     47
+
+=== 6. The receivers' aggregate reports (dmarc.csv) ===
+
+The published policy each receiver reported. none: the case's record. reject: mailpath.io's.
+
+Reporter             v00     v01     v02     v03     v04
+Amazon SES        reject    none  reject  reject  reject
+GMX Mail          reject    none  reject  reject  reject
+Google            reject    none    none    none    none
+mail.com          reject    none  reject  reject  reject
+Mail.ru           reject    none  reject    none  reject
+Microsoft 365     reject    none    none       -  reject
+Outlook.com       reject    none    none    none  reject
+Seznam.cz         reject    none    none    none  reject
+WEB.DE Mail       reject    none  reject  reject  reject
+Yahoo Mail        reject    none  reject  reject    none
+Zoho              reject    none  reject  reject    none
+
+Domain named                   v00               v01               v02               v03               v04
+Amazon SES            XML not read      XML not read       mailpath.io       mailpath.io       mailpath.io
+GMX Mail               mailpath.io      XML not read       mailpath.io       mailpath.io       mailpath.io
+Google                XML not read      XML not read      XML not read      XML not read   v04.mailpath.io
+mail.com               mailpath.io      XML not read       mailpath.io       mailpath.io       mailpath.io
+Mail.ru                mailpath.io      XML not read       mailpath.io      XML not read       mailpath.io
+Microsoft 365          mailpath.io      XML not read      XML not read                 -       mailpath.io
+Outlook.com            mailpath.io      XML not read      XML not read      XML not read       mailpath.io
+Seznam.cz              mailpath.io      XML not read      XML not read      XML not read       mailpath.io
+WEB.DE Mail            mailpath.io      XML not read       mailpath.io       mailpath.io       mailpath.io
+Yahoo Mail             mailpath.io      XML not read       mailpath.io       mailpath.io   v04.mailpath.io
+Zoho                  XML not read      XML not read   v02.mailpath.io   v03.mailpath.io   v04.mailpath.io
+
+v02 to v04, reports against section 4: 32 agree, 0 differ
+disposition equals the published policy in 54 of 54 rows
+140 messages in 54 rows from 11 reporters
+
+=== 7. The domain each refusal names ===
+
+own: the subdomain in From. parent: mailpath.io. -: a refusal that names neither. Blank: not refused.
+
+Recipient domain                           v00     v01     v02     v03     v04
+aol.com                                      -               -       -
+att.net                                      -               -       -
+barracuda-filter.seed.example                -               -       -       -
+gmail.com                               parent
+gmx.com                                      -               -       -       -
+gmx.de                                       -               -       -       -
+hotmail.com                                own                             own
+icloud.com                              parent          parent  parent  parent
+laposte.net                                own                     own     own
+mail.com                                     -               -       -       -
+mail.ru                                    own       -     own       -     own
+mailo.com                                    -                               -
+microsoft-eop-filter.seed.example          own                             own
+microsoft365-a.seed.example                own                             own
+microsoft365-c.seed.example                own                             own
+microsoft365-d.seed.example                own                             own
+onet.pl                                      -               -       -       -
+outlook.com                                own                             own
+outlook.de                                 own                             own
+outlook.fr                                 own                             own
+vodafonemail.de                              -               -       -       -
+web.de                                       -               -       -       -
+workspace-4y-b.seed.example             parent
+yahoo.com                                    -               -       -
+yandex.ru                               parent          parent
+zoho.com                                   own             own     own
+
+mail.ru    v00 refused: DMARC policy, v01 refused: spam, v02 refused: DMARC policy, v03 refused: spam, v04 refused: DMARC policy
+yandex.ru  v00 refused: DMARC policy, v01 accepted, v02 refused: DMARC policy, v03 accepted, v04 accepted
+
+=== 8. How DMARC records start in the Tranco top 100,000 (October 2026) ===
+
+domains with a DMARC record: 59,896
+
+Record starts with    domains  own record  higher up  own, quarantine or reject
+v=DMARC1               59,706      59,483        223                     38,425
+v=dmarc1                   30          16         14                          9
+V=DMARC1                    8           8          0                          3
+misplaced                 152         152          0                          0

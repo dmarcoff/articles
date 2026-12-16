@@ -74,7 +74,7 @@ The [screenshots](screenshots/) are the article's, with a README that says how e
 - In w01 and w02 the MAIL FROM domain is also the name with the nearest record. Only the follow-up separates the two, for Mail.ru.
 - The failing mail is SPF softfails from Mailgun's shared IPs, which carry their own reputation, not a real spoofing source.
 - Placement was read once, four hours after sending. "Not delivered" with a `250` in `events.csv` means not in the inbox or the spam folder at that time.
-- The article also counts Mail.ru's replies in our earlier tests. Those of 2026-10 and 2026-11 are in [broken-spf-records-mailbox-providers](../broken-spf-records-mailbox-providers/) and [dmarc-quarantine-mailbox-providers](../dmarc-quarantine-mailbox-providers/); five more, three citing DMARC and two citing spam, come from a run of 11 December that isn't published yet.
+- The article also counts Mail.ru's replies in our earlier tests. Those of 2026-10 and 2026-11 are in [broken-spf-records-mailbox-providers](../broken-spf-records-mailbox-providers/) and [dmarc-quarantine-mailbox-providers](../dmarc-quarantine-mailbox-providers/); five more, three citing DMARC and two citing spam, are in [dmarc-version-tag-mailbox-providers](../dmarc-version-tag-mailbox-providers/).
 - Two things the article says about reports can't be checked here: `treewalk` in reports from small mail servers comes from the reports DMARKOFF receives, and `pct` next to `np` in Google's reports is in the raw XML, which isn't in this folder.
 - Receivers change their filtering without notice. This describes 11 to 16 December 2026.
 
