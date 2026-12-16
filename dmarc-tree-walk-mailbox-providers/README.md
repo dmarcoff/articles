@@ -1,6 +1,6 @@
 # DMARC tree walk and psd at mailbox providers: data
 
-Data behind the DMARKOFF blog article *Do Mailbox Providers Follow RFC 9989 Yet? We Tested 21* (not published yet).
+Data behind the DMARKOFF blog article *Do Mailbox Providers Use the RFC 9989 DMARC Tree Walk? We Tested 21* (not published yet).
 
 RFC 9989 replaced the public suffix list of RFC 7489 with a DNS tree walk: a receiver looks for DMARC records up the tree from the From domain, and a `psd` tag tells it where to stop. On 11 December 2026 we sent seven cases from subdomains of `mailpath.io` through Mailgun's shared IPs to 47 GlockApps addresses, 41 of them seed mailboxes at 21 mailbox providers, to see which policy and which organizational domain the receivers find. This folder holds what we recorded: Mailgun's delivery events, where each message landed, and the receivers' own aggregate reports.
 
