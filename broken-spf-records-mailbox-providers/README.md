@@ -80,10 +80,12 @@ Each run's `README.md` holds the notes we wrote during the experiment, with the 
 | `dkim` | 1 if the message was DKIM signed |
 | `mx`, `tls` | the server we delivered to and the TLS version |
 | `stage` | `accepted`, or the SMTP stage that failed: `connect`, `ehlo`, `starttls`, `mail`, `rcpt`, `data` |
-| `code`, `reply` | the receiver's SMTP reply |
+| `code`, `reply` | the receiver's SMTP reply; the key in mailo's links is shortened to `…` |
 | `duration_ms` | how long the attempt took |
 
-**`events.csv`** (Mailgun run): Mailgun's delivery events, matched to cases by Message-ID. `event` is `accepted` (by Mailgun), `delivered` or `failed`; `severity` tells permanent from temporary failures; `reply` is the receiver's answer; `reason` is Mailgun's own classification (`espblock`, `generic`, or `old` when it gave up), `enhanced_code` the receiver's enhanced status code and `provider` Mailgun's name for the recipient's provider. Mailgun retried temporary failures for 8 hours, then gave up with `602 Too old`.
+**`events.csv`** (Mailgun run): Mailgun's delivery events, matched to cases by Message-ID. `event` is `accepted` (by Mailgun), `delivered` or `failed`; `severity` tells permanent from temporary failures; `reply` is the receiver's answer; `reason` is Mailgun's own classification (`espblock`, `generic`, or `old` when it gave up), `enhanced_code` the receiver's enhanced status code and `provider` Mailgun's name for the recipient's provider. Mailgun retried temporary failures for 8 hours, then gave up with `602 Too old`. The key in mailo's links is shortened to `…` here too.
+
+On 16 December 2026, the keys in mailo's links were shortened in `smtp.csv` (p1, r1, r2) and `events.csv` (g1, g4, g5, g7). Nothing else in these files changed, and `summary.py` and `bounces.py` print the same output.
 
 **`glockapps.csv`**: one row per case and GlockApps provider group: the number of seeds, how many landed in the inbox, another tab or spam, how many never arrived, and (except in g2, g3 and g5 to g7, which hold placement only) the SPF, DKIM and DMARC results GlockApps read from the delivered seeds' headers (`-` where the header had none; GlockApps doesn't parse Microsoft's and Yahoo's DMARC result, so those cells are empty even when DMARC passed). The SPF column is not the receiver's own verdict for Libero, Virgilio, Proton, T-Online, Vodafone and freenet: their headers have no `spf=` clause GlockApps reads (Libero and Virgilio write only `Received-SPF`, Proton uses separate Authentication-Results headers, the three German providers record no SPF result), and GlockApps shows a value of its own, which passes the 11-lookup record. The receivers' own results are in the run READMEs and the article. Five spam-filter seeds are counted by GlockApps' totals but not listed per group (in g5 and g7, four filter seeds and one Google Workspace seed).
 

@@ -417,7 +417,7 @@ time,run,case,rcpt_domain,event,severity,code,mx,attempt,reply,reason,enhanced_c
 2026-10-31T11:17:58.517092Z,g4,c05,mail.ru,accepted,,,,,,,,
 2026-10-31T11:18:03.311176Z,g4,c05,mail.ru,delivered,,250,mxs.mail.ru,1,OK id=1xN761-00000000M03-1g1Q,,,Russian
 2026-10-31T11:06:47.808956Z,g4,c05,mailo.com,accepted,,,,,,,,
-2026-10-31T11:06:53.177862Z,g4,c05,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=%2f9iobRB%2bj6pAaVm0NletwOF7jRJeZoKq3QBUaRnS%2bLucqdRXgtUgyaRUPXg0aeEH1cCsuD6qHWhgCFwBqMc0t7O2DzsUZzw5GjOkTvLggatM%2bW80VfeauZD27jYXfB4dWeBNCmGf4jyj8jCv5nnNuQTdzWhlXcy24hNbo%2bGLkv8rSN23FDgonx8yGubcH6BMzymNe1D4s1kWbmTKJTEa18t25ByAIrXMhMw8m0ujdPkyhudGZkDlwdtkfS9RjUv4DOQL1k8eXq2DgJqhJKAiKX04X61pbRqCdd8zg%2bZdCc1waSDu3kWMfMwxOuwXfPCFGhfBJGU5UXOHkHomgsaChg%3d%3d,espblock,,Other
+2026-10-31T11:06:53.177862Z,g4,c05,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=…,espblock,,Other
 2026-10-31T11:05:30.977720Z,g4,c05,naver.com,accepted,,,,,,,,
 2026-10-31T11:05:35.470915Z,g4,c05,naver.com,failed,permanent,550,mx1.mail.naver.com,1,"5.7.1 Sender rejected because SPF check failed. For more information, go to https://help.naver.com/alias/mail/newmail10.naver XmwiVNMNR8eDongehAnZrw - nsmtp",generic,5.7.1,Other
 2026-10-31T11:05:40.683909Z,g4,c05,onet.pl,accepted,,,,,,,,
@@ -508,7 +508,7 @@ time,run,case,rcpt_domain,event,severity,code,mx,attempt,reply,reason,enhanced_c
 2026-10-31T11:05:00.690405Z,g4,c06,mail.ru,accepted,,,,,,,,
 2026-10-31T11:05:04.221847Z,g4,c06,mail.ru,delivered,,250,mxs.mail.ru,1,OK id=1xN6tS-00000000EKt-3HxH,,,Russian
 2026-10-31T11:04:24.618404Z,g4,c06,mailo.com,accepted,,,,,,,,
-2026-10-31T11:04:29.783623Z,g4,c06,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=1lUW2TOLq8KH1ZMHF6Hxn4%2biRtXGrK8U20rsK8rwfhB75ZZBrL%2fzm8EkmJjN%2bcdTyCCRBBDAFSggCQokvTNimIeRhJSxSs5AH70qWMQMuP0u6PzEZdD5vmKm5Q5mSYk9rznxCw5xer34NOzjDmgdi3ig9Y8dKV320yVXLnw3ETE%2fznXWJHfIzrrz7Es4x0dt%2b2pimvYI8BDAHj5yY%2fCZVDGOCs%2fpRl4HjpPwJcnYFxA8GtuR447PdqCZ8g3z%2bJHTMUf8PB8jolskvam6aEHasV330nq7k9J9cQXHupsS1i3wgWJvrmnn94L80R5U71vvpMTRi91bhTevLO0yrP9KcQ%3d%3d,espblock,,Other
+2026-10-31T11:04:29.783623Z,g4,c06,mailo.com,failed,permanent,550,mx.mailo.com,1,Security issue - see https://policy.mailo.com/policy_check.php?key=…,espblock,,Other
 2026-10-31T11:03:05.698172Z,g4,c06,naver.com,accepted,,,,,,,,
 2026-10-31T11:03:10.367126Z,g4,c06,naver.com,failed,permanent,550,mx1.mail.naver.com,1,"5.7.1 Sender rejected because SPF check failed. For more information, go to https://help.naver.com/alias/mail/newmail10.naver fgdg-qMlQqSb4uUYzpL8zw - nsmtp",generic,5.7.1,Other
 2026-10-31T11:03:15.592570Z,g4,c06,onet.pl,accepted,,,,,,,,
