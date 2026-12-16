@@ -6,6 +6,12 @@
 -- statement needs the comment right above it: stats prints it as the title.
 -- Every query reads the latest attempt per domain (FINAL). "Mail domains" = domains with MX
 -- records and no null MX.
+-- "applied" in the DMARC policy queries: a record found above the domain (its
+-- dmarc_policy_domain is a parent of the domain) counts under its sp, the domain's own
+-- record under its p (RFC 9989, section 4.10.1; the scanner fills a missing sp with p).
+-- dmarc_policy_source can't tell the two apart: a public suffix can have a record of its own.
+-- np isn't used: every domain it would change exists. No record found above a domain in this
+-- scan has an invalid p or sp.
 
 -- Coverage: how many domains could be checked at all.
 SELECT count() AS domains,
@@ -34,11 +40,13 @@ GROUP BY bucket ORDER BY bucket;
 
 -- SPF and DMARC by MX configuration: a non-null MX, a null MX (RFC 7505: the domain
 -- accepts no mail) or no MX record. An MX-based split, not a list of sending domains.
+WITH if(dmarc_p IN ('reject', 'quarantine', 'none') AND dmarc_sp IN ('reject', 'quarantine', 'none')
+        AND endsWith(domain, concat('.', dmarc_policy_domain)), dmarc_sp, dmarc_p) AS applied
 SELECT multiIf(mx_null = 1, 'null MX', length(mx_hosts) > 0, 'MX', 'no MX') AS mail,
        count() AS domains,
        countIf(spf_records > 0) AS with_spf,
        countIf(dmarc_record != '') AS with_dmarc,
-       countIf(dmarc_p IN ('reject', 'quarantine')) AS enforcing,
+       countIf(applied IN ('reject', 'quarantine')) AS enforcing,
        round(100 * with_spf / domains, 1) AS spf_pct,
        round(100 * with_dmarc / domains, 1) AS dmarc_pct
 FROM domain_scan_results FINAL
@@ -124,34 +132,50 @@ FROM domain_scan_results FINAL ARRAY JOIN spf_includes AS inc, spf_include_looku
 WHERE scan_id = {scan_id:String} AND timed_out = 0 AND temp_failure = 0 AND kind = 'include'
 GROUP BY include ORDER BY domains DESC LIMIT 50;
 
+-- DMARC records found above the domain, which has none of its own, by their p and sp
+-- (a missing sp counts as p).
+SELECT dmarc_p AS p, dmarc_sp AS sp, count() AS domains
+FROM domain_scan_results FINAL
+WHERE scan_id = {scan_id:String} AND timed_out = 0 AND temp_failure = 0 AND dmarc_record != ''
+  AND endsWith(domain, concat('.', dmarc_policy_domain))
+GROUP BY p, sp ORDER BY domains DESC;
+
 -- DMARC policy by rank bucket.
+WITH if(dmarc_p IN ('reject', 'quarantine', 'none') AND dmarc_sp IN ('reject', 'quarantine', 'none')
+        AND endsWith(domain, concat('.', dmarc_policy_domain)), dmarc_sp, dmarc_p) AS applied
 SELECT multiIf(rank <= 1000, '1: top 1k', rank <= 10000, '2: 1k-10k', '3: 10k-100k') AS bucket,
-       if(dmarc_record = '', '(none)', dmarc_p) AS policy, count() AS domains
+       if(dmarc_record = '', '(none)', applied) AS policy, count() AS domains
 FROM domain_scan_results FINAL
 WHERE scan_id = {scan_id:String} AND timed_out = 0 AND temp_failure = 0
 GROUP BY bucket, policy ORDER BY bucket, domains DESC;
 
 -- DMARC policy by rank bucket, domains with a non-null MX only.
+WITH if(dmarc_p IN ('reject', 'quarantine', 'none') AND dmarc_sp IN ('reject', 'quarantine', 'none')
+        AND endsWith(domain, concat('.', dmarc_policy_domain)), dmarc_sp, dmarc_p) AS applied
 SELECT multiIf(rank <= 1000, '1: top 1k', rank <= 10000, '2: 1k-10k', '3: 10k-100k') AS bucket,
        multiIf(dmarc_record = '', '(none)', dmarc_p = 'unknown', 'misplaced',
-               dmarc_p IN ('reject', 'quarantine', 'none'), dmarc_p, 'malformed') AS policy,
+               applied IN ('reject', 'quarantine', 'none'), applied, 'malformed') AS policy,
        count() AS domains
 FROM domain_scan_results FINAL
 WHERE scan_id = {scan_id:String} AND timed_out = 0 AND temp_failure = 0 AND length(mx_hosts) > 0 AND mx_null = 0
 GROUP BY bucket, policy ORDER BY bucket, domains DESC;
 
--- Enforcing policies applied to part of the mail: p=reject or quarantine with the
+-- Enforcing policies applied to part of the mail: reject or quarantine with the
 -- legacy pct below 100.
-SELECT dmarc_p AS policy, countIf(dmarc_pct < 100) AS pct_below_100, countIf(dmarc_pct = 0) AS pct_zero, count() AS enforcing
+WITH if(dmarc_p IN ('reject', 'quarantine', 'none') AND dmarc_sp IN ('reject', 'quarantine', 'none')
+        AND endsWith(domain, concat('.', dmarc_policy_domain)), dmarc_sp, dmarc_p) AS applied
+SELECT applied AS policy, countIf(dmarc_pct < 100) AS pct_below_100, countIf(dmarc_pct = 0) AS pct_zero, count() AS enforcing
 FROM domain_scan_results FINAL
-WHERE scan_id = {scan_id:String} AND timed_out = 0 AND temp_failure = 0 AND dmarc_p IN ('reject', 'quarantine')
+WHERE scan_id = {scan_id:String} AND timed_out = 0 AND temp_failure = 0 AND applied IN ('reject', 'quarantine')
 GROUP BY policy ORDER BY policy;
 
--- p=reject or quarantine while the SPF record on the domain itself ends in permerror:
+-- A reject or quarantine policy while the SPF record on the domain itself ends in permerror:
 -- a message whose SPF evaluation returns permerror needs aligned DKIM to pass DMARC.
-SELECT dmarc_p AS policy, spf_permerror_scope AS scope, count() AS domains
+WITH if(dmarc_p IN ('reject', 'quarantine', 'none') AND dmarc_sp IN ('reject', 'quarantine', 'none')
+        AND endsWith(domain, concat('.', dmarc_policy_domain)), dmarc_sp, dmarc_p) AS applied
+SELECT applied AS policy, spf_permerror_scope AS scope, count() AS domains
 FROM domain_scan_results FINAL
-WHERE scan_id = {scan_id:String} AND timed_out = 0 AND temp_failure = 0 AND dmarc_p IN ('reject', 'quarantine') AND spf_evaluation = 'permerror'
+WHERE scan_id = {scan_id:String} AND timed_out = 0 AND temp_failure = 0 AND applied IN ('reject', 'quarantine') AND spf_evaluation = 'permerror'
 GROUP BY policy, scope ORDER BY domains DESC;
 
 -- pct below 100.
@@ -232,11 +256,15 @@ LEFT JOIN domain_scan_dmarc_services AS s ON s.org_domain = org
 WHERE r.scan_id = {scan_id:String} AND r.timed_out = 0 AND r.temp_failure = 0 AND ext = 1
 GROUP BY destination HAVING unauthorized > 0 ORDER BY unauthorized DESC LIMIT 30;
 
--- Records used to park a domain: a null MX, or no MX with v=spf1 -all, and the same
--- with DMARC p=reject.
+-- Records used to park a domain: a null MX; no mail server in MX (no MX record or a null
+-- MX) with v=spf1 -all; the same with a DMARC reject policy, and how many of those have a
+-- null MX.
+WITH if(dmarc_p IN ('reject', 'quarantine', 'none') AND dmarc_sp IN ('reject', 'quarantine', 'none')
+        AND endsWith(domain, concat('.', dmarc_policy_domain)), dmarc_sp, dmarc_p) AS applied
 SELECT countIf(mx_null = 1) AS null_mx,
        countIf(length(mx_hosts) = 0 AND spf_record = 'v=spf1 -all') AS no_mx_spf_minus_all,
-       countIf(length(mx_hosts) = 0 AND spf_record = 'v=spf1 -all' AND dmarc_p = 'reject') AS fully_parked
+       countIf(length(mx_hosts) = 0 AND spf_record = 'v=spf1 -all' AND applied = 'reject') AS fully_parked,
+       countIf(mx_null = 1 AND length(mx_hosts) = 0 AND spf_record = 'v=spf1 -all' AND applied = 'reject') AS fully_parked_null_mx
 FROM domain_scan_results FINAL
 WHERE scan_id = {scan_id:String} AND timed_out = 0 AND temp_failure = 0;
 
@@ -291,9 +319,11 @@ GROUP BY error ORDER BY domains DESC LIMIT 15;
 
 -- BIMI records by the domain's DMARC: mailbox providers show a logo only under an
 -- enforcing policy applied to all mail.
+WITH if(dmarc_p IN ('reject', 'quarantine', 'none') AND dmarc_sp IN ('reject', 'quarantine', 'none')
+        AND endsWith(domain, concat('.', dmarc_policy_domain)), dmarc_sp, dmarc_p) AS applied
 SELECT multiIf(dmarc_record = '', 'no DMARC record',
-               dmarc_p NOT IN ('reject', 'quarantine', 'none'), 'malformed p=',
-               dmarc_p = 'none', 'p=none',
+               applied NOT IN ('reject', 'quarantine', 'none'), 'malformed p=',
+               applied = 'none', 'p=none',
                dmarc_pct < 100, 'enforcing, pct below 100', 'enforcing') AS dmarc,
        count() AS domains,
        countIf(bimi_vmc = 1) AS with_certificate
@@ -321,8 +351,10 @@ GROUP BY error ORDER BY domains DESC LIMIT 20;
 
 -- DMARC policy of the domains that list no aggregate reporting address (rua), next
 -- to those that list at least one.
+WITH if(dmarc_p IN ('reject', 'quarantine', 'none') AND dmarc_sp IN ('reject', 'quarantine', 'none')
+        AND endsWith(domain, concat('.', dmarc_policy_domain)), dmarc_sp, dmarc_p) AS applied
 SELECT if(length(dmarc_rua) = 0, 'no rua', 'with rua') AS reports,
-       if(dmarc_p IN ('reject', 'quarantine', 'none'), dmarc_p, 'malformed') AS policy,
+       if(applied IN ('reject', 'quarantine', 'none'), applied, 'malformed') AS policy,
        count() AS domains
 FROM domain_scan_results FINAL
 WHERE scan_id = {scan_id:String} AND timed_out = 0 AND temp_failure = 0 AND dmarc_record != ''
@@ -330,9 +362,11 @@ GROUP BY reports, policy ORDER BY reports, domains DESC;
 
 -- Enforcing domains by their subdomain policy (sp; a missing sp counts as p). What
 -- applies to a given subdomain also depends on its own record and on np.
-SELECT dmarc_p AS policy, if(dmarc_sp = '', '(not set)', dmarc_sp) AS subdomain_policy, count() AS domains
+WITH if(dmarc_p IN ('reject', 'quarantine', 'none') AND dmarc_sp IN ('reject', 'quarantine', 'none')
+        AND endsWith(domain, concat('.', dmarc_policy_domain)), dmarc_sp, dmarc_p) AS applied
+SELECT applied AS policy, if(dmarc_sp = '', '(not set)', dmarc_sp) AS subdomain_policy, count() AS domains
 FROM domain_scan_results FINAL
-WHERE scan_id = {scan_id:String} AND timed_out = 0 AND temp_failure = 0 AND dmarc_p IN ('reject', 'quarantine')
+WHERE scan_id = {scan_id:String} AND timed_out = 0 AND temp_failure = 0 AND applied IN ('reject', 'quarantine')
 GROUP BY policy, subdomain_policy ORDER BY policy, domains DESC;
 
 -- SPF health by where the domain's DMARC reports go: no DMARC, no rua, own domain
